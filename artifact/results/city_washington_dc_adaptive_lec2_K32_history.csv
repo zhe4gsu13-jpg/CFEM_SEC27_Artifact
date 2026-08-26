@@ -1,0 +1,2 @@
+iteration,cuts,new_cuts,objective,max_violation,epsilon_audit,solver_mode
+0,40320,0,5.559648375507035,1.6653345369377348e-15,0.7999200000000152,full

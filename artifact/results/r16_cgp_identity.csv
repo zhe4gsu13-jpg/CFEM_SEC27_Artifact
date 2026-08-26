@@ -1,0 +1,7 @@
+construction_seconds,delta,directions,epsilon,epsilon_audit,expected_l2_error,mechanism_file,mesh_n,method,privacy,rho,sigma,unbounded_expected_l2_error,sobol_samples
+1.461945839000009,0.0,8.0,0.2,0.19980000000000034,2.2440471552260535,cfem_identity_p2_eps0.2_n6_m8.npz,6.0,CFEM,pure p=2 mDP,,,,
+0.0,1e-06,,0.2,,4.344142940589925,,,CGP-Gaussian,"rho-CGP; unit-distance (epsilon,delta) conversion",0.0007186318508601808,26.377387000991565,33.059152033784834,262144.0
+1.118187713000225,0.0,8.0,0.8,0.7992000000000007,1.8435612037082243,cfem_identity_p2_eps0.8_n6_m8.npz,6.0,CFEM,pure p=2 mDP,,,,
+0.0,1e-06,,0.8,,3.60643031372321,,,CGP-Gaussian,"rho-CGP; unit-distance (epsilon,delta) conversion",0.01125754030436622,6.6644336248683205,8.35262887924825,262144.0
+1.0937125150001066,0.0,8.0,1.6,1.5984000000000007,1.626625455417591,cfem_identity_p2_eps1.6_n6_m8.npz,6.0,CFEM,pure p=2 mDP,,,,
+0.0,1e-06,,1.6,,2.778903726485045,,,CGP-Gaussian,"rho-CGP; unit-distance (epsilon,delta) conversion",0.04382194437629278,3.3778408266078177,4.233495661589052,262144.0

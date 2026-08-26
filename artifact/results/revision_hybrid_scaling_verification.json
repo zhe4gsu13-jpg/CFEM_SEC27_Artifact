@@ -1,0 +1,8 @@
+{
+  "k128_constraints": 49152,
+  "k128_variables": 3200,
+  "maximum_full_lazy_objective_drift": 2.220446049250313e-16,
+  "rows": 6,
+  "schema": "cfem-hybrid-scaling-verification-v1",
+  "status": "PASS"
+}

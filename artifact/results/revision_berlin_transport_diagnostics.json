@@ -1,0 +1,29 @@
+{
+  "all_target_audits_pass": true,
+  "constant_report_utility": 50.91507374329396,
+  "directed_link_count": 766,
+  "epsilons": [
+    0.2,
+    0.8,
+    1.6
+  ],
+  "max_audit_ratio": 0.9999000000096139,
+  "mesh_levels": 1,
+  "network_metadata": {
+    "FIRST THRU NODE": 27,
+    "NUMBER OF LINKS": 766,
+    "NUMBER OF NODES": 361,
+    "NUMBER OF ZONES": 26
+  },
+  "od_total": 10754.869999999999,
+  "origin_prior_max": 0.08742551048966651,
+  "origin_prior_min": 0.0035109675895664,
+  "result_rows": 6,
+  "travel_time_asymmetry_max": 42.333333999999994,
+  "travel_time_max": 216.33333199999996,
+  "travel_time_min_positive": 4.333333,
+  "zone_count": 26,
+  "zone_hull_area_coordinate_units_squared": 3.456091544405,
+  "zone_mesh_triangles": 40,
+  "zone_mesh_vertices": 26
+}

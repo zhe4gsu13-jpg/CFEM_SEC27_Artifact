@@ -1,0 +1,12 @@
+{
+  "certificate_file": "certificates/berlin_matched/berlin_global_transfer_modulus_eps0.8_v1.npz",
+  "deployment_exact_signed_transfer": 2.5112226469273864,
+  "finite_prior_width": 0.9070793060134474,
+  "floating_primal_modulus": 6.192199208533367,
+  "global_mdp_transfer_modulus": 6.192199208533376,
+  "min_exact_reduced_cost": 0.0,
+  "new_certified_excess_bound": 9.61050116147421,
+  "old_global_bound": 72.63096003859295,
+  "pairwise_transfer_upper": 13.08111899152931,
+  "reduction_pct": 86.76803782248285
+}

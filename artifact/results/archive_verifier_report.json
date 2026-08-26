@@ -1,0 +1,10 @@
+{
+  "boundary_support_mismatches": 82,
+  "exact": 9,
+  "manifest_entries": 934,
+  "mesh_faults": 10,
+  "primary": 48,
+  "projective": 3,
+  "semantic_mechanisms": 64,
+  "semantic_utility_max_error": 4.440892098500626e-16
+}

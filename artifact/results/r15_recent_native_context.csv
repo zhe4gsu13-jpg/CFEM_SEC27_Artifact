@@ -1,0 +1,6 @@
+method,venue,guarantee,source_pin,r15_status
+AIPO,USENIX Security 2026,pure continuous mDP,official DOI recorded in OFFICIAL_AIPO_REPRODUCTION.md,independent matched port + exact deployed audit; official MATLAB not executed
+PAnDA-e/p/l,ACM CCS 2025,probabilistic mDP,paopao128/CCS-2025-PAnDA@a3dbf85686153550249e75af486038654c763af3,source pinned only; official MATLAB/toolboxes unavailable
+LR-Geo/LR-Geo-F,PoPETs 2025,high-probability cross-user Geo-I,chenxiunt/LocalRelevant_Geo-Obfuscation@d0a1f295db85889f91b6b6b08955c3bc2be8bf96,source pinned only; official MATLAB/toolboxes unavailable
+LP+BD,IJCAI 2024,pure finite-node mDP,paper architecture; independent SciPy/HiGHS port in recent_baselines.py,matched BD port executed; not official MATLAB/k-m-DV
+ConstOPTMech,UAI 2022,pure finite-node mDP,paper Algorithm 1; independent SciPy/HiGHS port in recent_baselines.py,matched Algorithm-1 port executed; native objective generalized

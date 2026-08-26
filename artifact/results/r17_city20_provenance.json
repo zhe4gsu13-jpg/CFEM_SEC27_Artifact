@@ -1,0 +1,42 @@
+{
+  "aipo_policy": {
+    "frank_wolfe_oracle_method": "HiGHS auto",
+    "initialization_lp_method": "highs-ipm",
+    "lp_time_limit_seconds": 300.0,
+    "max_iterations": 12,
+    "official_matlab_executed": false,
+    "positive_floor": 1e-06,
+    "starts": [
+      "surrogate",
+      "midpoint",
+      "uniform"
+    ],
+    "support_threshold": 1e-07
+  },
+  "cfem_solver_policy": {
+    "fallback_method": "highs-ds",
+    "fallback_time_limit_seconds": 180.0,
+    "fallback_trigger": "primary failure or external timeout",
+    "observed_fallback_rows": [
+      "washington_dc/1.6"
+    ],
+    "primary_external_timeout_seconds": 15.0,
+    "primary_method": "highs-ipm",
+    "same_policy_all_rows": true
+  },
+  "cities": [
+    "manhattan",
+    "san_francisco",
+    "washington_dc"
+  ],
+  "comparison": "exact quantized CFEM utility versus best retained AIPO feasible candidate",
+  "epsilons": [
+    0.2,
+    0.8,
+    1.6
+  ],
+  "fresh_process_per_component": true,
+  "grid_n": 20,
+  "same_grid_both_representations": true,
+  "schema": "cfem-r17-city20-provenance-v1"
+}

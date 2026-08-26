@@ -1,0 +1,50 @@
+{
+  "constopt": {
+    "candidate_count": 36,
+    "configurations": [
+      [
+        4,
+        0.1
+      ],
+      [
+        8,
+        0.1
+      ],
+      [
+        12,
+        0.1
+      ],
+      [
+        12,
+        1.0
+      ]
+    ],
+    "scope": "independent matched-objective Algorithm-1 port"
+  },
+  "lpbd": {
+    "absolute_gap_threshold": 0.01,
+    "matched_epsilon": 0.8,
+    "maximum_retained_gap": 0.009466095599309776,
+    "partition": "deterministic 2x2 rectangular",
+    "scope": "independent master/subproblem port, not official MATLAB/k-m-DV"
+  },
+  "matched_benchmarks": [
+    "grid",
+    "corridor",
+    "bridges"
+  ],
+  "matched_epsilons": [
+    0.2,
+    0.8,
+    1.6
+  ],
+  "metric_p": 1,
+  "official_artifacts_not_executed": [
+    "AIPO MATLAB",
+    "PAnDA MATLAB",
+    "LR-Geo MATLAB"
+  ],
+  "reason": "MATLAB and required proprietary toolboxes were unavailable in the build environment",
+  "retained_privacy_verifier": "exact-dyadic-taylor-lower-v1",
+  "schema": "cfem-r15-recent-baselines-v1"
+}

@@ -1,0 +1,11 @@
+{
+  "analytic_tv_reverse_transfer": 17.847361713784363,
+  "certificate_file": "certificates/berlin_matched/berlin_pairwise_transfer_coreset13_eps0.8_v1.npz",
+  "coupling_pairs": 26,
+  "deployment_exact_signed_transfer": 2.5112226469273864,
+  "exact_pairwise_reverse_transfer": 13.08111899152931,
+  "finite_prior_width": 0.9070793060134474,
+  "new_certified_excess_bound": 16.499420944470142,
+  "old_global_bound": 72.63096003859295,
+  "reduction_pct": 77.28321237155194
+}

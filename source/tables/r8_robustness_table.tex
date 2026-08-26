@@ -1,0 +1,12 @@
+\begin{tabularx}{\textwidth}{@{}l r X l@{}}
+\toprule
+Stress & Cases & Measured effect & Security outcome \\
+\midrule
+Moderately skewed mesh & 3 & min angle 13.41$^\circ$; mean/max loss $+1.14/+1.47\%$ & 3/3 target audits pass \\
+Severely skewed mesh & 3 & min angle 1.59$^\circ$; mean/max loss $+2.71/+3.67\%$ & 3/3 target audits pass \\
+Diagonal orientation & 9 & max within-task loss spread 1.60\% & 9/9 target audits pass \\
+Naive four-decimal rounding & 1 & privacy ratio 1.002302 & rejected by cone audit \\
+Single-vertex $+0.1\%$ change & 1 & privacy ratio 1.000800 & rejected by cone audit \\
+Signed integer release & 16 & max utility change 2.63e-10\% & 16/16 exact audits pass \\
+\bottomrule
+\end{tabularx}

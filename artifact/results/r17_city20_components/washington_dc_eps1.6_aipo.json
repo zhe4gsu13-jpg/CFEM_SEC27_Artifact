@@ -1,0 +1,15 @@
+{
+  "active_outputs": 8,
+  "audit_ratio": 0.99990000179081,
+  "best_deployed_utility": 1.8571541892663042,
+  "best_start": "midpoint",
+  "candidates_json": "[{\"final_fw_gap\": 9.87647432148391e-11, \"iterations\": 3, \"linear_seconds\": 7.376797712000098, \"seconds\": 7.384117605000029, \"start\": \"surrogate\", \"value\": 1.8571574191873863}, {\"final_fw_gap\": 9.432217397528852e-10, \"iterations\": 4, \"linear_seconds\": 10.435400190999644, \"seconds\": 10.445821225000145, \"start\": \"midpoint\", \"value\": 1.8571541892663042}, {\"final_fw_gap\": 9.876618710823763e-11, \"iterations\": 4, \"linear_seconds\": 10.05036377999977, \"seconds\": 10.061403811999753, \"start\": \"uniform\", \"value\": 1.8571574191873879}]",
+  "city": "washington_dc",
+  "epsilon": 1.6,
+  "floor": 1e-06,
+  "mechanism_file": "aipo20_washington_dc_eps1.6_three_start.npz",
+  "schema": "cfem-r17-city20-aipo-component-v1",
+  "three_start_spread_pct": 0.00017391776634401168,
+  "three_start_worst": 1.8571574191873879,
+  "total_seconds": 29.41548250400001
+}

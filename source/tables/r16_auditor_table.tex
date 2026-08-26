@@ -1,0 +1,11 @@
+\begin{tabular}{@{}lrrrrlrrr@{}}
+\toprule
+Field & $d$ & pair $\ell$ & allowed $\varepsilon_0d$ & audit ratio & exact & \shortstack{Eureka-Cat\\(S\&P'24)} & \shortstack{BayBox-Cat\\(USENIX'25)} & \shortstack{BitsTrans-MR\\(USENIX'25)} \\
+\midrule
+valid & 1 & 0 & 0.1000 & 0.000 & pass & 0/300 & 0/300 & 0/300 \\
+smooth excess & 1 & 0.1133 & 0.1000 & 1.200 & reject & 269/300 & 4/300 & 206/300 \\
+rare 4$\times$ ratio & 1/64 & 1.3863 & 0.001563 & 1920 & reject & 0/300 & 0/300 & 0/300 \\
+boundary needle & 1/64 & 0.1054 & 0.001563 & 71.111 & reject & 300/300 & 300/300 & 300/300 \\
+zero$\rightarrow$positive & 1/64 & $\infty$ & 0.001563 & $\infty$ & reject & 0/300 & 0/300 & 0/300 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,29 @@
+{
+  "accept_exact_seq0_seconds": 1.204406648000031,
+  "accept_exact_seq1_seconds": 1.1827920729999732,
+  "accepted_sequence": 1,
+  "envelope_bytes_seq0": 636,
+  "envelope_seq0_file": "hardened_releases/city_manhattan_fixed_adaptive2mesh_K128_CFEM-ExactRelease.npz.seq0.envelope.json",
+  "envelope_seq1_file": "hardened_releases/city_manhattan_fixed_adaptive2mesh_K128_CFEM-ExactRelease.npz.seq1.envelope.json",
+  "envelope_verify_max_ms": 0.501964000022781,
+  "envelope_verify_median_ms": 0.25814749994879094,
+  "envelope_verify_p99_ms": 0.36031986986927167,
+  "outputs": 128,
+  "payload": "signed_releases/city_manhattan_fixed_adaptive2mesh_K128_CFEM-ExactRelease.npz",
+  "payload_bytes": 22786,
+  "policy_file": "hardened_releases/trusted_quorum_policy_test_only.json",
+  "schema_version": "cfem-r10-hardened-policy-results-v1",
+  "side_channel_claim": "none; reference Python/Fraction runtime is not constant-time",
+  "tested_rejections": [
+    "one-of-three signature",
+    "rollback",
+    "fork",
+    "sequence gap",
+    "duplicate signer",
+    "corrupt state",
+    "payload mismatch",
+    "invalid exact signature"
+  ],
+  "threshold": 2,
+  "trusted_keys": 3
+}

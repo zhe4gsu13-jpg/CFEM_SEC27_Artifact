@@ -1,0 +1,113 @@
+CFEM exact Euclidean-cone numerical bracket report (R4 revised)
+Generated from results/revision_exact_cone_primary.csv.
+All values are archived measured or independently recomputed floating-point diagnostics.
+The lower/upper intervals are a posteriori numerical brackets under the stated residual tolerances; they are not exact-arithmetic formal certificates.
+Files named *MasterCertificate* retain their legacy archive names for reproducibility.
+
+condition: network=bridges, epsilon=0.2, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=1.86036370071625, master_primal=1.86036370071625, repaired_upper=1.86036680429106
+bracket: absolute=3.103574803e-06, relative=1.668259612e-04 percent
+primal residuals: inequality=4.982171342e-10, equality=1.776356839e-15, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=1.306246777e-15
+complementarity: inequality=3.406471539e-17, lower=1.215082245e-16
+exact-cone: separation_residual=4.308626879e-08, repair_alpha=3.446889622e-06, audit_ratio=1.000000000000
+work: iterations=10, master_rows=31407, nonzeros=80397, total_seconds=7.231855
+legacy_master_archive: mechanisms/bridges_p2_eps0.2_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/bridges_p2_eps0.2_CFEM-ExactCone-CP_n6.npz
+
+condition: network=bridges, epsilon=0.8, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=1.54314105632698, master_primal=1.54314105632698, repaired_upper=1.54314214611522
+bracket: absolute=1.089788240e-06, relative=7.062137745e-05 percent
+primal residuals: inequality=7.311215210e-10, equality=1.554312234e-15, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=7.563394355e-16
+complementarity: inequality=2.870379751e-18, lower=7.223809876e-17
+exact-cone: separation_residual=4.475074512e-08, repair_alpha=8.950141013e-07, audit_ratio=1.000000000000
+work: iterations=11, master_rows=31131, nonzeros=79569, total_seconds=6.206427
+legacy_master_archive: mechanisms/bridges_p2_eps0.8_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/bridges_p2_eps0.8_CFEM-ExactCone-CP_n6.npz
+
+condition: network=bridges, epsilon=1.6, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=1.37287152811505, master_primal=1.37287152811506, repaired_upper=1.372873091075
+bracket: absolute=1.562959945e-06, relative=1.138459159e-04 percent
+primal residuals: inequality=9.470575938e-10, equality=4.440892099e-16, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=1.177877240e-15
+complementarity: inequality=4.060113050e-18, lower=6.482997299e-17
+exact-cone: separation_residual=1.126141672e-07, repair_alpha=1.126140404e-06, audit_ratio=1.000000000000
+work: iterations=9, master_rows=30768, nonzeros=78480, total_seconds=4.083963
+legacy_master_archive: mechanisms/bridges_p2_eps1.6_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/bridges_p2_eps1.6_CFEM-ExactCone-CP_n6.npz
+
+condition: network=corridor, epsilon=0.2, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=1.18823897287694, master_primal=1.18823897287694, repaired_upper=1.18823969228672
+bracket: absolute=7.194097871e-07, relative=6.054416392e-05 percent
+primal residuals: inequality=9.944953749e-10, equality=1.332267630e-15, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=9.107298249e-16
+complementarity: inequality=7.465724227e-18, lower=1.118038735e-16
+exact-cone: separation_residual=1.642181435e-08, repair_alpha=1.313743422e-06, audit_ratio=1.000000000000
+work: iterations=12, master_rows=32148, nonzeros=82620, total_seconds=8.930361
+legacy_master_archive: mechanisms/corridor_p2_eps0.2_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/corridor_p2_eps0.2_CFEM-ExactCone-CP_n6.npz
+
+condition: network=corridor, epsilon=0.8, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=0.998935697558918, master_primal=0.998935697558918, repaired_upper=0.998936725062526
+bracket: absolute=1.027503609e-06, relative=1.028597290e-04 percent
+primal residuals: inequality=6.922249995e-10, equality=4.440892099e-16, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=3.131175874e-16
+complementarity: inequality=5.626226180e-18, lower=2.432253391e-17
+exact-cone: separation_residual=6.971748862e-08, repair_alpha=1.394347828e-06, audit_ratio=1.000000000000
+work: iterations=9, master_rows=30660, nonzeros=78156, total_seconds=8.388670
+legacy_master_archive: mechanisms/corridor_p2_eps0.8_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/corridor_p2_eps0.8_CFEM-ExactCone-CP_n6.npz
+
+condition: network=corridor, epsilon=1.6, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=0.890890973236616, master_primal=0.890890973236616, repaired_upper=0.890891594856066
+bracket: absolute=6.216194505e-07, relative=6.977498206e-05 percent
+primal residuals: inequality=7.143206027e-10, equality=2.220446049e-15, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=7.320533069e-16
+complementarity: inequality=3.067387074e-18, lower=7.069067512e-17
+exact-cone: separation_residual=7.356875570e-08, repair_alpha=7.356870157e-07, audit_ratio=1.000000000000
+work: iterations=10, master_rows=30834, nonzeros=78678, total_seconds=4.297409
+legacy_master_archive: mechanisms/corridor_p2_eps1.6_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/corridor_p2_eps1.6_CFEM-ExactCone-CP_n6.npz
+
+condition: network=grid, epsilon=0.2, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=1.88264340898109, master_primal=1.88264340898109, repaired_upper=1.88264470671311
+bracket: absolute=1.297732017e-06, relative=6.893132901e-05 percent
+primal residuals: inequality=4.224884886e-10, equality=2.220446049e-16, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=9.835882109e-16
+complementarity: inequality=3.942234355e-18, lower=9.991729541e-17
+exact-cone: separation_residual=1.944241380e-08, repair_alpha=1.555390685e-06, audit_ratio=1.000000000000
+work: iterations=11, master_rows=30258, nonzeros=76950, total_seconds=7.369230
+legacy_master_archive: mechanisms/grid_p2_eps0.2_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/grid_p2_eps0.2_CFEM-ExactCone-CP_n6.npz
+
+condition: network=grid, epsilon=0.8, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=1.61406505037083, master_primal=1.61406505037084, repaired_upper=1.61406702205152
+bracket: absolute=1.971680690e-06, relative=1.221560606e-04 percent
+primal residuals: inequality=4.323004732e-10, equality=2.220446049e-16, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=5.145189830e-15
+complementarity: inequality=3.230301127e-18, lower=1.074910724e-15
+exact-cone: separation_residual=8.938448365e-08, repair_alpha=1.787686477e-06, audit_ratio=1.000000000000
+work: iterations=10, master_rows=30438, nonzeros=77490, total_seconds=7.230354
+legacy_master_archive: mechanisms/grid_p2_eps0.8_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/grid_p2_eps0.8_CFEM-ExactCone-CP_n6.npz
+
+condition: network=grid, epsilon=1.6, mesh=6x6, outputs=16
+status: success=True, code=0, message=Optimization terminated successfully. (HiGHS Status 7: Optimal)
+objectives: dual_lower=1.39953809800883, master_primal=1.39953809800892, repaired_upper=1.39954001873598
+bracket: absolute=1.920727150e-06, relative=1.372398877e-04 percent
+primal residuals: inequality=9.436710580e-10, equality=9.880984919e-15, nonnegativity=0.000000000e+00
+dual residuals: sign=0.000000000e+00, reduced_cost=0.000000000e+00, correction_sum=8.961581477e-14
+complementarity: inequality=2.302378301e-16, lower=3.321511658e-14
+exact-cone: separation_residual=1.457914764e-07, repair_alpha=1.457912639e-06, audit_ratio=1.000000000000
+work: iterations=9, master_rows=35628, nonzeros=93060, total_seconds=8.010141
+legacy_master_archive: mechanisms/grid_p2_eps1.6_ExactCone-MasterCertificate_n6.npz
+mechanism: mechanisms/grid_p2_eps1.6_CFEM-ExactCone-CP_n6.npz

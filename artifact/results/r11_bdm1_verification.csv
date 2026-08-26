@@ -1,0 +1,7 @@
+certificate,sha256,city,level,triangles,interior_edges,exact_lower,minimum_exact_residual,maximum_trace_mismatch,status
+certificates/r11_bdm1/manhattan_K8_eps0.8_red0_bdm1_p1_v1.npz,d92e3a9f7d70d2a76897d8d7b67da438300f06b0e55d69cb725824ad0dd58fd2,manhattan,0,57,56,2.6297807588200404,0.0,0.0,PASS
+certificates/r11_bdm1/manhattan_K8_eps0.8_red1_bdm1_p1_v1.npz,cf0d31f726f023aafb419711920588ae3a54d543d445e0853839fa92e74d2006,manhattan,1,228,283,3.4184475851321023,0.0,0.0,PASS
+certificates/r11_bdm1/san_francisco_K8_eps0.8_red0_bdm1_p1_v1.npz,58a7bff81a2c698eb5922a031ee1312cfc53fa7e93d9b69661292f733c12737e,san_francisco,0,23,22,2.7734067252364163,0.0,0.0,PASS
+certificates/r11_bdm1/san_francisco_K8_eps0.8_red1_bdm1_p1_v1.npz,b736e8a15e3e247de93d1bfcd43040921c198342a11634d9d88204a67e7f0ec6,san_francisco,1,92,113,4.623525656125301,0.0,0.0,PASS
+certificates/r11_bdm1/washington_dc_K8_eps0.8_red0_bdm1_p1_v1.npz,a7f7005b3fd6c9a50aaf1c7784d89f347cedbc228b8be865c45a5310f01bd717,washington_dc,0,42,41,2.7558762851599234,0.0,0.0,PASS
+certificates/r11_bdm1/washington_dc_K8_eps0.8_red1_bdm1_p1_v1.npz,f05ab374781dc5e0f13ab06eb99e78e3769197310588826130e1de266117f08a,washington_dc,1,168,208,3.874359657425496,0.0,0.0,PASS

@@ -1,0 +1,7 @@
+city,metric_p,level,vertices,triangles,outputs,epsilon,exact_lower,exact_upper,gap_pct_upper,primal_seconds,dual_seconds,certificate_file
+manhattan,infinity,0,59,57,8,0.8,1.511906158036382,5.214685881252386,71.0067645019248,0.043363170000020546,0.1194338959999186,certificates/r10_norm_breadth/manhattan_K8_eps0.8_pinf_red0_v1.npz
+manhattan,infinity,1,174,228,8,0.8,2.835828046184489,4.817192838479219,41.131108069160135,0.5789041309999448,6.785819925999931,certificates/r10_norm_breadth/manhattan_K8_eps0.8_pinf_red1_v1.npz
+san_francisco,infinity,0,25,23,8,0.8,0.7861798980320942,7.38235501000015,89.35055416642611,0.009543838000013238,0.03381717000002027,certificates/r10_norm_breadth/san_francisco_K8_eps0.8_pinf_red0_v1.npz
+san_francisco,infinity,1,72,92,8,0.8,2.9970307199815296,7.138736370610993,58.01734978868511,0.1072640649999812,0.8709435819999953,certificates/r10_norm_breadth/san_francisco_K8_eps0.8_pinf_red1_v1.npz
+washington_dc,infinity,0,44,42,8,0.8,0.9257305836522521,5.2888765439648555,82.49664979023562,0.018604599000013877,0.07337863400005062,certificates/r10_norm_breadth/washington_dc_K8_eps0.8_pinf_red0_v1.npz
+washington_dc,infinity,1,129,168,8,0.8,2.769704236068934,5.07912237217865,45.46884219131561,0.13411512900006528,2.1490519449999965,certificates/r10_norm_breadth/washington_dc_K8_eps0.8_pinf_red1_v1.npz

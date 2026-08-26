@@ -1,0 +1,7 @@
+{
+  "complete_selected_mechanisms_replayed": 12,
+  "evidence_boundary": "scalar objective/audit/FW summaries are retained for 108 executed runs; complete mechanism-level replay is available for 12 selected mechanisms",
+  "executed_run_summaries_checked": 108,
+  "status": "PASS",
+  "winner_sign_rows_stable_from_summaries": 12
+}

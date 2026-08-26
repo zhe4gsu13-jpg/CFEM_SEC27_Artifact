@@ -1,0 +1,111 @@
+{
+  "maximum_area_error_km2": 8.526512829121202e-14,
+  "maximum_audit_error": 6.183942247162122e-14,
+  "maximum_normalization_residual": 8.215650382226158e-15,
+  "maximum_utility_error": 7.105427357601002e-15,
+  "mechanism_audits": [
+    {
+      "audit_ratio": 0.9999000000000066,
+      "mechanism": "city_manhattan_adaptive1_K16_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000056,
+      "mechanism": "city_manhattan_adaptive2_K16_intrinsic_l1.npz",
+      "utility_error": 4.440892098500626e-16
+    },
+    {
+      "audit_ratio": 0.9999000000000037,
+      "mechanism": "city_manhattan_base_K16_intrinsic_l1.npz",
+      "utility_error": 4.440892098500626e-16
+    },
+    {
+      "audit_ratio": 0.9999000000000188,
+      "mechanism": "city_manhattan_uniform1_K16_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000045,
+      "mechanism": "city_manhattan_adaptive1_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000006042,
+      "mechanism": "city_manhattan_adaptive2_K32_intrinsic_l1.npz",
+      "utility_error": 4.440892098500626e-16
+    },
+    {
+      "audit_ratio": 0.9999000000000837,
+      "mechanism": "city_manhattan_base_K32_intrinsic_l1.npz",
+      "utility_error": 7.105427357601002e-15
+    },
+    {
+      "audit_ratio": 0.9999000000000121,
+      "mechanism": "city_manhattan_uniform1_K32_intrinsic_l1.npz",
+      "utility_error": 4.440892098500626e-16
+    },
+    {
+      "audit_ratio": 0.9999000000000183,
+      "mechanism": "city_manhattan_adaptive1_K64_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000314,
+      "mechanism": "city_manhattan_adaptive2_K64_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000045,
+      "mechanism": "city_manhattan_base_K64_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000793,
+      "mechanism": "city_manhattan_uniform1_K64_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000039,
+      "mechanism": "city_san_francisco_adaptive1_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000161,
+      "mechanism": "city_san_francisco_adaptive2_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000031,
+      "mechanism": "city_san_francisco_base_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000003256,
+      "mechanism": "city_san_francisco_uniform1_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000067,
+      "mechanism": "city_washington_dc_adaptive1_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000103,
+      "mechanism": "city_washington_dc_adaptive2_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000153,
+      "mechanism": "city_washington_dc_base_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    },
+    {
+      "audit_ratio": 0.9999000000000348,
+      "mechanism": "city_washington_dc_uniform1_K32_intrinsic_l1.npz",
+      "utility_error": 0.0
+    }
+  ],
+  "mechanism_count": 20,
+  "schema": "cfem-city-intrinsic-independent-verification-v1",
+  "status": "PASS"
+}

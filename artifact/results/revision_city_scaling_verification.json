@@ -1,0 +1,41 @@
+{
+  "city": {
+    "all_k32_adaptive_beats_base_and_uniform": true,
+    "manhattan_k64_adaptive_beats_uniform": true,
+    "maximum_audit_reconstruction_error": 6.661338147750939e-15,
+    "maximum_budget_ratio": 0.9999000000006042,
+    "maximum_utility_reconstruction_error": 4.440892098500626e-16,
+    "mechanism_count": 20
+  },
+  "component_reports": {
+    "city": "revision_city_intrinsic_verification.json",
+    "scaling": "revision_hybrid_scaling_verification.json"
+  },
+  "scaling": {
+    "k128_rows": 49152,
+    "k128_seconds": 1.4647720979996848,
+    "k128_variables": 3200,
+    "maximum_full_lazy_objective_drift": 2.220446049250313e-16,
+    "paired_cases": [
+      {
+        "full_seconds": 0.2476568609999958,
+        "lazy_row_fraction": 0.1467013888888889,
+        "lazy_seconds": 0.6141883020000023,
+        "mesh_n": 6,
+        "objective_difference": 2.220446049250313e-16,
+        "outputs": 16
+      },
+      {
+        "full_seconds": 3.278164296999876,
+        "lazy_row_fraction": 0.1449381510416666,
+        "lazy_seconds": 8.517645957999775,
+        "mesh_n": 8,
+        "objective_difference": 0.0,
+        "outputs": 32
+      }
+    ],
+    "record_count": 6
+  },
+  "schema": "cfem-city-scaling-verification-v2",
+  "status": "PASS"
+}

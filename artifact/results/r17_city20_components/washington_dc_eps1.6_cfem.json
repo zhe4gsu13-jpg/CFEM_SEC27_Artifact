@@ -1,0 +1,22 @@
+{
+  "anchors": 441,
+  "attempts_json": "[{\"message\": \"external wall-clock timeout after 15.0s\", \"method\": \"highs-ipm\", \"seconds\": 15.0, \"success\": false, \"timed_out\": true}, {\"fun\": 1.792289019601817, \"message\": \"Optimization terminated successfully. (HiGHS Status 7: Optimal)\", \"method\": \"highs-ds\", \"nit\": 47804, \"seconds\": 30.13349987699985, \"status\": 0, \"success\": true, \"timed_out\": false}]",
+  "city": "washington_dc",
+  "epsilon": 1.6,
+  "exact_audit_ratio": 0.9998999999995641,
+  "exact_file": "mechanisms/r17_washington_dc_matched_cfem_20x20_eps1.6_exact_counts.npz",
+  "exact_quantized_utility": 1.7922890196118706,
+  "float_epsilon_audit": 1.5998400250443332,
+  "float_file": "cfem20_washington_dc_eps1.6.npz",
+  "float_utility": 1.792289019601817,
+  "inequalities": 76800,
+  "objective_points": 44,
+  "outputs": 8,
+  "portfolio_wall_seconds": 45.13349987699985,
+  "quantization_margin": 1e-12,
+  "schema": "cfem-r17-city20-cfem-component-v1",
+  "solver": "highs-ds",
+  "solver_seconds": 30.13349987699985,
+  "triangles": 800,
+  "variables": 3528
+}

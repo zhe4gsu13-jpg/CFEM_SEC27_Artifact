@@ -1,0 +1,289 @@
+{
+  "aipo_sensitivity": {
+    "complete_selected_mechanisms": 12,
+    "executed_runs": 108,
+    "retained_scalar_summaries": 108,
+    "rows": [
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/berlin_tiergarten_eps0.2_multistart_v1.npz",
+          "sha256": "e7e65d79dfc52334a300e9c5165a99d212404d0daa1626b00911d34bb5ce5339"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "berlin_tiergarten:eps=0.2"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/berlin_tiergarten_eps0.8_multistart_v1.npz",
+          "sha256": "1065085ce57535ffee69704055b4e6cc4f6382abc0f51bd77fa8233d0e3d7999"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "berlin_tiergarten:eps=0.8"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/berlin_tiergarten_eps1.6_multistart_v1.npz",
+          "sha256": "13404e9ba0cad839f71b1f700a3e34f1e3f9a64e29e518319387df1f5cdfa26c"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "berlin_tiergarten:eps=1.6"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/manhattan_eps0.2_multistart_v1.npz",
+          "sha256": "1e818de7d2f22cd2270d389b9b53abddb1944acfa31e15282c4ee094a794c26c"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "manhattan:eps=0.2"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/manhattan_eps0.8_multistart_v1.npz",
+          "sha256": "a51883b7308f8debb1f8135488d4882fb8b4ec3fe191544ed878f59c835f92b1"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "manhattan:eps=0.8"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/manhattan_eps1.6_multistart_v1.npz",
+          "sha256": "feaff97fdde76e8fa981958cb277f7e369dec395a98e9faef2906291b8153c2c"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "manhattan:eps=1.6"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/san_francisco_eps0.2_multistart_v1.npz",
+          "sha256": "d4b9ae23aa182791be53a556814b6eb94d62ac9376f0b0588da6d9be0c8d54c4"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "san_francisco:eps=0.2"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/san_francisco_eps0.8_multistart_v1.npz",
+          "sha256": "ea0fce6a11107865fe92776e86005f558996261ef133e336981b0e123c0d3e96"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "san_francisco:eps=0.8"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/san_francisco_eps1.6_multistart_v1.npz",
+          "sha256": "bcd6d4c41416c2484c13e3f12c21e63052ad62f90dd0748cdf6c011bcdc44a7f"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "san_francisco:eps=1.6"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/washington_dc_eps0.2_multistart_v1.npz",
+          "sha256": "252cf4c8890f3773c29feaeb367a86e6409bbac5e54479b91382466e38e4a94a"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "washington_dc:eps=0.2"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/washington_dc_eps0.8_multistart_v1.npz",
+          "sha256": "d9770b5e709b569996926ef78ce9bc393efe4f1ad4d88f51807157aaeef44915"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "washington_dc:eps=0.8"
+      },
+      {
+        "archive": {
+          "path": "mechanisms/r11_aipo_sensitivity/washington_dc_eps1.6_multistart_v1.npz",
+          "sha256": "2d5fad39ce0a67a47f8597f64e81140f5b644b9ee6e6597cceaf6d13271aa667"
+        },
+        "complete_selected_mechanisms": 1,
+        "executed_runs": 9,
+        "retained_scalar_summaries": 9,
+        "row_id": "washington_dc:eps=1.6"
+      }
+    ]
+  },
+  "matched_berlin_rows": [
+    {
+      "aipo_selected_mechanism": {
+        "path": "mechanisms/berlin_matched_aipo_4x4_eps0.2_anchors_v1.npz",
+        "sha256": "1c92adddfb3b2c3e2f77c5e46e2cb21e12b76ac60cec98fe2e92361ea9d2302b"
+      },
+      "cfem_exact_mechanism": {
+        "path": "mechanisms/berlin_matched_cfem_4x4_eps0.2_exact_counts.npz",
+        "sha256": "c288e880d2b9c06cb6b57104b9f13801b451c5d2c23a532eca95572dbe1d5a69"
+      },
+      "epsilon": "0.2",
+      "finite_node_certificate": {
+        "path": "certificates/berlin_matched/berlin_26node_l1_eps0.2_exact_dual_v1.npz",
+        "sha256": "0509503a7a0539988626ca0fc6726056372e36db5d826e60a783a616602cee2f"
+      },
+      "nodes": 26,
+      "reports": 26,
+      "row_id": "berlin:4x4:eps=0.2"
+    },
+    {
+      "aipo_selected_mechanism": {
+        "path": "mechanisms/berlin_matched_aipo_4x4_eps0.8_anchors_v1.npz",
+        "sha256": "cfed79d175c2f80bc0840f2ce6b9c31a7c98c95f4a57299cec2e14d9d6cfa617"
+      },
+      "cfem_exact_mechanism": {
+        "path": "mechanisms/berlin_matched_cfem_4x4_eps0.8_exact_counts.npz",
+        "sha256": "d2b6fc76f5538bffa5e006781d863062493daaf5ca6fe0e20cfe61edbf5cd7ff"
+      },
+      "epsilon": "0.8",
+      "finite_node_certificate": {
+        "path": "certificates/berlin_matched/berlin_26node_l1_eps0.8_exact_dual_v1.npz",
+        "sha256": "4dd29db17f417337941a37fe20bfc9137c389fe24acb2a5363336c70bdac0ddc"
+      },
+      "nodes": 26,
+      "reports": 26,
+      "row_id": "berlin:4x4:eps=0.8"
+    },
+    {
+      "aipo_selected_mechanism": {
+        "path": "mechanisms/berlin_matched_aipo_4x4_eps1.6_anchors_v1.npz",
+        "sha256": "beb1dddf19e793ba207bd9db7c03f28a8588418a33b41fe73ca665041a3bd92a"
+      },
+      "cfem_exact_mechanism": {
+        "path": "mechanisms/berlin_matched_cfem_4x4_eps1.6_exact_counts.npz",
+        "sha256": "673cd3318fc10c43a579b8e8ae4f0fbaf02a9c173bd6f80073afce64a8d6ba47"
+      },
+      "epsilon": "1.6",
+      "finite_node_certificate": {
+        "path": "certificates/berlin_matched/berlin_26node_l1_eps1.6_exact_dual_v1.npz",
+        "sha256": "3a22793caf548ffc555553b026271e6079c13ad7e73021459a2c94b9396705c6"
+      },
+      "nodes": 26,
+      "reports": 26,
+      "row_id": "berlin:4x4:eps=1.6"
+    },
+    {
+      "aipo_selected_mechanism": {
+        "path": "mechanisms/berlin_matched_aipo_8x8_eps0.2_anchors_v1.npz",
+        "sha256": "2e829cdd2e13dbfcb099a8bf504264d47e413a37e40664b8fd98bce90756977a"
+      },
+      "cfem_exact_mechanism": {
+        "path": "mechanisms/berlin_matched_cfem_8x8_eps0.2_exact_counts.npz",
+        "sha256": "e4c3d1b395447f093ac5862e06439ad537284ac92877d3777e5c7aecb5bd2409"
+      },
+      "epsilon": "0.2",
+      "finite_node_certificate": {
+        "path": "certificates/berlin_matched/berlin_26node_l1_eps0.2_exact_dual_v1.npz",
+        "sha256": "0509503a7a0539988626ca0fc6726056372e36db5d826e60a783a616602cee2f"
+      },
+      "nodes": 26,
+      "reports": 26,
+      "row_id": "berlin:8x8:eps=0.2"
+    },
+    {
+      "aipo_selected_mechanism": {
+        "path": "mechanisms/berlin_matched_aipo_8x8_eps0.8_anchors_v1.npz",
+        "sha256": "dae734aa0b72b99b455f2bf34c3483281477e538d132ef9161fe2860e5d33d71"
+      },
+      "cfem_exact_mechanism": {
+        "path": "mechanisms/berlin_matched_cfem_8x8_eps0.8_exact_counts.npz",
+        "sha256": "8427f47ca31773eb3b3d9a219e52c158aaaca2c4bff95ecde4a2e1d44cef7131"
+      },
+      "epsilon": "0.8",
+      "finite_node_certificate": {
+        "path": "certificates/berlin_matched/berlin_26node_l1_eps0.8_exact_dual_v1.npz",
+        "sha256": "4dd29db17f417337941a37fe20bfc9137c389fe24acb2a5363336c70bdac0ddc"
+      },
+      "nodes": 26,
+      "reports": 26,
+      "row_id": "berlin:8x8:eps=0.8"
+    },
+    {
+      "aipo_selected_mechanism": {
+        "path": "mechanisms/berlin_matched_aipo_8x8_eps1.6_anchors_v1.npz",
+        "sha256": "bd71366b4f916030acd95e22bc7350e26912fe441e38e8bf1049151580187784"
+      },
+      "cfem_exact_mechanism": {
+        "path": "mechanisms/berlin_matched_cfem_8x8_eps1.6_exact_counts.npz",
+        "sha256": "c9a7a8619ce8c92ac120fcc92962bb5b5bc552d33fcdbe1d7a5a2462080fb7ba"
+      },
+      "epsilon": "1.6",
+      "finite_node_certificate": {
+        "path": "certificates/berlin_matched/berlin_26node_l1_eps1.6_exact_dual_v1.npz",
+        "sha256": "3a22793caf548ffc555553b026271e6079c13ad7e73021459a2c94b9396705c6"
+      },
+      "nodes": 26,
+      "reports": 26,
+      "row_id": "berlin:8x8:eps=1.6"
+    }
+  ],
+  "prior_transfer": {
+    "certificate": {
+      "path": "certificates/berlin_matched/berlin_prior_transfer_coreset13_eps0.8_v1.npz",
+      "sha256": "9316d9d5bc8aa1b51cb6cbf5e715e3591e734a0e716e650c84fb281bfe5d9726"
+    },
+    "mechanism": {
+      "path": "mechanisms/berlin_prior_transfer_coreset13_8x8_eps0.8_exact_counts.npz",
+      "sha256": "094caf7cb943c59056d78f3bbb804c0b886cef6b935abab0d87ac4cdb49ecfec"
+    }
+  },
+  "r10_transfer": {
+    "global_certificate": {
+      "path": "certificates/berlin_matched/berlin_global_transfer_modulus_eps0.8_v1.npz",
+      "sha256": "8febff7977df7dba99cdd967423ceb91b6fbdc315f1b60814077e673dc230457"
+    },
+    "pairwise_certificate": {
+      "path": "certificates/berlin_matched/berlin_pairwise_transfer_coreset13_eps0.8_v1.npz",
+      "sha256": "920a0a67c272709c528b69313f8c0c92a45955858c59d45a601fdd88f83f9e18"
+    }
+  },
+  "r11_population": {
+    "certificate": {
+      "path": "certificates/r11_population/berlin_full_prior_node_lower_eps0.8_v1.npz",
+      "sha256": "34497a4d90149e41ca57f7230b9e739cc0878c8829a07541be0b1890f422e3dd"
+    },
+    "source_global_transfer_certificate": {
+      "path": "certificates/berlin_matched/berlin_global_transfer_modulus_eps0.8_v1.npz",
+      "sha256": "8febff7977df7dba99cdd967423ceb91b6fbdc315f1b60814077e673dc230457"
+    },
+    "source_prior_transfer_certificate": {
+      "path": "certificates/berlin_matched/berlin_prior_transfer_coreset13_eps0.8_v1.npz",
+      "sha256": "9316d9d5bc8aa1b51cb6cbf5e715e3591e734a0e716e650c84fb281bfe5d9726"
+    }
+  },
+  "schema_version": "cfem-r13-semantic-bindings-v1",
+  "source": {
+    "alpha_method": "minimal-binary64-rational-taylor-upper-v1",
+    "alpha_taylor_order": "96",
+    "coords_sha256": "3ffddca611d1479c95fa71a8ac2be04ffb0e6938b21c2aac93fd70d3640db84b",
+    "n_nodes": "26",
+    "n_reports": "26",
+    "prior_exact_sha256": "631d1dd193592d057688cc3c8e20c621a66e6440724b59fc7c8f38d01abd4aaf",
+    "prior_float_sha256": "29ff856e2d661bfd74acdcb27ed52f38b38d0f158dd7c0ba66f983ee5dd3d25a",
+    "source_network_sha256": "b6cec5bb9f15ba0d77924c6d3cf921a057ea478835610b1ae410041cc07b6038",
+    "source_schema_version": "cfem-berlin-source-chain-v1",
+    "source_trips_sha256": "c8c78280f705aa24a2ee4884d56600088a30f899d17412203524c85ecd53552c",
+    "source_zone_sha256": "bb4d947309de7171c10e41f932638768f08b0edca6ccbc7be90be65de6523451",
+    "task_loss_sha256": "d26339abba93152a64d03d34608bdcc1c879ee1a7a93c05e905b190e9b8b867e",
+    "workload_id": "berlin-tiergarten-tntp-26"
+  }
+}

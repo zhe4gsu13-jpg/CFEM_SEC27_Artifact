@@ -1,0 +1,7 @@
+{
+  "delta": 1e-06,
+  "matching": "rho chosen by rho+2sqrt(rho log(1/delta))=epsilon at unit distance",
+  "schema": "cfem-r16-cgp-context-v1",
+  "sobol_power": 18,
+  "warning": "privacy definitions and output spaces differ; table is not a dominance claim"
+}

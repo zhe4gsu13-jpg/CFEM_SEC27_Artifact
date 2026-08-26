@@ -1,0 +1,17 @@
+{
+  "certificate": "certificates/r11_population/berlin_full_prior_node_lower_eps0.8_v1.npz",
+  "certificate_sha256": "34497a4d90149e41ca57f7230b9e739cc0878c8829a07541be0b1890f422e3dd",
+  "deployed_objective": 29.121933776705255,
+  "direct_certified_excess": 1.1536192318806289,
+  "exact_lower": 27.968314544824626,
+  "mechanism_audit_ratio": 0.9998999999999137,
+  "mechanism_sha256": "094caf7cb943c59056d78f3bbb804c0b886cef6b935abab0d87ac4cdb49ecfec",
+  "minimum_exact_reduced_cost": 0.0,
+  "nodes": 26,
+  "outward_coefficients_checked": 325,
+  "r10_transfer_bound": 9.61050116147421,
+  "r9_transfer_bound": 72.63096003859295,
+  "reports": 26,
+  "source_chain": "raw TNTP/CSV -> exact prior/loss -> outward dyadic LP -> rational dual -> signed mechanism -> displayed excess",
+  "status": "PASS"
+}

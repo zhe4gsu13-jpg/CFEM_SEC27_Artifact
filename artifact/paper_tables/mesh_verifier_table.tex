@@ -1,0 +1,13 @@
+\begin{tabular}{@{}lll@{}}\toprule
+Serialized case & outcome & decisive diagnostic\\\midrule
+valid regular mesh & accept & all checks pass\\
+duplicate vertex & reject & unused, duplicate\\
+repeated-index element & reject & degenerate, coverage, locator\\
+missing triangle / gap & reject & coverage, locator\\
+duplicate triangle / overlap & reject & coverage, overlap, connectivity\\
+duplicated interface & reject & duplicate, connectivity\\
+shifted deployment locator & reject & locator\\
+nonfinite unused vertex & reject & nonfinite, unused\\
+unused outside vertex & reject & unused, outside\\
+near duplicate across bins & reject & unused, duplicate\\
+\bottomrule\end{tabular}

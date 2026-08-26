@@ -1,0 +1,7 @@
+\begin{tabular}{@{}lrrrrrl@{}}\toprule
+Method & $V$ & cells & $K$ & variables & inequalities & note\\\midrule
+CFEM-Poly16 & 49 & 72 & 16 & 784 & 55,296 & 16 facets\\
+CFEM-ExactCone & 49 & 72 & 16 & 784 & 30,660 & final separated master\\
+AIPO-Cert & 49 & 36 & 16 & 784 & 2,688 & per LP; 37 allocations\\
+Grid-LP & 49 & 49 & 16 & 784 & 37,632 & unsafe deployment\\
+\bottomrule\end{tabular}

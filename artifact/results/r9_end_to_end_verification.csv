@@ -1,0 +1,3 @@
+certificate,sha256,outputs,minimum_exact_reduced_cost,finite_lower,finite_upper,exact_audit_ratio,continuous_population_lower,deployed_population_upper,end_to_end_excess_bound,status
+square_m2_end_to_end_v1.npz,f400c42a2d964f9a831e7fc10aee36226cc7b4b8e26fd7d1372c03906f1fe0ff,9,0.0,0.4999999999999983,0.500000000000333,0.0,-0.01625000000000172,0.5162500000003329,0.5325000000003347,PASS
+square_m4_end_to_end_v1.npz,b4d023c61aaaa4289129e1af7f9dad80585894ddcfcc5df8bee3c17d50d1f2e9,25,0.0,0.4241295332721808,0.4312418807550379,0.9998999999999032,0.15787953327218077,0.4474918807550379,0.2896123474828571,PASS

@@ -1,0 +1,12 @@
+{
+  "construction_seconds": 1.0937125150001066,
+  "delta": 0.0,
+  "directions": 8,
+  "epsilon": 1.6,
+  "epsilon_audit": 1.5984000000000007,
+  "expected_l2_error": 1.626625455417591,
+  "mechanism_file": "cfem_identity_p2_eps1.6_n6_m8.npz",
+  "mesh_n": 6,
+  "method": "CFEM",
+  "privacy": "pure p=2 mDP"
+}

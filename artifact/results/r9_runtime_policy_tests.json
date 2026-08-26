@@ -1,0 +1,39 @@
+{
+  "adversarial_rejections": [
+    {
+      "message": "non-finite binary64 coordinate",
+      "name": "nonfinite-query",
+      "status": "rejected-as-designed"
+    },
+    {
+      "message": "query-coordinate magnitude policy exceeded",
+      "name": "query-magnitude-cap",
+      "status": "rejected-as-designed"
+    },
+    {
+      "message": "query is outside the signed triangulated domain",
+      "name": "outside-domain-query",
+      "status": "rejected-as-designed"
+    },
+    {
+      "message": "signed release exceeds the archive-size policy",
+      "name": "pre-read-archive-cap",
+      "status": "rejected-as-designed"
+    }
+  ],
+  "maximum_sampler_denominator_bits": 157,
+  "policy_version": "cfem-runtime-policy-v2",
+  "resource_policy": {
+    "max_archive_bytes": 268435456,
+    "max_coordinate_abs": 1000000000000.0,
+    "max_count_entries": 8500000,
+    "max_outputs": 4096,
+    "max_query_fraction_bits": 1200,
+    "max_triangles": 2048,
+    "max_uncompressed_bytes": 536870912,
+    "max_vertices": 4096
+  },
+  "runtime_version": "3.2.0",
+  "shared_denominator_equivalence_queries": 142,
+  "valid_k128_load": "passed"
+}

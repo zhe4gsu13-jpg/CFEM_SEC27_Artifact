@@ -1,0 +1,36 @@
+{
+  "accessed_utc_date": "2026-08-05",
+  "academic_use_terms": "Transportation Networks for Research states that donated datasets are for academic research purposes and require source attribution.",
+  "dataset": "Berlin-Tiergarten",
+  "dimensions": {
+    "directed_links": 766,
+    "nodes": 361,
+    "od_flow": 10754.870000000004,
+    "zones": 26
+  },
+  "files": [
+    {
+      "artifact_path": "data/berlin-tiergarten_net.tntp",
+      "git_blob_sha1": "24c242fab3cdedf2012b30f03580d702561a324a",
+      "sha256": "b6cec5bb9f15ba0d77924c6d3cf921a057ea478835610b1ae410041cc07b6038",
+      "upstream_path": "Berlin-Tiergarten/berlin-tiergarten_net.tntp"
+    },
+    {
+      "artifact_path": "data/berlin-tiergarten_trips.tntp",
+      "git_blob_sha1": "86cc50464a4cf78023b0a8e8a01fb503db41a9c5",
+      "sha256": "c8c78280f705aa24a2ee4884d56600088a30f899d17412203524c85ecd53552c",
+      "upstream_path": "Berlin-Tiergarten/berlin-tiergarten_trips.tntp"
+    },
+    {
+      "artifact_path": "data/berlin-tiergarten_zone_nodes.csv",
+      "derived_from_git_blob_sha1": "942c76be50aa66cfc44318d293a3b23238afe32b",
+      "derivation": "CSV transcription of rows 1 through 26 from Berlin-Tiergarten/berlin-tiergarten_node.tntp; these rows are the 26 zone coordinates.",
+      "sha256": "bb4d947309de7171c10e41f932638768f08b0edca6ccbc7be90be65de6523451",
+      "upstream_path": "Berlin-Tiergarten/berlin-tiergarten_node.tntp"
+    }
+  ],
+  "repository": "bstabler/TransportationNetworks",
+  "source_attribution": "Provided by Rolf Moehring, Andreas Schulz, Nicolas Stier-Moses, and Stefan Gnutzmann; TNTP version prepared by Hillel Bar-Gera. The repository states that the network was used, among other things, by Jahn et al., Operations Research 53(4):600-616, 2005.",
+  "source_commit_policy": "Files are pinned by upstream Git blob SHA-1 and artifact SHA-256 rather than by a mutable branch name.",
+  "upstream_repository_url": "https://github.com/bstabler/TransportationNetworks"
+}

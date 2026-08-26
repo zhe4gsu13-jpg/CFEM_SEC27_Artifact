@@ -1,0 +1,40 @@
+## verify_continuous_dual_city.py
+{"absolute_gap": 3.6831529345745575, "certificate": "manhattan_K8_eps0.8_red0_rt0_v1.npz", "city": "manhattan", "dual_variables": 505, "exact_audit_ratio": 0.999899999999584, "exact_lower": 1.3165994765959308, "exact_upper": 4.999752411170489, "level": 0, "minimum_exact_dual_slack": 0.0, "outputs": 8, "sha256": "dd3d7ed8a0cad24c8fdc6e60fa1405c168a0045f510965a3c6b32523e9742270", "status": "PASS", "triangles": 57, "vertices": 59}
+{"absolute_gap": 2.1954982115559663, "certificate": "manhattan_K8_eps0.8_red1_rt0_v1.npz", "city": "manhattan", "dual_variables": 2492, "exact_audit_ratio": 0.99989999999969, "exact_lower": 2.3881284126927373, "exact_upper": 4.583626624248703, "level": 1, "minimum_exact_dual_slack": 0.0, "outputs": 8, "sha256": "a54bdeda228ae553fe7431872215131c17588e651cebc8a75b730498f3262092", "status": "PASS", "triangles": 228, "vertices": 174}
+{"absolute_gap": 6.431710334859621, "certificate": "san_francisco_K8_eps0.8_red0_rt0_v1.npz", "city": "san_francisco", "dual_variables": 199, "exact_audit_ratio": 0.9998999999995976, "exact_lower": 0.6984047105862388, "exact_upper": 7.1301150454458595, "level": 0, "minimum_exact_dual_slack": 0.0, "outputs": 8, "sha256": "3d6d357b075045393f86ac04b159c5e172decf6c57955ea22e0192734461ed9b", "status": "PASS", "triangles": 23, "vertices": 25}
+{"absolute_gap": 4.23376272908285, "certificate": "san_francisco_K8_eps0.8_red1_rt0_v1.npz", "city": "san_francisco", "dual_variables": 996, "exact_audit_ratio": 0.9998999999995559, "exact_lower": 2.570154328486954, "exact_upper": 6.803917057569804, "level": 1, "minimum_exact_dual_slack": 0.0, "outputs": 8, "sha256": "33560a3cde1d784e7d770a91c2282eaf7fe813574857ebc61688fb0b9c495048", "status": "PASS", "triangles": 92, "vertices": 72}
+{"absolute_gap": 4.526796164806968, "certificate": "washington_dc_K8_eps0.8_red0_rt0_v1.npz", "city": "washington_dc", "dual_variables": 370, "exact_audit_ratio": 0.9998999999996298, "exact_lower": 0.6473484891451996, "exact_upper": 5.174144653952168, "level": 0, "minimum_exact_dual_slack": 0.0, "outputs": 8, "sha256": "5f2f33928e42580af9daf932ca8d82c56938641625fcdbc867a1c716327378b5", "status": "PASS", "triangles": 42, "vertices": 44}
+{"absolute_gap": 2.565231595626158, "certificate": "washington_dc_K8_eps0.8_red1_rt0_v1.npz", "city": "washington_dc", "dual_variables": 1832, "exact_audit_ratio": 0.9998999999996807, "exact_lower": 2.4017620513473394, "exact_upper": 4.966993646973497, "level": 1, "minimum_exact_dual_slack": 0.0, "outputs": 8, "sha256": "bf96b776c8c5dac5f2de3aa686809c397689a96b62d826c44f54ce2eed4ea8cd", "status": "PASS", "triangles": 168, "vertices": 129}
+
+
+## verify_end_to_end_certificate.py
+{"certificate": "square_m2_end_to_end_v1.npz", "continuous_population_lower": -0.01625000000000172, "deployed_population_upper": 0.5162500000003329, "end_to_end_excess_bound": 0.5325000000003347, "exact_audit_ratio": 0.0, "finite_lower": 0.4999999999999983, "finite_upper": 0.500000000000333, "minimum_exact_reduced_cost": 0.0, "outputs": 9, "sha256": "f400c42a2d964f9a831e7fc10aee36226cc7b4b8e26fd7d1372c03906f1fe0ff", "status": "PASS"}
+{"certificate": "square_m4_end_to_end_v1.npz", "continuous_population_lower": 0.15787953327218077, "deployed_population_upper": 0.4474918807550379, "end_to_end_excess_bound": 0.2896123474828571, "exact_audit_ratio": 0.9998999999999032, "finite_lower": 0.4241295332721808, "finite_upper": 0.4312418807550379, "minimum_exact_reduced_cost": 0.0, "outputs": 25, "sha256": "b4d023c61aaaa4289129e1af7f9dad80585894ddcfcc5df8bee3c17d50d1f2e9", "status": "PASS"}
+
+
+## verify_berlin_aipo_matched.py
+{"aipo_deployed": 29.531637141378745, "aipo_normalized_epsilon_bound": 2.0860746779802332e-15, "aipo_surrogate": 29.531637141378745, "anchors": 25, "cfem_exact_audit_ratio": 0.9998999999999151, "cfem_exact_upper": 29.462363376418214, "cfem_reduction_vs_aipo_pct": 0.23457475326847943, "common_outward_relaxed_exact_lower": 29.433321040767915, "epsilon": 0.2, "grid": "4x4", "minimum_exact_dual_reduced_cost": 0.0, "outward_coefficients_checked": 325, "status": "PASS"}
+{"aipo_deployed": 29.10596627238081, "aipo_normalized_epsilon_bound": 0.7999200000000014, "aipo_surrogate": 29.110939418606634, "anchors": 25, "cfem_exact_audit_ratio": 0.9998999999999039, "cfem_exact_upper": 28.71881523892487, "cfem_reduction_vs_aipo_pct": 1.3301432078663522, "common_outward_relaxed_exact_lower": 27.968314544824644, "epsilon": 0.8, "grid": "4x4", "minimum_exact_dual_reduced_cost": 0.0, "outward_coefficients_checked": 325, "status": "PASS"}
+{"aipo_deployed": 28.094450705381433, "aipo_normalized_epsilon_bound": 1.5998400000000015, "aipo_surrogate": 28.113482160745562, "anchors": 25, "cfem_exact_audit_ratio": 0.9998999999998878, "cfem_exact_upper": 26.99677059491963, "cfem_reduction_vs_aipo_pct": 3.907106502892199, "common_outward_relaxed_exact_lower": 22.68649682061632, "epsilon": 1.6, "grid": "4x4", "minimum_exact_dual_reduced_cost": 0.0, "outward_coefficients_checked": 325, "status": "PASS"}
+{"aipo_deployed": 29.531637141378745, "aipo_normalized_epsilon_bound": 3.337719484768373e-15, "aipo_surrogate": 29.531637141378745, "anchors": 81, "cfem_exact_audit_ratio": 0.9998999999999232, "cfem_exact_upper": 29.45040602922105, "cfem_reduction_vs_aipo_pct": 0.2750647103268, "common_outward_relaxed_exact_lower": 29.433321040767915, "epsilon": 0.2, "grid": "8x8", "minimum_exact_dual_reduced_cost": 0.0, "outward_coefficients_checked": 325, "status": "PASS"}
+{"aipo_deployed": 29.101366743535404, "aipo_normalized_epsilon_bound": 0.7999200000000014, "aipo_surrogate": 29.102944255810506, "anchors": 81, "cfem_exact_audit_ratio": 0.9998999999999139, "cfem_exact_upper": 28.46899589065303, "cfem_reduction_vs_aipo_pct": 2.172993655093014, "common_outward_relaxed_exact_lower": 27.968314544824644, "epsilon": 0.8, "grid": "8x8", "minimum_exact_dual_reduced_cost": 0.0, "outward_coefficients_checked": 325, "status": "PASS"}
+{"aipo_deployed": 28.101836954529524, "aipo_normalized_epsilon_bound": 1.599840000000004, "aipo_surrogate": 28.107757135820158, "anchors": 81, "cfem_exact_audit_ratio": 0.9998999999999049, "cfem_exact_upper": 25.88583855862255, "cfem_reduction_vs_aipo_pct": 7.885599790122599, "common_outward_relaxed_exact_lower": 22.68649682061632, "epsilon": 1.6, "grid": "8x8", "minimum_exact_dual_reduced_cost": 0.0, "outward_coefficients_checked": 325, "status": "PASS"}
+{"all_passed": true, "maximum_gain_pct": 7.885599790122599, "minimum_gain_pct": 0.23457475326847943, "rows": 6, "source_chain": "raw TNTP/CSV -> dyadic objective/alpha -> exact dual/mechanism -> displayed row"}
+
+
+## verify_berlin_prior_transfer.py
+{
+  "audit_ratio": 0.9998999999999137,
+  "bound": 72.63096003859295,
+  "certificate_sha256": "9316d9d5bc8aa1b51cb6cbf5e715e3591e734a0e716e650c84fb281bfe5d9726",
+  "finite_width": 0.9070793060134474,
+  "mechanism_sha256": "094caf7cb943c59056d78f3bbb804c0b886cef6b935abab0d87ac4cdb49ecfec",
+  "outward_coefficients_checked": 325,
+  "population_objective": 29.121933776705255,
+  "rho": 0.17681252360279576,
+  "selected": 13,
+  "status": "PASS",
+  "transfer": 71.7238807325795,
+  "zones": 26
+}
+

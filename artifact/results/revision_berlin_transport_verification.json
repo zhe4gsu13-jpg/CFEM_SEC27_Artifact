@@ -1,0 +1,70 @@
+{
+  "checked_source_hashes": [
+    {
+      "file": "data/berlin-tiergarten_net.tntp",
+      "sha256": "b6cec5bb9f15ba0d77924c6d3cf921a057ea478835610b1ae410041cc07b6038"
+    },
+    {
+      "file": "data/berlin-tiergarten_trips.tntp",
+      "sha256": "c8c78280f705aa24a2ee4884d56600088a30f899d17412203524c85ecd53552c"
+    },
+    {
+      "file": "data/berlin-tiergarten_zone_nodes.csv",
+      "sha256": "bb4d947309de7171c10e41f932638768f08b0edca6ccbc7be90be65de6523451"
+    }
+  ],
+  "maximum_baseline_error": 2.1316282072803006e-14,
+  "maximum_budget_ratio": 0.9999000000096121,
+  "maximum_utility_error": 2.1316282072803006e-14,
+  "mechanism_audits": [
+    {
+      "audit_ratio": 2.220446049250313e-15,
+      "epsilon": 0.2,
+      "file": "mechanisms/berlin_tiergarten_level0_K26_eps0.2_intrinsic_l1.npz",
+      "mesh_level": 0,
+      "utility": 50.91507374329397
+    },
+    {
+      "audit_ratio": 2.220446049250313e-15,
+      "epsilon": 0.2,
+      "file": "mechanisms/berlin_tiergarten_level1_K26_eps0.2_intrinsic_l1.npz",
+      "mesh_level": 1,
+      "utility": 50.91507374329397
+    },
+    {
+      "audit_ratio": 0.9999000000000177,
+      "epsilon": 0.8,
+      "file": "mechanisms/berlin_tiergarten_level0_K26_eps0.8_intrinsic_l1.npz",
+      "mesh_level": 0,
+      "utility": 49.79371855852333
+    },
+    {
+      "audit_ratio": 0.9999000000096121,
+      "epsilon": 0.8,
+      "file": "mechanisms/berlin_tiergarten_level1_K26_eps0.8_intrinsic_l1.npz",
+      "mesh_level": 1,
+      "utility": 49.77760421028298
+    },
+    {
+      "audit_ratio": 0.9999000000000238,
+      "epsilon": 1.6,
+      "file": "mechanisms/berlin_tiergarten_level0_K26_eps1.6_intrinsic_l1.npz",
+      "mesh_level": 0,
+      "utility": 43.286795419832146
+    },
+    {
+      "audit_ratio": 0.9999000000000299,
+      "epsilon": 1.6,
+      "file": "mechanisms/berlin_tiergarten_level1_K26_eps1.6_intrinsic_l1.npz",
+      "mesh_level": 1,
+      "utility": 43.20238199193362
+    }
+  ],
+  "mechanism_count": 6,
+  "network_links": 766,
+  "network_nodes": 361,
+  "od_total": 10754.869999999999,
+  "schema": "cfem-berlin-transport-verification-v1",
+  "status": "PASS",
+  "zones": 26
+}

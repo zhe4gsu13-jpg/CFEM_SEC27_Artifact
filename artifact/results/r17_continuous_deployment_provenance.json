@@ -1,0 +1,14 @@
+{
+  "benchmarks": [
+    "grid",
+    "corridor",
+    "bridges"
+  ],
+  "continuous_guarantee": "pure p=1 mDP after serialized P1 replay",
+  "epsilon": 0.8,
+  "mesh_n": 12,
+  "nearest_cell_rule": "any nonzero neighboring probability jump yields unbounded epsilon as cross-boundary separation tends to zero",
+  "projection_is_not_cfem_objective": true,
+  "repair_objective": "prior-weighted nodewise L1 distance to retained LP+BD table",
+  "schema": "cfem-r17-continuous-deployment-provenance-v1"
+}

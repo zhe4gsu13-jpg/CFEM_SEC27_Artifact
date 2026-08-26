@@ -1,0 +1,6 @@
+# Optional: needed only to recreate data/city_boundaries_projected.json from
+# the Basemap county shapefile. Verification and all archived city runs use the
+# bundled transformed polygons and do not require these packages.
+geopandas==1.1.2
+pyproj==3.7.2
+basemap-data==2.0.0

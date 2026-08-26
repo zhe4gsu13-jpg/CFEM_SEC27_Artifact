@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lr@{}}
+\toprule
+Check & Result \\
+\midrule
+Signed release audits & 16/16 pass \\ 
+Tampered release bytes & rejected before parse \\ 
+Wrong pinned key & rejected \\ 
+Re-signed duplicate archive member & rejected before array parse \\ 
+Re-signed malformed mesh & rejected \\ 
+Re-signed unused/duplicate vertices & rejected \\ 
+Re-signed privacy-invalid field & rejected \\ 
+Exact vertex/edge queries & 547 normalized \\ 
+Float differential (1,000) & max abs 1.110e-16 \\ 
+\bottomrule
+\end{tabular}

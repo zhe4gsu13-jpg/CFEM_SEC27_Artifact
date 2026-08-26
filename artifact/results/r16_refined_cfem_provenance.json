@@ -1,0 +1,28 @@
+{
+  "coverage": {
+    "benchmarks": [
+      "grid",
+      "corridor",
+      "bridges"
+    ],
+    "epsilons": [
+      0.2,
+      0.8,
+      1.6
+    ],
+    "metric_p": 1,
+    "rows": 9
+  },
+  "guarantee": "pure continuous p=1 mDP; exact serialized P1 audit",
+  "policy": {
+    "active_threshold": 1e-09,
+    "final_mesh_n": 24,
+    "per_row_baseline_tuning": false,
+    "process_isolation": "one fresh worker per workload-budget row",
+    "same_policy_all_r16_rows": true,
+    "screen_mesh_n": 12,
+    "selected_after_r15_pilot": true,
+    "tie_break": 1e-10
+  },
+  "schema": "cfem-r16-refined-provenance-v1"
+}

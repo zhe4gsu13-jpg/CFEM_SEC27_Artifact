@@ -1,0 +1,19 @@
+{
+  "global": {
+    "certificate": "certificates/berlin_matched/berlin_global_transfer_modulus_eps0.8_v1.npz",
+    "cuts": 16900,
+    "global_mdp_transfer_modulus": 6.192199208533376,
+    "minimum_exact_reduced_cost": 0.0,
+    "new_excess_bound": 9.61050116147421,
+    "sha256": "8febff7977df7dba99cdd967423ceb91b6fbdc315f1b60814077e673dc230457"
+  },
+  "pairwise": {
+    "certificate": "certificates/berlin_matched/berlin_pairwise_transfer_coreset13_eps0.8_v1.npz",
+    "exact_pairwise_transfer": 13.08111899152931,
+    "minimum_exact_reduced_cost": 0.0,
+    "new_excess_bound": 16.499420944470142,
+    "pairs": 26,
+    "sha256": "920a0a67c272709c528b69313f8c0c92a45955858c59d45a601fdd88f83f9e18"
+  },
+  "status": "PASS: exact source-bound transfer certificates replayed"
+}

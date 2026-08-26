@@ -1,0 +1,8 @@
+{
+  "archives_replayed": 12,
+  "complete_policy_mechanisms_replayed": 48,
+  "evidence_boundary": "four complete feasible mechanisms per matched row are replayed; the experiment fixes the 1e-6 positivity floor and surrogate start and does not certify a nonlinear global optimum",
+  "schema": "cfem-r14-aipo-support-sensitivity-verification-v1",
+  "status": "PASS",
+  "winner_sign_stable_rows": 12
+}

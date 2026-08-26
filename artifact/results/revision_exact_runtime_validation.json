@@ -1,0 +1,235 @@
+{
+  "benchmark": {
+    "authenticated_load_and_exact_audit_seconds_max": 0.1179471509994982,
+    "authenticated_load_and_exact_audit_seconds_median": 0.1158318739999231,
+    "authenticated_load_and_exact_audit_seconds_min": 0.1144162489999871,
+    "authenticated_load_and_exact_audit_seconds_q1": 0.1154458000000886,
+    "authenticated_load_and_exact_audit_seconds_q3": 0.1169301879999693,
+    "edge_midpoint_queries": 120,
+    "exact_probability_seconds_max": 1.443155335000483,
+    "exact_probability_seconds_median": 1.41948309000054,
+    "exact_probability_seconds_min": 1.4019486039996991,
+    "exact_probability_seconds_q1": 1.4126044120002916,
+    "exact_probability_seconds_q3": 1.420324286000323,
+    "exact_queries_per_second_median": 1528.02102066547,
+    "exact_sample_count_per_repeat": 250,
+    "exact_samples_per_second_median": 1448.9494284950458,
+    "exact_sampling_seconds_max": 0.1769152180004312,
+    "exact_sampling_seconds_median": 0.1725388029999521,
+    "exact_sampling_seconds_min": 0.1703998820003107,
+    "exact_sampling_seconds_q1": 0.1713862590004282,
+    "exact_sampling_seconds_q3": 0.1747108749996186,
+    "float_queries_per_second_median": 1959.3465951819203,
+    "float_reference_seconds_max": 1.1470488189997925,
+    "float_reference_seconds_median": 1.107001694000246,
+    "float_reference_seconds_min": 1.1037128509997274,
+    "float_reference_seconds_q1": 1.1040373089999775,
+    "float_reference_seconds_q3": 1.1105111449996912,
+    "float_speedup_median": 1.282277251872231,
+    "max_probability_difference": 1.1102230246251563e-16,
+    "queries": 2169,
+    "random_queries": 2000,
+    "release": "corridor_p2_eps0.8_CFEM-ExactRelease_n6.npz",
+    "repetitions": 5,
+    "vertex_queries": 49
+  },
+  "cases": [
+    {
+      "case": "tampered_release_bytes",
+      "result": "rejected before parse"
+    },
+    {
+      "case": "wrong_trust_anchor",
+      "result": "rejected"
+    },
+    {
+      "case": "resigned_duplicate_archive_member",
+      "result": "rejected before array parse"
+    },
+    {
+      "case": "resigned_malformed_mesh",
+      "result": "rejected by exact mesh audit"
+    },
+    {
+      "case": "resigned_privacy_invalid",
+      "result": "rejected by exact cone/support audit"
+    },
+    {
+      "case": "resigned_unused_vertex",
+      "result": "rejected by exact mesh audit"
+    },
+    {
+      "case": "resigned_duplicate_vertex",
+      "result": "rejected by exact mesh audit"
+    },
+    {
+      "case": "exact_vertex_edge_queries",
+      "result": "547 normalized"
+    },
+    {
+      "case": "exact_sampler_intervals",
+      "result": "16 nonempty intervals"
+    },
+    {
+      "case": "independent_float_differential_1000",
+      "result": "max abs 1.110e-16"
+    }
+  ],
+  "manhattan_exact_vertex_edge_queries": 378,
+  "manhattan_k64_outputs": 64,
+  "manhattan_k64_release_sha256": "7e2139dddf65473ae59633db62af41ddeedfc80b43bc9c18ce04e4941fde7967",
+  "manhattan_k64_triangles": 159,
+  "maximum_exact_audit_ratio": 0.9999999999998268,
+  "p1_release_count": 3,
+  "p2_release_count": 13,
+  "release_audits": [
+    {
+      "audit_ratio": 0.9999999999993616,
+      "benchmark": "bridges",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "bridges_p2_eps0.2_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999982381,
+      "benchmark": "bridges",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "bridges_p2_eps0.8_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999990319,
+      "benchmark": "bridges",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "bridges_p2_eps1.6_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9998999999999805,
+      "benchmark": "city_manhattan",
+      "mesh": "exact mesh valid",
+      "metric_p": 1,
+      "outputs": 64,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "city_manhattan_adaptive2_K64_CFEM-ExactRelease.npz"
+    },
+    {
+      "audit_ratio": 0.9998999990901256,
+      "benchmark": "city_manhattan",
+      "mesh": "exact mesh valid",
+      "metric_p": 1,
+      "outputs": 128,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "city_manhattan_fixed_adaptive2mesh_K128_CFEM-ExactRelease.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999996726,
+      "benchmark": "corridor",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "corridor_p2_eps0.2_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999996032,
+      "benchmark": "corridor",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "corridor_p2_eps0.8_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999995995,
+      "benchmark": "corridor",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "corridor_p2_eps1.6_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999998268,
+      "benchmark": "grid",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "grid_p2_eps0.2_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999995294,
+      "benchmark": "grid",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "grid_p2_eps0.4_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.999999999999806,
+      "benchmark": "grid",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "grid_p2_eps0.6_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9989999999998153,
+      "benchmark": "grid",
+      "mesh": "exact mesh valid",
+      "metric_p": 1,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "grid_p1_eps0.8_CFEM-ExactRelease_n6_m8.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999996009,
+      "benchmark": "grid",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "grid_p2_eps0.8_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999992802,
+      "benchmark": "grid",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "grid_p2_eps1.0_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999995248,
+      "benchmark": "grid",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "grid_p2_eps1.2_CFEM-ExactRelease_n6.npz"
+    },
+    {
+      "audit_ratio": 0.9999999999992473,
+      "benchmark": "grid",
+      "mesh": "exact mesh valid",
+      "metric_p": 2,
+      "outputs": 16,
+      "privacy": "all cones valid in exact rational arithmetic",
+      "release": "grid_p2_eps1.6_CFEM-ExactRelease_n6.npz"
+    }
+  ],
+  "release_count": 16,
+  "representative_exact_vertex_edge_queries": 169,
+  "schema": "cfem-release-v3-validation-v1",
+  "status": "PASS"
+}

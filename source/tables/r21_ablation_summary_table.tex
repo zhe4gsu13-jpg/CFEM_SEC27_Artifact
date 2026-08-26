@@ -1,0 +1,11 @@
+\begin{tabular}{@{}lll@{}}
+\toprule
+Internal change & measured effect & cost / boundary \\
+\midrule
+12-to-24 screen/refine & 6.1\% median loss reduction & 1.0--17.7\% across 9 rows \\
+RT0 $\rightarrow$ BDM1 at 128 triangles & 68.3\% narrower exact width & 0.650 s candidate generation \\
+RT0 $\rightarrow$ RT1/Bernstein & 91.3\% narrower exact width & 23.063 s candidate generation \\
+uniform red $\rightarrow$ adaptive two rounds & 36.9--40.8\% fewer triangles & 5.5--8.7\% narrower intervals \\
+$K=16\rightarrow128$ signed runtime & 3.45$\rightarrow$5.56 ms p50 & audit ratio remains 0.9999 \\
+\bottomrule
+\end{tabular}

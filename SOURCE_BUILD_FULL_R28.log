@@ -1,0 +1,2449 @@
+pdflatex -halt-on-error CFEM_USENIX27_R28.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./CFEM_USENIX27_R28.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./usenix-2020-09.sty
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/mathptmx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ptm.fd))
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pslatex/pslatex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/breakurl/breakurl.sty
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty))
+
+Package breakurl Warning: You are using breakurl while processing via pdflatex.
+
+(breakurl)                \burl will be just a synonym of \url.
+(breakurl)                 on input line 48.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/cite/cite.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/cleveref/cleveref.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/aliascnt.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+No file CFEM_USENIX27_R28.aux.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omspzccm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+
+Package microtype Warning: \nonfrenchspacing is active. Adjustment of
+(microtype)                interword spacing will disable it. You might want
+(microtype)                to add `\microtypecontext{spacing=nonfrench}'
+(microtype)                to your preamble.
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptmcm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omlptmcm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omxpsycm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+LaTeX Warning: Citation `chatzikokolakis2013metrics' on page 1 undefined on inp
+ut line 254.
+
+
+LaTeX Warning: Citation `andres2013geo' on page 1 undefined on input line 254.
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 1 undefined on input lin
+e 256.
+
+
+
+LaTeX Warning: Citation `qiu2026aipo' on page 1 undefined on input line 266.
+
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-
+dist/fonts/enc/dvips/base/8r.enc}]
+
+LaTeX Warning: Citation `koufogiannis2015optimality' on page 2 undefined on inp
+ut line 295.
+
+
+LaTeX Warning: Citation `ern2016mollification' on page 2 undefined on input lin
+e 297.
+
+
+LaTeX Warning: Citation `raviart1977mixed' on page 2 undefined on input line 29
+7.
+
+
+LaTeX Warning: Citation `sion1958minimax' on page 2 undefined on input line 297
+.
+
+
+LaTeX Warning: Citation `henrion2024occupation' on page 2 undefined on input li
+ne 297.
+
+
+Underfull \hbox (badness 2269) in paragraph at lines 318--326
+ []\T1/ptm/b/n/10 (+20) Higher-order, ex-actly re-playable lower bounds.[] \T1/
+ptm/m/n/10 (+20) We
+
+LaTeX Warning: Citation `qiu2026aipo' on page 2 undefined on input line 331.
+
+
+LaTeX Warning: Citation `imola2022balancing' on page 2 undefined on input line 
+331.
+
+
+LaTeX Warning: Citation `qiu2024benders' on page 2 undefined on input line 331.
+
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 2 undefined on input lin
+e 331.
+
+
+LaTeX Warning: Citation `qiu2022vlp' on page 2 undefined on input line 331.
+
+
+LaTeX Warning: Citation `liu2025panda' on page 2 undefined on input line 337.
+
+
+LaTeX Warning: Citation `qiu2025lrgeo' on page 2 undefined on input line 337.
+
+
+LaTeX Warning: Citation `lu2024eureka' on page 2 undefined on input line 340.
+
+
+LaTeX Warning: Citation `askin2025fdp' on page 2 undefined on input line 340.
+
+
+LaTeX Warning: Citation `xiang2025bits' on page 2 undefined on input line 340.
+
+
+
+[2]
+
+LaTeX Warning: Reference `lem:support' on page 1 undefined on input line 401.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Integer counts, ex-act ge-om-e-
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Explicit de-ploy-
+
+Underfull \hbox (badness 7814) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Unknown pop-u-la-
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Trusted ver-i-fier/store and two
+
+Underfull \hbox (badness 7981) in paragraph at lines 455--455
+\T1/ptm/m/n/9 (+20) ness ad-di-tion-ally needs signer
+
+
+LaTeX Warning: Reference `app:runtime' on page 1 undefined on input line 500.
+
+
+LaTeX Warning: Citation `koufogiannis2015optimality' on page 3 undefined on inp
+ut line 508.
+
+
+LaTeX Warning: Citation `ern2016mollification' on page 3 undefined on input lin
+e 512.
+
+
+LaTeX Warning: Reference `eq:mdp' on page 1 undefined on input line 517.
+
+
+[3]
+
+LaTeX Warning: Reference `eq:collar-move' on page 1 undefined on input line 558
+.
+
+
+LaTeX Warning: Reference `eq:collar-derivative' on page 1 undefined on input li
+ne 559.
+
+
+LaTeX Warning: Reference `eq:mdp' on page 1 undefined on input line 565.
+
+
+LaTeX Warning: Reference `eq:relative-cone' on page 1 undefined on input line 5
+79.
+
+
+LaTeX Warning: Reference `lem:interior-path' on page 1 undefined on input line 
+581.
+
+
+LaTeX Warning: Reference `app:path-proof' on page 1 undefined on input line 583
+.
+
+
+
+LaTeX Warning: Reference `eq:relative-cone' on page 1 undefined on input line 6
+04.
+
+
+LaTeX Warning: Reference `thm:relative' on page 1 undefined on input line 605.
+
+
+LaTeX Warning: Reference `thm:continuous-dual' on page 1 undefined on input lin
+e 613.
+
+
+LaTeX Warning: Reference `thm:consistency' on page 1 undefined on input line 61
+3.
+
+
+LaTeX Warning: Reference `thm:relative' on page 1 undefined on input line 619.
+
+
+[4]
+
+LaTeX Warning: Reference `app:consistency' on page 1 undefined on input line 65
+0.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 665--668
+[]\T1/ptm/b/n/10 (+20) Theorem 3.7 \T1/ptm/m/n/10 (+20) (Wasser-stein/report-ne
+t fall-back)\T1/ptm/b/n/10 (+20) . []\T1/ptm/m/it/10 (+20) If
+
+
+LaTeX Warning: Reference `app:end-to-end' on page 1 undefined on input line 729
+.
+
+
+Underfull \hbox (badness 2158) in paragraph at lines 731--731
+[]\T1/ptm/b/n/12 (+20) Exact oc-cu-pa-tion lift and quan-ti-ta-tive
+
+LaTeX Warning: Reference `eq:fiber' on page 1 undefined on input line 754.
+
+
+LaTeX Warning: Reference `eq:fiber' on page 1 undefined on input line 755.
+
+
+[5]
+
+LaTeX Warning: Reference `eq:mdp' on page 1 undefined on input line 765.
+
+
+LaTeX Warning: Reference `thm:relative' on page 1 undefined on input line 765.
+
+
+LaTeX Warning: Citation `sion1958minimax' on page 6 undefined on input line 793
+.
+
+
+LaTeX Warning: Reference `eq:strong-dual-min' on page 1 undefined on input line
+ 796.
+
+
+LaTeX Warning: Reference `eq:strong-dual-lambda' on page 1 undefined on input l
+ine 797.
+
+
+LaTeX Warning: Reference `app:continuous-dual' on page 1 undefined on input lin
+e 800.
+
+
+Underfull \hbox (badness 6063) in paragraph at lines 790--801
+[]\T1/ptm/m/n/10 (+20) The com-pact con-vex fiber makes fixed-
+
+
+LaTeX Warning: Reference `app:higher-order' on page 1 undefined on input line 8
+43.
+
+
+LaTeX Warning: Reference `app:higher-order' on page 1 undefined on input line 8
+93.
+
+
+[6]
+
+LaTeX Warning: Reference `thm:vanishing-bracket' on page 1 undefined on input l
+ine 929.
+
+
+LaTeX Warning: Reference `prop:anytime' on page 1 undefined on input line 931.
+
+
+
+LaTeX Warning: Reference `thm:vanishing-bracket' on page 1 undefined on input l
+ine 971.
+
+
+LaTeX Warning: Reference `thm:vanishing-bracket' on page 1 undefined on input l
+ine 983.
+
+
+LaTeX Warning: Reference `eq:anytime-interval' on page 1 undefined on input lin
+e 987.
+
+
+LaTeX Warning: Reference `sec:system' on page 1 undefined on input line 988.
+
+
+LaTeX Warning: Reference `app:higher-order' on page 1 undefined on input line 1
+010.
+
+
+[7]
+
+LaTeX Warning: Reference `eq:p1-product-integral' on page 1 undefined on input 
+line 1032.
+
+
+LaTeX Warning: Reference `eq:local-gap' on page 1 undefined on input line 1048.
+
+
+
+
+LaTeX Warning: Citation `josefsson2017rfc8032' on page 8 undefined on input lin
+e 1067.
+
+
+LaTeX Warning: Reference `prop:utility-stability' on page 1 undefined on input 
+line 1078.
+
+
+LaTeX Warning: Reference `sec:model' on page 1 undefined on input line 1092.
+
+
+[8]
+
+LaTeX Warning: Reference `tab:r21-contract' on page 1 undefined on input line 1
+169.
+
+
+Underfull \hbox (badness 2057) in paragraph at lines 1171--1171
+[]\T1/ptm/b/n/12 (+20) RQ1: same-guarantee ex-ter-nal mech-a-
+
+LaTeX Warning: Citation `qiu2026aipo' on page 9 undefined on input line 1178.
+
+
+LaTeX Warning: Citation `imola2022balancing' on page 9 undefined on input line 
+1179.
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 9 undefined on input lin
+e 1183.
+
+
+LaTeX Warning: Citation `qiu2024benders' on page 9 undefined on input line 1184
+.
+
+
+LaTeX Warning: Citation `qiu2022vlp' on page 9 undefined on input line 1187.
+
+
+LaTeX Warning: Reference `fig:r21-paired' on page 1 undefined on input line 122
+4.
+
+
+LaTeX Warning: Reference `fig:r21-frontier' on page 1 undefined on input line 1
+240.
+
+
+[9]
+
+LaTeX Warning: Reference `tab:r21-lpgrid-full' on page 1 undefined on input lin
+e 1263.
+
+
+LaTeX Warning: Reference `tab:r21-deployment' on page 1 undefined on input line
+ 1263.
+
+
+Underfull \hbox (badness 5064) in paragraph at lines 1276--1276
+[]\T1/ptm/b/n/12 (+20) RQ3: city work-loads and guarantee-
+
+LaTeX Warning: Reference `tab:r17-city-full' on page 1 undefined on input line 
+1286.
+
+
+[10 <./figures/r21_external_paired.pdf>]
+
+LaTeX Warning: Citation `liu2025panda' on page 11 undefined on input line 1289.
+
+
+
+LaTeX Warning: Citation `qiu2025lrgeo' on page 11 undefined on input line 1291.
+
+
+
+LaTeX Warning: Reference `tab:r16-auditors' on page 1 undefined on input line 1
+301.
+
+
+LaTeX Warning: Citation `lu2024eureka' on page 11 undefined on input line 1307.
+
+
+
+LaTeX Warning: Citation `askin2025fdp' on page 11 undefined on input line 1307.
+
+
+
+LaTeX Warning: Citation `xiang2025bits' on page 11 undefined on input line 1307
+.
+
+
+
+LaTeX Warning: Reference `tab:r11-population' on page 1 undefined on input line
+ 1347.
+
+
+LaTeX Warning: Reference `tab:r16-cgp' on page 1 undefined on input line 1351.
+
+
+[11 <./figures/r21_deployment_ladder.pdf>]
+Underfull \hbox (badness 2608) in paragraph at lines 1367--1373
+[]\T1/ptm/m/n/10 (+20) Malformed meshes, non-pri-vate signed fields, archive
+
+LaTeX Warning: Reference `fig:r11-hierarchy' on page 1 undefined on input line 
+1386.
+
+
+LaTeX Warning: Reference `fig:r21-refinement-ablation' on page 1 undefined on i
+nput line 1386.
+
+
+LaTeX Warning: Reference `tab:r21-ablation' on page 1 undefined on input line 1
+386.
+
+
+
+LaTeX Warning: Citation `chatzikokolakis2013metrics' on page 12 undefined on in
+put line 1406.
+
+
+LaTeX Warning: Citation `andres2013geo' on page 12 undefined on input line 1406
+.
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 12 undefined on input li
+ne 1406.
+
+
+LaTeX Warning: Citation `chatzikokolakis2017remapping' on page 12 undefined on 
+input line 1406.
+
+
+LaTeX Warning: Citation `imola2022balancing' on page 12 undefined on input line
+ 1406.
+
+
+LaTeX Warning: Citation `qiu2022vlp' on page 12 undefined on input line 1406.
+
+
+LaTeX Warning: Citation `qiu2024benders' on page 12 undefined on input line 140
+6.
+
+
+LaTeX Warning: Citation `fernandes2023universal' on page 12 undefined on input 
+line 1406.
+
+
+LaTeX Warning: Citation `xie2026sok' on page 12 undefined on input line 1406.
+
+
+LaTeX Warning: Citation `qiu2026aipo' on page 12 undefined on input line 1409.
+
+
+LaTeX Warning: Citation `liu2025panda' on page 12 undefined on input line 1415.
+
+
+
+LaTeX Warning: Citation `qiu2025lrgeo' on page 12 undefined on input line 1415.
+
+
+
+LaTeX Warning: Citation `liang2023cgp' on page 12 undefined on input line 1415.
+
+
+
+LaTeX Warning: Citation `koufogiannis2015optimality' on page 12 undefined on in
+put line 1419.
+
+
+LaTeX Warning: Citation `ern2016mollification' on page 12 undefined on input li
+ne 1419.
+
+
+LaTeX Warning: Citation `raviart1977mixed' on page 12 undefined on input line 1
+419.
+
+
+LaTeX Warning: Citation `brezzi1985two' on page 12 undefined on input line 1419
+.
+
+
+LaTeX Warning: Citation `brenner2008fem' on page 12 undefined on input line 141
+9.
+
+
+LaTeX Warning: Citation `dorfler1996adaptive' on page 12 undefined on input lin
+e 1419.
+
+
+LaTeX Warning: Citation `karkulik2013nvb' on page 12 undefined on input line 14
+19.
+
+
+LaTeX Warning: Citation `henrion2024occupation' on page 12 undefined on input l
+ine 1419.
+
+
+LaTeX Warning: Citation `fantuzzi2019duality' on page 12 undefined on input lin
+e 1419.
+
+
+LaTeX Warning: Citation `sion1958minimax' on page 12 undefined on input line 14
+19.
+
+
+LaTeX Warning: Citation `selvi2025dro' on page 12 undefined on input line 1422.
+
+
+
+LaTeX Warning: Citation `zhang2017lightdp' on page 12 undefined on input line 1
+428.
+
+
+LaTeX Warning: Citation `wang2019shadowdp' on page 12 undefined on input line 1
+428.
+
+
+LaTeX Warning: Citation `wang2020checkdp' on page 12 undefined on input line 14
+28.
+
+
+LaTeX Warning: Citation `gazeau2016finite' on page 12 undefined on input line 1
+428.
+
+
+LaTeX Warning: Citation `cebere2026recordplay' on page 12 undefined on input li
+ne 1428.
+
+
+LaTeX Warning: Citation `lu2024eureka' on page 12 undefined on input line 1428.
+
+
+
+LaTeX Warning: Citation `askin2025fdp' on page 12 undefined on input line 1428.
+
+
+
+LaTeX Warning: Citation `xiang2025bits' on page 12 undefined on input line 1428
+.
+
+
+LaTeX Warning: Citation `bontekoe2025vldp' on page 12 undefined on input line 1
+433.
+
+
+LaTeX Warning: Citation `bellclark2026verity' on page 12 undefined on input lin
+e 1433.
+
+
+LaTeX Warning: Citation `fu2024secure_sampling' on page 12 undefined on input l
+ine 1433.
+
+
+LaTeX Warning: Citation `samuel2010tuf' on page 12 undefined on input line 1440
+.
+
+
+LaTeX Warning: Citation `nikitin2017chainiac' on page 12 undefined on input lin
+e 1440.
+
+
+LaTeX Warning: Citation `melara2015coniks' on page 12 undefined on input line 1
+440.
+
+
+[12]
+CFEM-MAIN-BODY-END-PAGE: 13
+No file CFEM_USENIX27_R28.bbl.
+
+LaTeX Warning: Reference `lem:inward-map' on page 1 undefined on input line 148
+2.
+
+
+LaTeX Warning: Citation `ern2016mollification' on page 13 undefined on input li
+ne 1484.
+
+
+LaTeX Warning: Reference `lem:interior-path' on page 1 undefined on input line 
+1497.
+
+
+LaTeX Warning: Reference `eq:collar-buffer' on page 1 undefined on input line 1
+501.
+
+
+LaTeX Warning: Reference `eq:collar-derivative' on page 1 undefined on input li
+ne 1503.
+
+
+
+LaTeX Warning: Reference `thm:relative' on page 1 undefined on input line 1517.
+
+
+
+LaTeX Warning: Reference `eq:relative-cone' on page 1 undefined on input line 1
+534.
+
+
+LaTeX Warning: Reference `lem:support' on page 1 undefined on input line 1535.
+
+
+LaTeX Warning: Reference `lem:interior-path' on page 1 undefined on input line 
+1550.
+
+
+LaTeX Warning: Reference `thm:p1' on page 1 undefined on input line 1557.
+
+
+LaTeX Warning: Reference `thm:relative' on page 1 undefined on input line 1558.
+
+
+
+LaTeX Warning: Reference `thm:relative' on page 1 undefined on input line 1565.
+
+
+
+[13]
+
+LaTeX Warning: Reference `thm:consistency' on page 1 undefined on input line 15
+82.
+
+
+LaTeX Warning: Reference `thm:relative' on page 1 undefined on input line 1598.
+
+
+
+LaTeX Warning: Reference `eq:inward-mollification' on page 1 undefined on input
+ line 1603.
+
+
+LaTeX Warning: Reference `eq:mixed-margin' on page 1 undefined on input line 16
+05.
+
+
+LaTeX Warning: Reference `eq:collar-derivative' on page 1 undefined on input li
+ne 1605.
+
+
+LaTeX Warning: Reference `eq:interp-gradient' on page 1 undefined on input line
+ 1621.
+
+
+LaTeX Warning: Reference `eq:interp-value' on page 1 undefined on input line 16
+21.
+
+
+LaTeX Warning: Reference `eq:collar-move' on page 1 undefined on input line 163
+6.
+
+
+LaTeX Warning: Reference `eq:p1-consistency' on page 1 undefined on input line 
+1642.
+
+
+
+LaTeX Warning: Reference `thm:end-to-end' on page 1 undefined on input line 166
+4.
+
+
+LaTeX Warning: Reference `thm:end-to-end' on page 1 undefined on input line 167
+8.
+
+
+LaTeX Warning: Reference `eq:target-node-relaxation' on page 1 undefined on inp
+ut line 1693.
+
+
+[14]
+
+LaTeX Warning: Reference `thm:target-node' on page 1 undefined on input line 17
+55.
+
+
+
+LaTeX Warning: Reference `thm:finite-transfer' on page 1 undefined on input lin
+e 1785.
+
+
+Underfull \hbox (badness 1325) in paragraph at lines 1786--1791
+[]\T1/ptm/m/n/10 (+20) Every con-tin-u-ous finite-report com-peti-tor $\OML/ptm
+cm/m/it/10 v$
+
+LaTeX Warning: Reference `thm:target-node' on page 1 undefined on input line 18
+05.
+
+
+[15]
+
+LaTeX Warning: Reference `thm:continuous-dual' on page 1 undefined on input lin
+e 1856.
+
+
+Underfull \hbox (badness 1603) in paragraph at lines 1891--1898
+[]\T1/ptm/m/n/10 (+20) Conversely, dis-in-te-grate $\OML/ptmcm/m/it/10 d^^M \OT
+1/ptmcm/m/n/10 = \OML/ptmcm/m/it/10 dx d^^T[]\OT1/ptmcm/m/n/10 (\OML/ptmcm/m/it
+/10 a; g\OT1/ptmcm/m/n/10 )$ \T1/ptm/m/n/10 (+20) and de-fine
+
+
+LaTeX Warning: Citation `brenner2008fem' on page 16 undefined on input line 190
+3.
+
+
+LaTeX Warning: Reference `thm:relative' on page 1 undefined on input line 1907.
+
+
+
+LaTeX Warning: Reference `eq:strong-dual-min' on page 1 undefined on input line
+ 1947.
+
+
+LaTeX Warning: Reference `eq:strong-dual-lambda' on page 1 undefined on input l
+ine 1948.
+
+
+[16]
+
+LaTeX Warning: Reference `thm:vanishing-bracket' on page 1 undefined on input l
+ine 1976.
+
+
+LaTeX Warning: Reference `eq:uniform-rate-witnesses' on page 1 undefined on inp
+ut line 1977.
+
+
+LaTeX Warning: Reference `eq:conditional-rate' on page 1 undefined on input lin
+e 1984.
+
+
+Underfull \hbox (badness 4229) in paragraph at lines 1972--1985
+\T1/ptm/m/n/10 (+20) where the sec-ond line uses the com-mut-ing iden-tity
+
+LaTeX Warning: Reference `eq:conditional-rate' on page 1 undefined on input lin
+e 2000.
+
+
+LaTeX Warning: Reference `eq:local-gap' on page 1 undefined on input line 2010.
+
+
+
+
+LaTeX Warning: Reference `eq:safeguard-errors' on page 1 undefined on input lin
+e 2023.
+
+
+LaTeX Warning: Reference `prop:anytime' on page 1 undefined on input line 2025.
+
+
+
+LaTeX Warning: Reference `prop:higher-order-dual' on page 1 undefined on input 
+line 2049.
+
+
+[17]
+
+LaTeX Warning: Reference `eq:bernstein-margin' on page 1 undefined on input lin
+e 2092.
+
+
+LaTeX Warning: Reference `lem:bernstein-margin' on page 1 undefined on input li
+ne 2105.
+
+
+Underfull \hbox (badness 1210) in paragraph at lines 2095--2107
+[]\T1/ptm/m/n/10 (+20) For the op-tional second-order rate, as-sume there are
+
+LaTeX Warning: Reference `lem:bernstein-margin' on page 1 undefined on input li
+ne 2112.
+
+
+LaTeX Warning: Reference `thm:vanishing-bracket' on page 1 undefined on input l
+ine 2121.
+
+
+
+Underfull \hbox (badness 8056) in paragraph at lines 2133--2141
+[]\T1/ptm/m/n/10 (+20) The con-trolled square uses a fixed P1 cost, so
+
+Underfull \hbox (badness 6510) in paragraph at lines 2133--2141
+\OML/ptmcm/m/it/10 ![] \OT1/ptmcm/m/n/10 = 0$\T1/ptm/m/n/10 (+20) . Ex-act widt
+hs at 8, 32, and 128 tri-an-gles
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2141
+\T1/ptm/m/n/10 (+20) are re-spec-tively $\OT1/ptmcm/m/n/10 (0\OML/ptmcm/m/it/10
+ :\OT1/ptmcm/m/n/10 371479\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/
+it/10 :\OT1/ptmcm/m/n/10 185283\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptm
+cm/m/it/10 :\OT1/ptmcm/m/n/10 092616)$ \T1/ptm/m/n/10 (+20) for
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2141
+\T1/ptm/m/n/10 (+20) RT0, $\OT1/ptmcm/m/n/10 (0\OML/ptmcm/m/it/10 :\OT1/ptmcm/m
+/n/10 233215\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it/10 :\OT1/pt
+mcm/m/n/10 086955\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it/10 :\O
+T1/ptmcm/m/n/10 029367)$ \T1/ptm/m/n/10 (+20) for BDM1, and
+
+LaTeX Warning: Reference `thm:vanishing-bracket' on page 1 undefined on input l
+ine 2162.
+
+
+LaTeX Warning: Reference `eq:safeguard-errors' on page 1 undefined on input lin
+e 2166.
+
+
+Underfull \hbox (badness 6364) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) The three pub-lic city bound-aries are de-rived from
+
+Underfull \hbox (badness 10000) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) the source-pinned Basemap \T1/pcr/m/n/10 UScounties \T1/pt
+m/m/n/10 (+20) shape-
+
+Underfull \hbox (badness 10000) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) file's Census-derived county records and stored in
+
+Underfull \hbox (badness 1496) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) is FIPS 06075 (EPSG:32610), and Wash-ing-ton, DC is
+
+Underfull \hbox (badness 2142) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) pro-jected area, and dis-card the re-main-ing com-po-nents
+.
+
+Underfull \hbox (badness 1158) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) preser-va-tion, re-ject an in-valid or self-intersecting r
+e-sult
+
+Underfull \hbox (badness 1275) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) Their prior den-sity is a de-ter-min-is-tic geometry-deriv
+ed
+
+[18]
+
+LaTeX Warning: Reference `eq:aipo-deployed' on page 1 undefined on input line 2
+245.
+
+
+LaTeX Warning: Reference `tab:r14-aipo-support' on page 1 undefined on input li
+ne 2289.
+
+
+LaTeX Warning: Citation `transportationnetworks2026' on page 19 undefined on in
+put line 2316.
+
+
+LaTeX Warning: Citation `jahn2005routing' on page 19 undefined on input line 23
+16.
+
+
+[19]
+
+LaTeX Warning: Reference `tab:r17-city-full' on page 1 undefined on input line 
+2336.
+
+
+
+LaTeX Warning: Reference `sec:ablation' on page 1 undefined on input line 2394.
+
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 20 undefined on input li
+ne 2463.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2462--2471
+[]\T1/ptm/m/n/10 (+20) LP-Grid-port solves the all-pair finite-grid geo-
+
+[20]
+
+LaTeX Warning: Citation `qiu2022vlp' on page 21 undefined on input line 2499.
+
+
+
+LaTeX Warning: Citation `qiu2024benders' on page 21 undefined on input line 250
+8.
+
+
+[21 <./figures/r21_external_frontier.pdf>]
+
+LaTeX Warning: Reference `tab:r21-deployment' on page 1 undefined on input line
+ 2516.
+
+
+LaTeX Warning: Citation `qiu2026aipo' on page 22 undefined on input line 2521.
+
+
+LaTeX Warning: Citation `imola2022balancing' on page 22 undefined on input line
+ 2526.
+
+
+
+[22]
+Underfull \hbox (badness 10000) in paragraph at lines 2596--2603
+\T1/pcr/m/n/10 a3dbf85686153550249e75af486038654c763af3 \T1/ptm/m/n/10 (+20) an
+d
+
+Underfull \hbox (badness 10000) in paragraph at lines 2596--2603
+\T1/pcr/m/n/10 d0a1f295db85889f91b6b6b08955c3bc2be8bf96\T1/ptm/m/n/10 (+20) . T
+heir
+
+Underfull \hbox (badness 1226) in paragraph at lines 2596--2603
+\T1/ptm/m/n/10 (+20) ex-port schema, and in-de-pen-dent au-dit re-quire-ments a
+re
+
+
+[23]
+
+LaTeX Warning: Reference `prop:accepted-release' on page 1 undefined on input l
+ine 2668.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2687--2699
+\T1/ptm/m/n/10 (+20) A pol-icy doc-u-ment is $\OML/ptmcm/m/it/10 P \OT1/ptmcm/m
+/n/10 =
+
+Underfull \hbox (badness 10000) in paragraph at lines 2687--2699
+\OT1/ptmcm/m/n/10 ([]\OML/ptmcm/m/it/10 ; []; []; []\OT1/ptmcm/m/n/10 )$ \T1/pt
+m/m/n/10 (+20) and is iden-
+
+Underfull \hbox (badness 3179) in paragraph at lines 2687--2699
+\OML/ptmcm/m/it/10 H\OT1/ptmcm/m/n/10 (\OML/ptmcm/m/it/10 P[]\OT1/ptmcm/m/n/10 
+)$\T1/ptm/m/n/10 (+20) , the lo-cally ac-cepted state se-quence, and the
+
+[24]
+
+LaTeX Warning: Reference `eq:shared-denominator' on page 1 undefined on input l
+ine 2742.
+
+
+LaTeX Warning: Reference `tab:r21-external-summary' on page 25 undefined on inp
+ut line 2753.
+
+
+Underfull \hbox (badness 1708) in paragraph at lines 2746--2756
+\T1/ptm/m/n/10 (+20) 9V74 host ex-pos-ing five log-i-cal CPUs and 5.93 GiB
+
+Underfull \hbox (badness 3068) in paragraph at lines 2746--2756
+\T1/ptm/m/n/10 (+20) 1.17.0 through HiGHS, and cryp-tog-ra-phy 46.0.4, with
+
+
+Underfull \hbox (badness 6477) in paragraph at lines 2757--2774
+\T1/ptm/m/n/10 (+20) clude $\T1/pcr/m/n/10 test _ verified _ byte _ buffer _ is
+ _ parser _ input$\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 2757--2774
+\T1/pcr/m/n/10 test _ authorized _ payload _ hash _ mismatch _ rejected$\T1/ptm
+/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 2757--2774
+\T1/ptm/m/n/10 (+20) and $\T1/pcr/m/n/10 test _ source _ swap _ after _ bounded
+ _ read _ does _
+
+Underfull \hbox (badness 3250) in paragraph at lines 2757--2774
+\T1/pcr/m/n/10 not _ change _ audited _ bytes$\T1/ptm/m/n/10 (+20) . The re-tai
+ned state suite
+
+LaTeX Warning: Reference `eq:safeguard-errors' on page 1 undefined on input lin
+e 2842.
+
+
+[25]
+Underfull \hbox (badness 10000) in paragraph at lines 2882--2889
+[]\T1/ptm/m/n/10 (+20) The ex-act Eu-clidean red-1 cer-tifi-cates are
+
+
+[26 <./figures/r21_refinement_ablation.pdf> <./figures/r11_hierarchy.pdf>]
+
+LaTeX Warning: Reference `tab:runtime' on page 1 undefined on input line 2912.
+
+
+
+[27 <./figures/r8_boundary_attack.pdf>]
+
+[28] (./CFEM_USENIX27_R28.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+
+Package rerunfilecheck Warning: File `CFEM_USENIX27_R28.out' has changed.
+(rerunfilecheck)                Rerun to get outlines right
+(rerunfilecheck)                or use package `bookmark'.
+
+ )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sy
+mbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sym
+bols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrro8a.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/urw/symbol/usyr.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/ut
+mri8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
+Output written on CFEM_USENIX27_R28.pdf (28 pages, 440385 bytes).
+Transcript written on CFEM_USENIX27_R28.log.
+bibtex8 CFEM_USENIX27_R28
+The 8-bit codepage and sorting file: 88591lat.csf
+The top-level auxiliary file: CFEM_USENIX27_R28.aux
+The style file: plain.bst
+Database file #1: CFEM_USENIX27_R28.bib
+pdflatex -halt-on-error CFEM_USENIX27_R28.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./CFEM_USENIX27_R28.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./usenix-2020-09.sty
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/mathptmx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ptm.fd))
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pslatex/pslatex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/breakurl/breakurl.sty
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty))
+
+Package breakurl Warning: You are using breakurl while processing via pdflatex.
+
+(breakurl)                \burl will be just a synonym of \url.
+(breakurl)                 on input line 48.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/cite/cite.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/cleveref/cleveref.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/aliascnt.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./CFEM_USENIX27_R28.aux)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omspzccm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+
+Package microtype Warning: \nonfrenchspacing is active. Adjustment of
+(microtype)                interword spacing will disable it. You might want
+(microtype)                to add `\microtypecontext{spacing=nonfrench}'
+(microtype)                to your preamble.
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./CFEM_USENIX27_R28.out) (./CFEM_USENIX27_R28.out)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptmcm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omlptmcm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omxpsycm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+LaTeX Warning: Citation `chatzikokolakis2013metrics' on page 1 undefined on inp
+ut line 254.
+
+
+LaTeX Warning: Citation `andres2013geo' on page 1 undefined on input line 254.
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 1 undefined on input lin
+e 256.
+
+
+
+LaTeX Warning: Citation `qiu2026aipo' on page 1 undefined on input line 266.
+
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-
+dist/fonts/enc/dvips/base/8r.enc}]
+
+LaTeX Warning: Citation `koufogiannis2015optimality' on page 2 undefined on inp
+ut line 295.
+
+
+LaTeX Warning: Citation `ern2016mollification' on page 2 undefined on input lin
+e 297.
+
+
+LaTeX Warning: Citation `raviart1977mixed' on page 2 undefined on input line 29
+7.
+
+
+LaTeX Warning: Citation `sion1958minimax' on page 2 undefined on input line 297
+.
+
+
+LaTeX Warning: Citation `henrion2024occupation' on page 2 undefined on input li
+ne 297.
+
+
+Underfull \hbox (badness 2269) in paragraph at lines 318--326
+ []\T1/ptm/b/n/10 (+20) Higher-order, ex-actly re-playable lower bounds.[] \T1/
+ptm/m/n/10 (+20) We
+
+LaTeX Warning: Citation `qiu2026aipo' on page 2 undefined on input line 331.
+
+
+LaTeX Warning: Citation `imola2022balancing' on page 2 undefined on input line 
+331.
+
+
+LaTeX Warning: Citation `qiu2024benders' on page 2 undefined on input line 331.
+
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 2 undefined on input lin
+e 331.
+
+
+LaTeX Warning: Citation `qiu2022vlp' on page 2 undefined on input line 331.
+
+
+LaTeX Warning: Citation `liu2025panda' on page 2 undefined on input line 337.
+
+
+LaTeX Warning: Citation `qiu2025lrgeo' on page 2 undefined on input line 337.
+
+
+LaTeX Warning: Citation `lu2024eureka' on page 2 undefined on input line 340.
+
+
+LaTeX Warning: Citation `askin2025fdp' on page 2 undefined on input line 340.
+
+
+LaTeX Warning: Citation `xiang2025bits' on page 2 undefined on input line 340.
+
+
+
+[2]
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Integer counts, ex-act ge-om-e-
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Explicit de-ploy-
+
+Underfull \hbox (badness 7814) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Unknown pop-u-la-
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Trusted ver-i-fier/store and two
+
+Underfull \hbox (badness 7981) in paragraph at lines 455--455
+\T1/ptm/m/n/9 (+20) ness ad-di-tion-ally needs signer
+
+
+LaTeX Warning: Citation `koufogiannis2015optimality' on page 3 undefined on inp
+ut line 508.
+
+
+LaTeX Warning: Citation `ern2016mollification' on page 3 undefined on input lin
+e 512.
+
+
+[3]
+
+[4]
+Underfull \hbox (badness 10000) in paragraph at lines 665--668
+[]\T1/ptm/b/n/10 (+20) Theorem 3.7 \T1/ptm/m/n/10 (+20) (Wasser-stein/report-ne
+t fall-back)\T1/ptm/b/n/10 (+20) . []\T1/ptm/m/it/10 (+20) If
+
+
+Underfull \hbox (badness 2158) in paragraph at lines 731--731
+[]\T1/ptm/b/n/12 (+20) Exact oc-cu-pa-tion lift and quan-ti-ta-tive
+
+[5]
+
+LaTeX Warning: Citation `sion1958minimax' on page 6 undefined on input line 793
+.
+
+
+Underfull \hbox (badness 6063) in paragraph at lines 790--801
+[]\T1/ptm/m/n/10 (+20) The com-pact con-vex fiber makes fixed-
+
+
+[6]
+
+[7]
+
+LaTeX Warning: Citation `josefsson2017rfc8032' on page 8 undefined on input lin
+e 1067.
+
+
+[8]
+
+Underfull \hbox (badness 2057) in paragraph at lines 1171--1171
+[]\T1/ptm/b/n/12 (+20) RQ1: same-guarantee ex-ter-nal mech-a-
+
+LaTeX Warning: Citation `qiu2026aipo' on page 9 undefined on input line 1178.
+
+
+LaTeX Warning: Citation `imola2022balancing' on page 9 undefined on input line 
+1179.
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 9 undefined on input lin
+e 1183.
+
+
+LaTeX Warning: Citation `qiu2024benders' on page 9 undefined on input line 1184
+.
+
+
+LaTeX Warning: Citation `qiu2022vlp' on page 9 undefined on input line 1187.
+
+
+[9]
+
+Underfull \hbox (badness 5064) in paragraph at lines 1276--1276
+[]\T1/ptm/b/n/12 (+20) RQ3: city work-loads and guarantee-
+
+[10 <./figures/r21_external_paired.pdf>]
+
+LaTeX Warning: Citation `liu2025panda' on page 11 undefined on input line 1289.
+
+
+
+LaTeX Warning: Citation `qiu2025lrgeo' on page 11 undefined on input line 1291.
+
+
+
+LaTeX Warning: Citation `lu2024eureka' on page 11 undefined on input line 1307.
+
+
+
+LaTeX Warning: Citation `askin2025fdp' on page 11 undefined on input line 1307.
+
+
+
+LaTeX Warning: Citation `xiang2025bits' on page 11 undefined on input line 1307
+.
+
+
+
+[11 <./figures/r21_deployment_ladder.pdf>]
+Underfull \hbox (badness 2608) in paragraph at lines 1367--1373
+[]\T1/ptm/m/n/10 (+20) Malformed meshes, non-pri-vate signed fields, archive
+
+
+LaTeX Warning: Citation `chatzikokolakis2013metrics' on page 12 undefined on in
+put line 1406.
+
+
+LaTeX Warning: Citation `andres2013geo' on page 12 undefined on input line 1406
+.
+
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 12 undefined on input li
+ne 1406.
+
+
+LaTeX Warning: Citation `chatzikokolakis2017remapping' on page 12 undefined on 
+input line 1406.
+
+
+LaTeX Warning: Citation `imola2022balancing' on page 12 undefined on input line
+ 1406.
+
+
+LaTeX Warning: Citation `qiu2022vlp' on page 12 undefined on input line 1406.
+
+
+LaTeX Warning: Citation `qiu2024benders' on page 12 undefined on input line 140
+6.
+
+
+LaTeX Warning: Citation `fernandes2023universal' on page 12 undefined on input 
+line 1406.
+
+
+LaTeX Warning: Citation `xie2026sok' on page 12 undefined on input line 1406.
+
+
+LaTeX Warning: Citation `qiu2026aipo' on page 12 undefined on input line 1409.
+
+
+LaTeX Warning: Citation `liu2025panda' on page 12 undefined on input line 1415.
+
+
+
+LaTeX Warning: Citation `qiu2025lrgeo' on page 12 undefined on input line 1415.
+
+
+
+LaTeX Warning: Citation `liang2023cgp' on page 12 undefined on input line 1415.
+
+
+
+LaTeX Warning: Citation `koufogiannis2015optimality' on page 12 undefined on in
+put line 1419.
+
+
+LaTeX Warning: Citation `ern2016mollification' on page 12 undefined on input li
+ne 1419.
+
+
+LaTeX Warning: Citation `raviart1977mixed' on page 12 undefined on input line 1
+419.
+
+
+LaTeX Warning: Citation `brezzi1985two' on page 12 undefined on input line 1419
+.
+
+
+LaTeX Warning: Citation `brenner2008fem' on page 12 undefined on input line 141
+9.
+
+
+LaTeX Warning: Citation `dorfler1996adaptive' on page 12 undefined on input lin
+e 1419.
+
+
+LaTeX Warning: Citation `karkulik2013nvb' on page 12 undefined on input line 14
+19.
+
+
+LaTeX Warning: Citation `henrion2024occupation' on page 12 undefined on input l
+ine 1419.
+
+
+LaTeX Warning: Citation `fantuzzi2019duality' on page 12 undefined on input lin
+e 1419.
+
+
+LaTeX Warning: Citation `sion1958minimax' on page 12 undefined on input line 14
+19.
+
+
+LaTeX Warning: Citation `selvi2025dro' on page 12 undefined on input line 1422.
+
+
+
+LaTeX Warning: Citation `zhang2017lightdp' on page 12 undefined on input line 1
+428.
+
+
+LaTeX Warning: Citation `wang2019shadowdp' on page 12 undefined on input line 1
+428.
+
+
+LaTeX Warning: Citation `wang2020checkdp' on page 12 undefined on input line 14
+28.
+
+
+LaTeX Warning: Citation `gazeau2016finite' on page 12 undefined on input line 1
+428.
+
+
+LaTeX Warning: Citation `cebere2026recordplay' on page 12 undefined on input li
+ne 1428.
+
+
+LaTeX Warning: Citation `lu2024eureka' on page 12 undefined on input line 1428.
+
+
+
+LaTeX Warning: Citation `askin2025fdp' on page 12 undefined on input line 1428.
+
+
+
+LaTeX Warning: Citation `xiang2025bits' on page 12 undefined on input line 1428
+.
+
+
+LaTeX Warning: Citation `bontekoe2025vldp' on page 12 undefined on input line 1
+433.
+
+
+LaTeX Warning: Citation `bellclark2026verity' on page 12 undefined on input lin
+e 1433.
+
+
+LaTeX Warning: Citation `fu2024secure_sampling' on page 12 undefined on input l
+ine 1433.
+
+
+LaTeX Warning: Citation `samuel2010tuf' on page 12 undefined on input line 1440
+.
+
+
+LaTeX Warning: Citation `nikitin2017chainiac' on page 12 undefined on input lin
+e 1440.
+
+
+LaTeX Warning: Citation `melara2015coniks' on page 12 undefined on input line 1
+440.
+
+
+[12]
+CFEM-MAIN-BODY-END-PAGE: 13
+(./CFEM_USENIX27_R28.bbl
+
+Underfull \hbox (badness 4940) in paragraph at lines 34--39
+[]\T1/ptm/m/n/10 (+20) Nicolás E. Bor-den-abe, Kon-stanti-nos Chatzikoko-
+
+Underfull \hbox (badness 3803) in paragraph at lines 34--39
+\T1/ptm/m/n/10 (+20) lakis, and Catus-cia Palamidessi.  Op-ti-mal geo-
+
+Underfull \hbox (badness 3396) in paragraph at lines 60--65
+[]\T1/ptm/m/n/10 (+20) Konstantinos Chatzikoko-lakis, Miguel E. An-drés,
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--94
+[]\T1/ptm/m/n/10 (+20) Natasha Fer-nan-des, Annabelle McIver, Catus-cia
+
+[13]
+Underfull \hbox (badness 1803) in paragraph at lines 107--111
+[]\T1/ptm/m/n/10 (+20) Didier Hen-rion, Mi-lan Ko-rda, Mar-tin Kruzík, and
+
+
+Underfull \hbox (badness 1097) in paragraph at lines 227--232
+[]\T1/ptm/m/n/10 (+20) Transportation Net-works for Re-search Core Team.
+
+[14])
+
+LaTeX Warning: Citation `ern2016mollification' on page 15 undefined on input li
+ne 1484.
+
+
+
+Underfull \hbox (badness 3291) in paragraph at lines 1518--1523
+[]\T1/ptm/m/n/10 (+20) Assume first that the con-tin-u-ous
+
+[15]
+
+[16]
+
+Underfull \hbox (badness 2591) in paragraph at lines 1801--1809
+\T1/ptm/m/n/10 (+20) ries the $\OML/ptmcm/m/it/10 H^^N$ \T1/ptm/m/n/10 (+20) te
+rm from the de-clared re-port net. For
+
+[17]
+Underfull \hbox (badness 1603) in paragraph at lines 1891--1898
+[]\T1/ptm/m/n/10 (+20) Conversely, dis-in-te-grate $\OML/ptmcm/m/it/10 d^^M \OT
+1/ptmcm/m/n/10 = \OML/ptmcm/m/it/10 dx d^^T[]\OT1/ptmcm/m/n/10 (\OML/ptmcm/m/it
+/10 a; g\OT1/ptmcm/m/n/10 )$ \T1/ptm/m/n/10 (+20) and de-fine
+
+
+LaTeX Warning: Citation `brenner2008fem' on page 18 undefined on input line 190
+3.
+
+
+[18]
+Underfull \hbox (badness 4229) in paragraph at lines 1972--1985
+\T1/ptm/m/n/10 (+20) where the sec-ond line uses the com-mut-ing iden-tity
+
+
+[19]
+Underfull \hbox (badness 1210) in paragraph at lines 2095--2107
+[]\T1/ptm/m/n/10 (+20) For the op-tional second-order rate, as-sume there are
+
+Underfull \hbox (badness 8056) in paragraph at lines 2133--2141
+[]\T1/ptm/m/n/10 (+20) The con-trolled square uses a fixed P1 cost, so
+
+Underfull \hbox (badness 6510) in paragraph at lines 2133--2141
+\OML/ptmcm/m/it/10 ![] \OT1/ptmcm/m/n/10 = 0$\T1/ptm/m/n/10 (+20) . Ex-act widt
+hs at 8, 32, and 128 tri-an-gles
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2141
+\T1/ptm/m/n/10 (+20) are re-spec-tively $\OT1/ptmcm/m/n/10 (0\OML/ptmcm/m/it/10
+ :\OT1/ptmcm/m/n/10 371479\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/
+it/10 :\OT1/ptmcm/m/n/10 185283\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptm
+cm/m/it/10 :\OT1/ptmcm/m/n/10 092616)$ \T1/ptm/m/n/10 (+20) for
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2141
+\T1/ptm/m/n/10 (+20) RT0, $\OT1/ptmcm/m/n/10 (0\OML/ptmcm/m/it/10 :\OT1/ptmcm/m
+/n/10 233215\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it/10 :\OT1/pt
+mcm/m/n/10 086955\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it/10 :\O
+T1/ptmcm/m/n/10 029367)$ \T1/ptm/m/n/10 (+20) for BDM1, and
+
+
+Underfull \hbox (badness 6364) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) The three pub-lic city bound-aries are de-rived from
+
+Underfull \hbox (badness 10000) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) the source-pinned Basemap \T1/pcr/m/n/10 UScounties \T1/pt
+m/m/n/10 (+20) shape-
+
+Underfull \hbox (badness 10000) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) file's Census-derived county records and stored in
+
+Underfull \hbox (badness 1496) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) is FIPS 06075 (EPSG:32610), and Wash-ing-ton, DC is
+
+Underfull \hbox (badness 2142) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) pro-jected area, and dis-card the re-main-ing com-po-nents
+.
+
+Underfull \hbox (badness 1158) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) preser-va-tion, re-ject an in-valid or self-intersecting r
+e-sult
+
+Underfull \hbox (badness 1275) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) Their prior den-sity is a de-ter-min-is-tic geometry-deriv
+ed
+
+[20]
+
+LaTeX Warning: Citation `transportationnetworks2026' on page 21 undefined on in
+put line 2316.
+
+
+LaTeX Warning: Citation `jahn2005routing' on page 21 undefined on input line 23
+16.
+
+
+[21]
+
+LaTeX Warning: Citation `bordenabe2014optimal' on page 22 undefined on input li
+ne 2463.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2462--2471
+[]\T1/ptm/m/n/10 (+20) LP-Grid-port solves the all-pair finite-grid geo-
+
+[22]
+
+LaTeX Warning: Citation `qiu2022vlp' on page 23 undefined on input line 2499.
+
+
+
+LaTeX Warning: Citation `qiu2024benders' on page 23 undefined on input line 250
+8.
+
+
+LaTeX Warning: Citation `qiu2026aipo' on page 23 undefined on input line 2521.
+
+
+LaTeX Warning: Citation `imola2022balancing' on page 23 undefined on input line
+ 2526.
+
+
+[23 <./figures/r21_external_frontier.pdf>]
+
+[24]
+Underfull \hbox (badness 10000) in paragraph at lines 2596--2603
+\T1/pcr/m/n/10 a3dbf85686153550249e75af486038654c763af3 \T1/ptm/m/n/10 (+20) an
+d
+
+Underfull \hbox (badness 10000) in paragraph at lines 2596--2603
+\T1/pcr/m/n/10 d0a1f295db85889f91b6b6b08955c3bc2be8bf96\T1/ptm/m/n/10 (+20) . T
+heir
+
+Underfull \hbox (badness 1226) in paragraph at lines 2596--2603
+\T1/ptm/m/n/10 (+20) ex-port schema, and in-de-pen-dent au-dit re-quire-ments a
+re
+
+
+[25]
+
+Underfull \hbox (badness 10000) in paragraph at lines 2687--2699
+\T1/ptm/m/n/10 (+20) A pol-icy doc-u-ment is $\OML/ptmcm/m/it/10 P \OT1/ptmcm/m
+/n/10 =
+
+Underfull \hbox (badness 10000) in paragraph at lines 2687--2699
+\OT1/ptmcm/m/n/10 ([]\OML/ptmcm/m/it/10 ; []; []; []\OT1/ptmcm/m/n/10 )$ \T1/pt
+m/m/n/10 (+20) and is iden-
+
+Underfull \hbox (badness 3179) in paragraph at lines 2687--2699
+\OML/ptmcm/m/it/10 H\OT1/ptmcm/m/n/10 (\OML/ptmcm/m/it/10 P[]\OT1/ptmcm/m/n/10 
+)$\T1/ptm/m/n/10 (+20) , the lo-cally ac-cepted state se-quence, and the
+
+[26]
+Underfull \hbox (badness 1708) in paragraph at lines 2746--2756
+\T1/ptm/m/n/10 (+20) 9V74 host ex-pos-ing five log-i-cal CPUs and 5.93 GiB
+
+Underfull \hbox (badness 3068) in paragraph at lines 2746--2756
+\T1/ptm/m/n/10 (+20) 1.17.0 through HiGHS, and cryp-tog-ra-phy 46.0.4, with
+
+
+Underfull \hbox (badness 6477) in paragraph at lines 2757--2774
+\T1/ptm/m/n/10 (+20) clude $\T1/pcr/m/n/10 test _ verified _ byte _ buffer _ is
+ _ parser _ input$\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 2757--2774
+\T1/pcr/m/n/10 test _ authorized _ payload _ hash _ mismatch _ rejected$\T1/ptm
+/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 2757--2774
+\T1/ptm/m/n/10 (+20) and $\T1/pcr/m/n/10 test _ source _ swap _ after _ bounded
+ _ read _ does _
+
+Underfull \hbox (badness 3250) in paragraph at lines 2757--2774
+\T1/pcr/m/n/10 not _ change _ audited _ bytes$\T1/ptm/m/n/10 (+20) . The re-tai
+ned state suite
+
+[27]
+Underfull \hbox (badness 10000) in paragraph at lines 2882--2889
+[]\T1/ptm/m/n/10 (+20) The ex-act Eu-clidean red-1 cer-tifi-cates are
+
+
+[28 <./figures/r21_refinement_ablation.pdf> <./figures/r11_hierarchy.pdf>]
+
+[29 <./figures/r8_boundary_attack.pdf>]
+
+[30] (./CFEM_USENIX27_R28.aux)
+
+LaTeX Warning: There were undefined references.
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+ )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sy
+mbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sym
+bols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrro8a.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/urw/symbol/usyr.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/ut
+mri8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
+Output written on CFEM_USENIX27_R28.pdf (30 pages, 463818 bytes).
+Transcript written on CFEM_USENIX27_R28.log.
+pdflatex -halt-on-error CFEM_USENIX27_R28.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./CFEM_USENIX27_R28.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./usenix-2020-09.sty
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/mathptmx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ptm.fd))
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pslatex/pslatex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/breakurl/breakurl.sty
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty))
+
+Package breakurl Warning: You are using breakurl while processing via pdflatex.
+
+(breakurl)                \burl will be just a synonym of \url.
+(breakurl)                 on input line 48.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/cite/cite.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/cleveref/cleveref.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/aliascnt.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./CFEM_USENIX27_R28.aux)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omspzccm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+
+Package microtype Warning: \nonfrenchspacing is active. Adjustment of
+(microtype)                interword spacing will disable it. You might want
+(microtype)                to add `\microtypecontext{spacing=nonfrench}'
+(microtype)                to your preamble.
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./CFEM_USENIX27_R28.out) (./CFEM_USENIX27_R28.out)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptmcm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omlptmcm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omxpsycm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-
+dist/fonts/enc/dvips/base/8r.enc}]
+Underfull \hbox (badness 2269) in paragraph at lines 318--326
+ []\T1/ptm/b/n/10 (+20) Higher-order, ex-actly re-playable lower bounds.[] \T1/
+ptm/m/n/10 (+20) We
+
+
+[2]
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Integer counts, ex-act ge-om-e-
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Explicit de-ploy-
+
+Underfull \hbox (badness 7814) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Unknown pop-u-la-
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Trusted ver-i-fier/store and two
+
+Underfull \hbox (badness 7981) in paragraph at lines 455--455
+\T1/ptm/m/n/9 (+20) ness ad-di-tion-ally needs signer
+
+
+[3]
+
+[4]
+Underfull \hbox (badness 10000) in paragraph at lines 665--668
+[]\T1/ptm/b/n/10 (+20) Theorem 3.7 \T1/ptm/m/n/10 (+20) (Wasser-stein/report-ne
+t fall-back)\T1/ptm/b/n/10 (+20) . []\T1/ptm/m/it/10 (+20) If
+
+
+Underfull \hbox (badness 2158) in paragraph at lines 731--731
+[]\T1/ptm/b/n/12 (+20) Exact oc-cu-pa-tion lift and quan-ti-ta-tive
+
+[5]
+Underfull \hbox (badness 6063) in paragraph at lines 790--801
+[]\T1/ptm/m/n/10 (+20) The com-pact con-vex fiber makes fixed-
+
+
+[6]
+
+[7]
+
+[8]
+
+Underfull \hbox (badness 2057) in paragraph at lines 1171--1171
+[]\T1/ptm/b/n/12 (+20) RQ1: same-guarantee ex-ter-nal mech-a-
+
+[9]
+
+Underfull \hbox (badness 5064) in paragraph at lines 1276--1276
+[]\T1/ptm/b/n/12 (+20) RQ3: city work-loads and guarantee-
+
+[10 <./figures/r21_external_paired.pdf>]
+Underfull \hbox (badness 7944) in paragraph at lines 1289--1295
+\T1/ptm/m/n/10 (+20) while LR-Geo/LR-Geo-F (PoPETs'25) pro-vide high-
+
+
+[11 <./figures/r21_deployment_ladder.pdf>]
+Underfull \hbox (badness 2608) in paragraph at lines 1367--1373
+[]\T1/ptm/m/n/10 (+20) Malformed meshes, non-pri-vate signed fields, archive
+
+
+[12]
+CFEM-MAIN-BODY-END-PAGE: 13
+(./CFEM_USENIX27_R28.bbl
+
+Underfull \hbox (badness 4940) in paragraph at lines 34--39
+[]\T1/ptm/m/n/10 (+20) Nicolás E. Bor-den-abe, Kon-stanti-nos Chatzikoko-
+
+Underfull \hbox (badness 3803) in paragraph at lines 34--39
+\T1/ptm/m/n/10 (+20) lakis, and Catus-cia Palamidessi.  Op-ti-mal geo-
+
+Underfull \hbox (badness 3396) in paragraph at lines 60--65
+[]\T1/ptm/m/n/10 (+20) Konstantinos Chatzikoko-lakis, Miguel E. An-drés,
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--94
+[]\T1/ptm/m/n/10 (+20) Natasha Fer-nan-des, Annabelle McIver, Catus-cia
+
+[13]
+Underfull \hbox (badness 1803) in paragraph at lines 107--111
+[]\T1/ptm/m/n/10 (+20) Didier Hen-rion, Mi-lan Ko-rda, Mar-tin Kruzík, and
+
+
+Underfull \hbox (badness 1097) in paragraph at lines 227--232
+[]\T1/ptm/m/n/10 (+20) Transportation Net-works for Re-search Core Team.
+
+[14])
+
+Underfull \hbox (badness 3291) in paragraph at lines 1518--1523
+[]\T1/ptm/m/n/10 (+20) Assume first that the con-tin-u-ous
+
+[15]
+
+[16]
+
+Underfull \hbox (badness 2591) in paragraph at lines 1801--1809
+\T1/ptm/m/n/10 (+20) ries the $\OML/ptmcm/m/it/10 H^^N$ \T1/ptm/m/n/10 (+20) te
+rm from the de-clared re-port net. For
+
+[17]
+Underfull \hbox (badness 1603) in paragraph at lines 1891--1898
+[]\T1/ptm/m/n/10 (+20) Conversely, dis-in-te-grate $\OML/ptmcm/m/it/10 d^^M \OT
+1/ptmcm/m/n/10 = \OML/ptmcm/m/it/10 dx d^^T[]\OT1/ptmcm/m/n/10 (\OML/ptmcm/m/it
+/10 a; g\OT1/ptmcm/m/n/10 )$ \T1/ptm/m/n/10 (+20) and de-fine
+
+
+[18]
+Underfull \hbox (badness 4229) in paragraph at lines 1972--1985
+\T1/ptm/m/n/10 (+20) where the sec-ond line uses the com-mut-ing iden-tity
+
+
+[19]
+Underfull \hbox (badness 1210) in paragraph at lines 2095--2107
+[]\T1/ptm/m/n/10 (+20) For the op-tional second-order rate, as-sume there are
+
+Underfull \hbox (badness 8056) in paragraph at lines 2133--2141
+[]\T1/ptm/m/n/10 (+20) The con-trolled square uses a fixed P1 cost, so
+
+Underfull \hbox (badness 6510) in paragraph at lines 2133--2141
+\OML/ptmcm/m/it/10 ![] \OT1/ptmcm/m/n/10 = 0$\T1/ptm/m/n/10 (+20) . Ex-act widt
+hs at 8, 32, and 128 tri-an-gles
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2141
+\T1/ptm/m/n/10 (+20) are re-spec-tively $\OT1/ptmcm/m/n/10 (0\OML/ptmcm/m/it/10
+ :\OT1/ptmcm/m/n/10 371479\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/
+it/10 :\OT1/ptmcm/m/n/10 185283\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptm
+cm/m/it/10 :\OT1/ptmcm/m/n/10 092616)$ \T1/ptm/m/n/10 (+20) for
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2141
+\T1/ptm/m/n/10 (+20) RT0, $\OT1/ptmcm/m/n/10 (0\OML/ptmcm/m/it/10 :\OT1/ptmcm/m
+/n/10 233215\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it/10 :\OT1/pt
+mcm/m/n/10 086955\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it/10 :\O
+T1/ptmcm/m/n/10 029367)$ \T1/ptm/m/n/10 (+20) for BDM1, and
+
+
+Underfull \hbox (badness 6364) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) The three pub-lic city bound-aries are de-rived from
+
+Underfull \hbox (badness 10000) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) the source-pinned Basemap \T1/pcr/m/n/10 UScounties \T1/pt
+m/m/n/10 (+20) shape-
+
+Underfull \hbox (badness 10000) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) file's Census-derived county records and stored in
+
+Underfull \hbox (badness 1496) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) is FIPS 06075 (EPSG:32610), and Wash-ing-ton, DC is
+
+Underfull \hbox (badness 2142) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) pro-jected area, and dis-card the re-main-ing com-po-nents
+.
+
+Underfull \hbox (badness 1158) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) preser-va-tion, re-ject an in-valid or self-intersecting r
+e-sult
+
+Underfull \hbox (badness 1275) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) Their prior den-sity is a de-ter-min-is-tic geometry-deriv
+ed
+
+[20]
+
+[21]
+
+Underfull \hbox (badness 10000) in paragraph at lines 2462--2471
+[]\T1/ptm/m/n/10 (+20) LP-Grid-port solves the all-pair finite-grid geo-
+
+[22]
+
+[23 <./figures/r21_external_frontier.pdf>]
+
+[24]
+Underfull \hbox (badness 10000) in paragraph at lines 2596--2603
+\T1/pcr/m/n/10 a3dbf85686153550249e75af486038654c763af3 \T1/ptm/m/n/10 (+20) an
+d
+
+Underfull \hbox (badness 10000) in paragraph at lines 2596--2603
+\T1/pcr/m/n/10 d0a1f295db85889f91b6b6b08955c3bc2be8bf96\T1/ptm/m/n/10 (+20) . T
+heir
+
+Underfull \hbox (badness 1226) in paragraph at lines 2596--2603
+\T1/ptm/m/n/10 (+20) ex-port schema, and in-de-pen-dent au-dit re-quire-ments a
+re
+
+
+[25]
+
+Underfull \hbox (badness 10000) in paragraph at lines 2687--2699
+\T1/ptm/m/n/10 (+20) A pol-icy doc-u-ment is $\OML/ptmcm/m/it/10 P \OT1/ptmcm/m
+/n/10 =
+
+Underfull \hbox (badness 10000) in paragraph at lines 2687--2699
+\OT1/ptmcm/m/n/10 ([]\OML/ptmcm/m/it/10 ; []; []; []\OT1/ptmcm/m/n/10 )$ \T1/pt
+m/m/n/10 (+20) and is iden-
+
+Underfull \hbox (badness 3179) in paragraph at lines 2687--2699
+\OML/ptmcm/m/it/10 H\OT1/ptmcm/m/n/10 (\OML/ptmcm/m/it/10 P[]\OT1/ptmcm/m/n/10 
+)$\T1/ptm/m/n/10 (+20) , the lo-cally ac-cepted state se-quence, and the
+
+[26]
+Underfull \hbox (badness 1708) in paragraph at lines 2746--2756
+\T1/ptm/m/n/10 (+20) 9V74 host ex-pos-ing five log-i-cal CPUs and 5.93 GiB
+
+Underfull \hbox (badness 3068) in paragraph at lines 2746--2756
+\T1/ptm/m/n/10 (+20) 1.17.0 through HiGHS, and cryp-tog-ra-phy 46.0.4, with
+
+
+Underfull \hbox (badness 6477) in paragraph at lines 2757--2774
+\T1/ptm/m/n/10 (+20) clude $\T1/pcr/m/n/10 test _ verified _ byte _ buffer _ is
+ _ parser _ input$\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 2757--2774
+\T1/pcr/m/n/10 test _ authorized _ payload _ hash _ mismatch _ rejected$\T1/ptm
+/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 2757--2774
+\T1/ptm/m/n/10 (+20) and $\T1/pcr/m/n/10 test _ source _ swap _ after _ bounded
+ _ read _ does _
+
+Underfull \hbox (badness 3250) in paragraph at lines 2757--2774
+\T1/pcr/m/n/10 not _ change _ audited _ bytes$\T1/ptm/m/n/10 (+20) . The re-tai
+ned state suite
+
+[27]
+Underfull \hbox (badness 10000) in paragraph at lines 2882--2889
+[]\T1/ptm/m/n/10 (+20) The ex-act Eu-clidean red-1 cer-tifi-cates are
+
+
+[28 <./figures/r21_refinement_ablation.pdf> <./figures/r11_hierarchy.pdf>]
+
+[29 <./figures/r8_boundary_attack.pdf>]
+
+[30] (./CFEM_USENIX27_R28.aux) )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sy
+mbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sym
+bols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrro8a.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/urw/symbol/usyr.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/ut
+mri8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
+Output written on CFEM_USENIX27_R28.pdf (30 pages, 465934 bytes).
+Transcript written on CFEM_USENIX27_R28.log.
+pdflatex -halt-on-error CFEM_USENIX27_R28.tex
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian) (preloaded format=pdflatex)
+ restricted \write18 enabled.
+entering extended mode
+(./CFEM_USENIX27_R28.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(/usr/share/texlive/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/size10.clo))
+(./usenix-2020-09.sty
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/mathptmx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/t1ptm.fd))
+(/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/pslatex/pslatex.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/keyval.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype-pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/microtype.cfg))
+(/usr/share/texlive/texmf-dist/tex/latex/breakurl/breakurl.sty
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkvutils.tex)))
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/ifpdf.sty
+(/usr/share/texlive/texmf-dist/tex/generic/iftex/iftex.sty))
+
+Package breakurl Warning: You are using breakurl while processing via pdflatex.
+
+(breakurl)                \burl will be just a synonym of \url.
+(breakurl)                 on input line 48.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/url/url.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(/usr/share/texlive/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(/usr/share/texlive/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(/usr/share/texlive/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+(/usr/share/texlive/texmf-dist/tex/latex/refcount/refcount.sty)
+(/usr/share/texlive/texmf-dist/tex/generic/gettitlestring/gettitlestring.sty
+(/usr/share/texlive/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(/usr/share/texlive/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/puenc.def)
+(/usr/share/texlive/texmf-dist/tex/generic/bitset/bitset.sty
+(/usr/share/texlive/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+(/usr/share/texlive/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.sty
+(/usr/share/texlive/texmf-dist/tex/generic/uniquecounter/uniquecounter.sty))))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amssymb.sty
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mathtools.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/calc.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/mathtools/mhsetup.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty))
+(/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(/usr/share/texlive/texmf-dist/tex/latex/placeins/placeins.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/cite/cite.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/cleveref/cleveref.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/aliascnt.sty)
+(/usr/share/texlive/texmf-dist/tex/latex/l3backend/l3backend-pdftex.def)
+(./CFEM_USENIX27_R28.aux)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omspzccm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-ptm.cfg)
+
+Package microtype Warning: \nonfrenchspacing is active. Adjustment of
+(microtype)                interword spacing will disable it. You might want
+(microtype)                to add `\microtypecontext{spacing=nonfrench}'
+(microtype)                to your preamble.
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+) (/usr/share/texlive/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg))
+(./CFEM_USENIX27_R28.out) (./CFEM_USENIX27_R28.out)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptmcm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omlptmcm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omxpsycm.fd)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msa.cfg)
+(/usr/share/texlive/texmf-dist/tex/latex/microtype/mt-msb.cfg)
+
+[1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-
+dist/fonts/enc/dvips/base/8r.enc}]
+Underfull \hbox (badness 2269) in paragraph at lines 318--326
+ []\T1/ptm/b/n/10 (+20) Higher-order, ex-actly re-playable lower bounds.[] \T1/
+ptm/m/n/10 (+20) We
+
+
+[2]
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Integer counts, ex-act ge-om-e-
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Explicit de-ploy-
+
+Underfull \hbox (badness 7814) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Unknown pop-u-la-
+
+Underfull \hbox (badness 10000) in paragraph at lines 455--455
+[]|\T1/ptm/m/n/9 (+20) Trusted ver-i-fier/store and two
+
+Underfull \hbox (badness 7981) in paragraph at lines 455--455
+\T1/ptm/m/n/9 (+20) ness ad-di-tion-ally needs signer
+
+
+[3]
+
+[4]
+Underfull \hbox (badness 10000) in paragraph at lines 665--668
+[]\T1/ptm/b/n/10 (+20) Theorem 3.7 \T1/ptm/m/n/10 (+20) (Wasser-stein/report-ne
+t fall-back)\T1/ptm/b/n/10 (+20) . []\T1/ptm/m/it/10 (+20) If
+
+
+Underfull \hbox (badness 2158) in paragraph at lines 731--731
+[]\T1/ptm/b/n/12 (+20) Exact oc-cu-pa-tion lift and quan-ti-ta-tive
+
+[5]
+Underfull \hbox (badness 6063) in paragraph at lines 790--801
+[]\T1/ptm/m/n/10 (+20) The com-pact con-vex fiber makes fixed-
+
+
+[6]
+
+[7]
+
+[8]
+
+Underfull \hbox (badness 2057) in paragraph at lines 1171--1171
+[]\T1/ptm/b/n/12 (+20) RQ1: same-guarantee ex-ter-nal mech-a-
+
+[9]
+
+Underfull \hbox (badness 5064) in paragraph at lines 1276--1276
+[]\T1/ptm/b/n/12 (+20) RQ3: city work-loads and guarantee-
+
+[10 <./figures/r21_external_paired.pdf>]
+Underfull \hbox (badness 7944) in paragraph at lines 1289--1295
+\T1/ptm/m/n/10 (+20) while LR-Geo/LR-Geo-F (PoPETs'25) pro-vide high-
+
+
+[11 <./figures/r21_deployment_ladder.pdf>]
+Underfull \hbox (badness 2608) in paragraph at lines 1367--1373
+[]\T1/ptm/m/n/10 (+20) Malformed meshes, non-pri-vate signed fields, archive
+
+
+[12]
+CFEM-MAIN-BODY-END-PAGE: 13
+(./CFEM_USENIX27_R28.bbl
+
+Underfull \hbox (badness 4940) in paragraph at lines 34--39
+[]\T1/ptm/m/n/10 (+20) Nicolás E. Bor-den-abe, Kon-stanti-nos Chatzikoko-
+
+Underfull \hbox (badness 3803) in paragraph at lines 34--39
+\T1/ptm/m/n/10 (+20) lakis, and Catus-cia Palamidessi.  Op-ti-mal geo-
+
+Underfull \hbox (badness 3396) in paragraph at lines 60--65
+[]\T1/ptm/m/n/10 (+20) Konstantinos Chatzikoko-lakis, Miguel E. An-drés,
+
+Underfull \hbox (badness 10000) in paragraph at lines 90--94
+[]\T1/ptm/m/n/10 (+20) Natasha Fer-nan-des, Annabelle McIver, Catus-cia
+
+[13]
+Underfull \hbox (badness 1803) in paragraph at lines 107--111
+[]\T1/ptm/m/n/10 (+20) Didier Hen-rion, Mi-lan Ko-rda, Mar-tin Kruzík, and
+
+
+Underfull \hbox (badness 1097) in paragraph at lines 227--232
+[]\T1/ptm/m/n/10 (+20) Transportation Net-works for Re-search Core Team.
+
+[14])
+
+Underfull \hbox (badness 3291) in paragraph at lines 1518--1523
+[]\T1/ptm/m/n/10 (+20) Assume first that the con-tin-u-ous
+
+[15]
+
+[16]
+
+Underfull \hbox (badness 2591) in paragraph at lines 1801--1809
+\T1/ptm/m/n/10 (+20) ries the $\OML/ptmcm/m/it/10 H^^N$ \T1/ptm/m/n/10 (+20) te
+rm from the de-clared re-port net. For
+
+[17]
+Underfull \hbox (badness 1603) in paragraph at lines 1891--1898
+[]\T1/ptm/m/n/10 (+20) Conversely, dis-in-te-grate $\OML/ptmcm/m/it/10 d^^M \OT
+1/ptmcm/m/n/10 = \OML/ptmcm/m/it/10 dx d^^T[]\OT1/ptmcm/m/n/10 (\OML/ptmcm/m/it
+/10 a; g\OT1/ptmcm/m/n/10 )$ \T1/ptm/m/n/10 (+20) and de-fine
+
+
+[18]
+Underfull \hbox (badness 4229) in paragraph at lines 1972--1985
+\T1/ptm/m/n/10 (+20) where the sec-ond line uses the com-mut-ing iden-tity
+
+
+[19]
+Underfull \hbox (badness 1210) in paragraph at lines 2095--2107
+[]\T1/ptm/m/n/10 (+20) For the op-tional second-order rate, as-sume there are
+
+Underfull \hbox (badness 8056) in paragraph at lines 2133--2141
+[]\T1/ptm/m/n/10 (+20) The con-trolled square uses a fixed P1 cost, so
+
+Underfull \hbox (badness 6510) in paragraph at lines 2133--2141
+\OML/ptmcm/m/it/10 ![] \OT1/ptmcm/m/n/10 = 0$\T1/ptm/m/n/10 (+20) . Ex-act widt
+hs at 8, 32, and 128 tri-an-gles
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2141
+\T1/ptm/m/n/10 (+20) are re-spec-tively $\OT1/ptmcm/m/n/10 (0\OML/ptmcm/m/it/10
+ :\OT1/ptmcm/m/n/10 371479\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/
+it/10 :\OT1/ptmcm/m/n/10 185283\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptm
+cm/m/it/10 :\OT1/ptmcm/m/n/10 092616)$ \T1/ptm/m/n/10 (+20) for
+
+Underfull \hbox (badness 10000) in paragraph at lines 2133--2141
+\T1/ptm/m/n/10 (+20) RT0, $\OT1/ptmcm/m/n/10 (0\OML/ptmcm/m/it/10 :\OT1/ptmcm/m
+/n/10 233215\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it/10 :\OT1/pt
+mcm/m/n/10 086955\OML/ptmcm/m/it/10 ; \OT1/ptmcm/m/n/10 0\OML/ptmcm/m/it/10 :\O
+T1/ptmcm/m/n/10 029367)$ \T1/ptm/m/n/10 (+20) for BDM1, and
+
+
+Underfull \hbox (badness 6364) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) The three pub-lic city bound-aries are de-rived from
+
+Underfull \hbox (badness 10000) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) the source-pinned Basemap \T1/pcr/m/n/10 UScounties \T1/pt
+m/m/n/10 (+20) shape-
+
+Underfull \hbox (badness 10000) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) file's Census-derived county records and stored in
+
+Underfull \hbox (badness 1496) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) is FIPS 06075 (EPSG:32610), and Wash-ing-ton, DC is
+
+Underfull \hbox (badness 2142) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) pro-jected area, and dis-card the re-main-ing com-po-nents
+.
+
+Underfull \hbox (badness 1158) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) preser-va-tion, re-ject an in-valid or self-intersecting r
+e-sult
+
+Underfull \hbox (badness 1275) in paragraph at lines 2172--2195
+\T1/ptm/m/n/10 (+20) Their prior den-sity is a de-ter-min-is-tic geometry-deriv
+ed
+
+[20]
+
+[21]
+
+Underfull \hbox (badness 10000) in paragraph at lines 2462--2471
+[]\T1/ptm/m/n/10 (+20) LP-Grid-port solves the all-pair finite-grid geo-
+
+[22]
+
+[23 <./figures/r21_external_frontier.pdf>]
+
+[24]
+Underfull \hbox (badness 10000) in paragraph at lines 2596--2603
+\T1/pcr/m/n/10 a3dbf85686153550249e75af486038654c763af3 \T1/ptm/m/n/10 (+20) an
+d
+
+Underfull \hbox (badness 10000) in paragraph at lines 2596--2603
+\T1/pcr/m/n/10 d0a1f295db85889f91b6b6b08955c3bc2be8bf96\T1/ptm/m/n/10 (+20) . T
+heir
+
+Underfull \hbox (badness 1226) in paragraph at lines 2596--2603
+\T1/ptm/m/n/10 (+20) ex-port schema, and in-de-pen-dent au-dit re-quire-ments a
+re
+
+
+[25]
+
+Underfull \hbox (badness 10000) in paragraph at lines 2687--2699
+\T1/ptm/m/n/10 (+20) A pol-icy doc-u-ment is $\OML/ptmcm/m/it/10 P \OT1/ptmcm/m
+/n/10 =
+
+Underfull \hbox (badness 10000) in paragraph at lines 2687--2699
+\OT1/ptmcm/m/n/10 ([]\OML/ptmcm/m/it/10 ; []; []; []\OT1/ptmcm/m/n/10 )$ \T1/pt
+m/m/n/10 (+20) and is iden-
+
+Underfull \hbox (badness 3179) in paragraph at lines 2687--2699
+\OML/ptmcm/m/it/10 H\OT1/ptmcm/m/n/10 (\OML/ptmcm/m/it/10 P[]\OT1/ptmcm/m/n/10 
+)$\T1/ptm/m/n/10 (+20) , the lo-cally ac-cepted state se-quence, and the
+
+[26]
+Underfull \hbox (badness 1708) in paragraph at lines 2746--2756
+\T1/ptm/m/n/10 (+20) 9V74 host ex-pos-ing five log-i-cal CPUs and 5.93 GiB
+
+Underfull \hbox (badness 3068) in paragraph at lines 2746--2756
+\T1/ptm/m/n/10 (+20) 1.17.0 through HiGHS, and cryp-tog-ra-phy 46.0.4, with
+
+
+Underfull \hbox (badness 6477) in paragraph at lines 2757--2774
+\T1/ptm/m/n/10 (+20) clude $\T1/pcr/m/n/10 test _ verified _ byte _ buffer _ is
+ _ parser _ input$\T1/ptm/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 2757--2774
+\T1/pcr/m/n/10 test _ authorized _ payload _ hash _ mismatch _ rejected$\T1/ptm
+/m/n/10 (+20) ,
+
+Underfull \hbox (badness 10000) in paragraph at lines 2757--2774
+\T1/ptm/m/n/10 (+20) and $\T1/pcr/m/n/10 test _ source _ swap _ after _ bounded
+ _ read _ does _
+
+Underfull \hbox (badness 3250) in paragraph at lines 2757--2774
+\T1/pcr/m/n/10 not _ change _ audited _ bytes$\T1/ptm/m/n/10 (+20) . The re-tai
+ned state suite
+
+[27]
+Underfull \hbox (badness 10000) in paragraph at lines 2882--2889
+[]\T1/ptm/m/n/10 (+20) The ex-act Eu-clidean red-1 cer-tifi-cates are
+
+
+[28 <./figures/r21_refinement_ablation.pdf> <./figures/r11_hierarchy.pdf>]
+
+[29 <./figures/r8_boundary_attack.pdf>]
+
+[30] (./CFEM_USENIX27_R28.aux) )
+(see the transcript file for additional information)</usr/share/texlive/texmf-d
+ist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texmf-dist/fo
+nts/type1/public/amsfonts/cmextra/cmex9.pfb></usr/share/texlive/texmf-dist/font
+s/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist/fonts/type
+1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/type1/publi
+c/amsfonts/cm/cmss8.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfo
+nts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sy
+mbols/msam10.pfb></usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/sym
+bols/msbm10.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a.p
+fb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrro8a.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/urw/symbol/usyr.pfb></usr/share/texlive/texmf
+-dist/fonts/type1/urw/times/utmb8a.pfb></usr/share/texlive/texmf-dist/fonts/typ
+e1/urw/times/utmr8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/ut
+mri8a.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/zapfchan/uzcmi8a.pfb>
+Output written on CFEM_USENIX27_R28.pdf (30 pages, 465934 bytes).
+Transcript written on CFEM_USENIX27_R28.log.

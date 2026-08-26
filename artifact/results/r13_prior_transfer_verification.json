@@ -1,0 +1,14 @@
+{
+  "audit_ratio": 0.9998999999999137,
+  "bound": 72.63096003859295,
+  "certificate_sha256": "9316d9d5bc8aa1b51cb6cbf5e715e3591e734a0e716e650c84fb281bfe5d9726",
+  "finite_width": 0.9070793060134474,
+  "mechanism_sha256": "094caf7cb943c59056d78f3bbb804c0b886cef6b935abab0d87ac4cdb49ecfec",
+  "outward_coefficients_checked": 325,
+  "population_objective": 29.121933776705255,
+  "rho": 0.17681252360279576,
+  "selected": 13,
+  "status": "PASS",
+  "transfer": 71.7238807325795,
+  "zones": 26
+}

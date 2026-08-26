@@ -1,0 +1,121 @@
+{
+  "checker_logs": {
+    "verify_berlin_aipo_matched.py": "{\"all_passed\": true, \"maximum_gain_pct\": 7.885599790122599, \"minimum_gain_pct\": 0.23457475326847943, \"rows\": 6, \"source_chain\": \"raw TNTP/CSV -> dyadic objective/alpha -> exact dual/mechanism -> displayed row\"}",
+    "verify_berlin_prior_transfer.py": "}",
+    "verify_continuous_dual_city.py": "{\"absolute_gap\": 2.565231595626158, \"certificate\": \"washington_dc_K8_eps0.8_red1_rt0_v1.npz\", \"city\": \"washington_dc\", \"dual_variables\": 1832, \"exact_audit_ratio\": 0.9998999999996807, \"exact_lower\": 2.4017620513473394, \"exact_upper\": 4.966993646973497, \"level\": 1, \"minimum_exact_dual_slack\": 0.0, \"outputs\": 8, \"sha256\": \"bf96b776c8c5dac5f2de3aa686809c397689a96b62d826c44f54ce2eed4ea8cd\", \"status\": \"PASS\", \"triangles\": 168, \"vertices\": 129}",
+    "verify_end_to_end_certificate.py": "{\"certificate\": \"square_m4_end_to_end_v1.npz\", \"continuous_population_lower\": 0.15787953327218077, \"deployed_population_upper\": 0.4474918807550379, \"end_to_end_excess_bound\": 0.2896123474828571, \"exact_audit_ratio\": 0.9998999999999032, \"finite_lower\": 0.4241295332721808, \"finite_upper\": 0.4312418807550379, \"minimum_exact_reduced_cost\": 0.0, \"outputs\": 25, \"sha256\": \"b4d023c61aaaa4289129e1af7f9dad80585894ddcfcc5df8bee3c17d50d1f2e9\", \"status\": \"PASS\"}"
+  },
+  "continuous_rt0_p1_certificates": {
+    "rows": 6,
+    "status": "PASS"
+  },
+  "end_to_end_population_certificates": {
+    "rows": 2,
+    "status": "PASS"
+  },
+  "exact_local_gap_and_adaptivity": {
+    "checks": [
+      {
+        "city": "manhattan",
+        "elements": 57,
+        "exact_indicator_sum": "1849562054185000026189562388869387424950225060438073000081963/502168138830934461106863153856613313288188435557122761031680",
+        "level": 1,
+        "marked_share_pct": 91.3746493624982,
+        "status": "PASS"
+      },
+      {
+        "city": "manhattan",
+        "elements": 91,
+        "exact_indicator_sum": "15515323370693453363905248442977388248772896630761460796244449/6026017665971213533282357846279359759458261226685473132380160",
+        "level": 2,
+        "marked_share_pct": 81.0402551439908,
+        "status": "PASS"
+      },
+      {
+        "city": "san_francisco",
+        "elements": 23,
+        "exact_indicator_sum": "9689400025068426617784435016482467621390216420881941556636091/1506504416492803383320589461569839939864565306671368283095040",
+        "level": 1,
+        "marked_share_pct": 93.04910447562055,
+        "status": "PASS"
+      },
+      {
+        "city": "san_francisco",
+        "elements": 37,
+        "exact_indicator_sum": "932072745824203900198980705483763042927084794143463188502843/200867255532373784442745261542645325315275374222849104412672",
+        "level": 2,
+        "marked_share_pct": 72.32889143364156,
+        "status": "PASS"
+      },
+      {
+        "city": "washington_dc",
+        "elements": 42,
+        "exact_indicator_sum": "18185702439585018120321102954017602924279708587931691895550029/4017345110647475688854905230852906506305507484456982088253440",
+        "level": 1,
+        "marked_share_pct": 94.29137983843182,
+        "status": "PASS"
+      },
+      {
+        "city": "washington_dc",
+        "elements": 69,
+        "exact_indicator_sum": "1253816181485023861520841182729479827081116563070084149781861/401734511064747568885490523085290650630550748445698208825344",
+        "level": 2,
+        "marked_share_pct": 90.60328436094144,
+        "status": "PASS"
+      },
+      {
+        "city": "manhattan",
+        "comparison": "adaptive2-vs-uniform-red",
+        "status": "PASS",
+        "triangle_saving_pct": 40.789473684210535,
+        "width_gain_pct": 5.46157207908905
+      },
+      {
+        "city": "san_francisco",
+        "comparison": "adaptive2-vs-uniform-red",
+        "status": "PASS",
+        "triangle_saving_pct": 36.95652173913043,
+        "width_gain_pct": 8.721731442531432
+      },
+      {
+        "city": "washington_dc",
+        "comparison": "adaptive2-vs-uniform-red",
+        "status": "PASS",
+        "triangle_saving_pct": 36.904761904761905,
+        "width_gain_pct": 6.840510307127845
+      }
+    ],
+    "status": "PASS"
+  },
+  "matched_berlin_cfem_aipo": {
+    "maximum_gain_pct": 7.885599790122599,
+    "minimum_gain_pct": 0.2345747532684794,
+    "rows": 6,
+    "status": "PASS"
+  },
+  "overall_status": "PASS",
+  "public_berlin_prior_transfer": {
+    "certified_bound": 72.63096003859295,
+    "finite_width": 0.9070793060134474,
+    "observed_node_excess": 1.1536192318806289,
+    "rho": 0.1768125236027957,
+    "status": "PASS",
+    "transfer_term": 71.7238807325795
+  },
+  "runtime": {
+    "four_process_qps": 359.75107896505625,
+    "four_process_speedup": 2.2145756221024,
+    "k128_max_ms": 35.269844,
+    "k128_p50_ms": 5.555059,
+    "k128_p99_ms": 13.0808105,
+    "outputs": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "policy_rejections": 4,
+    "status": "PASS"
+  },
+  "verification_mode": "full-exact-replay"
+}

@@ -1,0 +1,2 @@
+rotation_bytes,checkpoint_bytes,dual_quorum_rotation_verify_median_ms,dual_quorum_rotation_verify_p99_ms,dual_quorum_rotation_verify_max_ms,checkpoint_verify_median_ms,checkpoint_verify_p99_ms,checkpoint_verify_max_ms,iterations,claim
+1040,704,0.44214450000000005,0.80392321,1.616134,0.225915,0.34799765,2.997048,1000,cryptographic control-plane microbenchmark; excludes exact semantic release audit

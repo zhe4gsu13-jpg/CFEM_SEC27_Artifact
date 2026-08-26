@@ -1,0 +1,13 @@
+{
+  "city_reduction_max_pct": 25.562800075965885,
+  "city_reduction_mean_pct": 13.78263774295285,
+  "city_reduction_median_pct": 14.65124050089399,
+  "city_reduction_min_pct": 0.0814362700339299,
+  "city_rows": 9,
+  "city_wins": 9,
+  "lpbd_direct_max_audit_ratio": 1.831332307387455,
+  "lpbd_repair_cfem_max_reduction_pct": 5.1857808648081765,
+  "lpbd_repair_cfem_mean_reduction_pct": 4.625301579657326,
+  "lpbd_repair_cfem_min_reduction_pct": 4.057884399578371,
+  "schema": "cfem-r17-asset-summary-v1"
+}

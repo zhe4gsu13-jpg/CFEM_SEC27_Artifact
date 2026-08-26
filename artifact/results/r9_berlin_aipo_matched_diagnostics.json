@@ -1,0 +1,25 @@
+{
+  "aipo_semantics": "published p=1 sufficient allocation beta_x=beta_y=epsilon/2; LP surrogate optimized, normalized geometric field evaluated",
+  "anchor_grid": {
+    "bounds": [
+      0.232393,
+      2.36122,
+      0.187655,
+      2.56378
+    ],
+    "nx": 8,
+    "ny": 8,
+    "triangles": 128,
+    "vertices": 81
+  },
+  "design_margin": 0.0001,
+  "loss_semantics": "OD-conditioned expected absolute service-distance distortion",
+  "network_metadata": {
+    "FIRST THRU NODE": 27,
+    "NUMBER OF LINKS": 766,
+    "NUMBER OF NODES": 361,
+    "NUMBER OF ZONES": 26
+  },
+  "od_total": 10754.869999999999,
+  "privacy_metric": "ambient/intrinsic l1 on the common rectangular domain"
+}

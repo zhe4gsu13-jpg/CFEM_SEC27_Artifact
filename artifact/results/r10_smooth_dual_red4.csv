@@ -1,0 +1,3 @@
+city,level,vertices,triangles,exact_rt0_lower,upper,gap,gap_pct_upper,total_seconds,certificate_file
+san_francisco,4,3145,5888,4.654260264537911,6.670797314758631,2.01653705022072,30.229325747302877,16.310912678000022,certificates/r10_decoupled_dual/san_francisco_K8_eps0.8_red4_smooth_rt0_lower_v1.npz
+washington_dc,4,5729,10752,3.8241831193752307,4.928911341350487,1.104728221975256,22.413229726963774,29.072624321000035,certificates/r10_decoupled_dual/washington_dc_K8_eps0.8_red4_smooth_rt0_lower_v1.npz

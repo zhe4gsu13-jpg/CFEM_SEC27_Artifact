@@ -1,0 +1,7 @@
+{
+  "all_passed": true,
+  "maximum_gain_pct": 7.885599790122599,
+  "minimum_gain_pct": 0.23457475326847943,
+  "rows": 6,
+  "source_chain": "raw TNTP/CSV -> dyadic objective/alpha -> exact dual/mechanism -> displayed row"
+}

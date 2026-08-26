@@ -1,0 +1,11 @@
+\begin{tabularx}{\columnwidth}{@{}lX@{}}\toprule
+Property & Controlled evaluation setting\\\midrule
+Domains & Grid, Corridor, Bridges; each $6\times6$ km\\
+Fine road graph & $13\times13$ nodes (169 nodes)\\
+Primary mechanism mesh & $6\times6$ cells; 49 vertices; 72 triangles\\
+Outputs / tasks & 16 candidate outputs; deterministic nonuniform priors\\
+Privacy budgets & $\varepsilon\in\{0.2,0.4,\ldots,1.6\}$ km$^{-1}$\\
+Metrics & primary $\ell_2$; secondary $\ell_1$\\
+Primary $\ell_2$ solver & 16-facet privacy-safe inner approximation (LP)\\
+Exact-cone diagnostic & LP separation with residual-checked dual bound\\
+\bottomrule\end{tabularx}

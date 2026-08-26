@@ -1,0 +1,22 @@
+{
+  "baseline_scope": {
+    "BayBox-Cat": "official USENIX'25 decision rule/radius with categorical likelihood-ratio classifier",
+    "BitsTrans-MR": "paper-defined no-interference multiple-run specialization",
+    "Eureka-Cat": "paper-defined finite-alphabet Bayes-risk specialization; not official end-to-end code"
+  },
+  "claim_per_unit": 0.1,
+  "gamma": 0.05,
+  "mesh_n": 64,
+  "sample_budgets": [
+    1000,
+    10000,
+    100000
+  ],
+  "schema": "cfem-r16-auditor-comparison-v1",
+  "seed": 2026081201,
+  "source_pins": {
+    "BayBox-Cat": "stoneboat/fdp-estimation@8da5d501f2504c692c682f0c21f56808b2aa2ff1"
+  },
+  "trials": 300,
+  "triangle_count": 8192
+}

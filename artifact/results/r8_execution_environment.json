@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "kernel": "6.18.35",
+  "logical_cpus_visible": 5,
+  "memory_gib_visible": 5.931,
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "schema": "cfem-r8-execution-environment-v1",
+  "timing_scope": "single observed wall-clock runs within this container; runtime microbenchmark reports medians and interquartile ranges"
+}
