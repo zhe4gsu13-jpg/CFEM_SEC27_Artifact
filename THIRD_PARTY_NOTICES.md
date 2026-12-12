@@ -2,6 +2,8 @@
 
 Python dependencies are installed separately from `artifact/requirements.txt` and remain governed by their upstream licenses: NumPy, pandas, and NetworkX (BSD 3-Clause); SciPy (BSD 3-Clause) and HiGHS (MIT); Matplotlib (Matplotlib/PSF-compatible); Shapely (BSD 3-Clause, with GEOS components under LGPL where applicable); psutil (BSD 3-Clause); mpmath (BSD-style); and cryptography (Apache 2.0 or BSD).
 
+The optional RT0 candidate solvers use separately installed PyTorch (BSD 3-Clause). Its distribution includes additional third-party notices.
+
 The paper source includes the public USENIX conference style file solely for offline compilation. USENIX retains rights in its template and marks.
 
 The transformed U.S. boundary study uses Basemap data under its upstream terms. The bundled Berlin–Tiergarten TNTP records are supplied for academic research with attribution under the Transportation Networks for Research repository's stated terms; see `artifact/data/berlin-tiergarten_provenance.json` and `artifact/PROVENANCE.md`.

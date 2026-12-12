@@ -1,53 +1,53 @@
 #!/usr/bin/env python3
-from __future__ import annotations
-
 import unittest
 
 from check_submission_ready import check_text
 
 
-def source(flag: str, url: str, *, decoy: str = "") -> str:
+URL = "https://github.com/zhe4gsu13-jpg/CFEM_SEC27_Artifact"
+DEFINITION = rf"\newcommand{{\ArtifactURL}}{{\url{{{URL}}}}}"
+USE = r"Source and evidence are available at \ArtifactURL."
+
+
+def source(definition: str = DEFINITION, use: str = USE) -> str:
     return rf"""\documentclass{{article}}
-% \artifacturlsettrue must never count from a comment.
-\newif\ifartifacturlset
-\artifacturlset{flag}
-\newcommand{{\ArtifactURL}}{{{url}}}
+{definition}
 \begin{{document}}
-{decoy}
-\verb|\artifacturlsettrue|
+\section{{Open Science Appendix: Reproduction and Artifact Inventory}}
+{use}
 \end{{document}}
 """
 
 
-class SubmissionReadyTests(unittest.TestCase):
-    def test_false_with_nonempty_url_fails(self) -> None:
-        errors = check_text(source("false", "https://anonymous.example.net/artifact"))
-        self.assertTrue(any("not explicitly enabled" in error for error in errors))
+class ReferenceLinkTests(unittest.TestCase):
+    def test_cfem_url(self):
+        self.assertEqual(check_text(source()), [])
 
-    def test_true_with_empty_url_fails(self) -> None:
-        errors = check_text(source("true", ""))
-        self.assertTrue(any("nonempty anonymous HTTPS" in error for error in errors))
+    def test_missing_or_wrong_url(self):
+        for url in ("", "https://example.org", URL + "?tracking=1",
+                    URL.replace("CFEM_", "Other_"), URL.replace("https:", "http:")):
+            with self.subTest(url=url):
+                self.assertTrue(check_text(source().replace(URL, url)))
 
-    def test_true_with_https_url_passes(self) -> None:
-        self.assertEqual(
-            check_text(source("true", "https://anonymous.example.net/artifact")),
-            [],
-        )
+    def test_duplicate_or_overridden_definition(self):
+        for extra in (DEFINITION, r"\renewcommand{\ArtifactURL}{}"):
+            self.assertTrue(check_text(source(DEFINITION + "\n" + extra)))
 
-    def test_comments_verb_and_prose_do_not_affect_state(self) -> None:
-        errors = check_text(
-            source(
-                "false",
-                "https://anonymous.example.net/artifact",
-                decoy=r"Prose says \artifacturlsettrue, but it is not an assignment.",
-            )
-        )
-        self.assertTrue(any("not explicitly enabled" in error for error in errors))
+    def test_inactive_definition(self):
+        for decoy in ("", "% " + DEFINITION, "\\iffalse\n" + DEFINITION + "\n\\fi"):
+            self.assertTrue(check_text(source(decoy)))
 
-    def test_tracking_query_is_rejected(self) -> None:
-        errors = check_text(source("true", "https://anonymous.example.net/a?utm_source=x"))
-        self.assertTrue(any("query string" in error for error in errors))
+    def test_inactive_or_missing_use(self):
+        for decoy in ("", "% " + USE, r"\verb|\ArtifactURL|",
+                      r"\begin{verbatim}\ArtifactURL\end{verbatim}",
+                      r"\iffalse \ArtifactURL \fi"):
+            with self.subTest(decoy=decoy):
+                self.assertTrue(check_text(source(use=decoy)))
+
+    def test_wrong_section(self):
+        self.assertTrue(check_text(source(use=r"\section{Unrelated}" + USE)))
+        self.assertTrue(check_text(source().replace("Open Science", "Other")))
 
 
 if __name__ == "__main__":
-    unittest.main(verbosity=2)
+    unittest.main()

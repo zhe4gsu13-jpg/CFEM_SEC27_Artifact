@@ -5,7 +5,6 @@ import math
 from fractions import Fraction
 from time import perf_counter
 import numpy as np
-import torch
 from export_signed_release import exact_vertices
 from run_city_intrinsic_adaptive import triangle_areas
 from run_continuous_dual_city import mesh_edge_structure
@@ -46,6 +45,9 @@ def exact_repair(vertices,triangles,cost,epsilon,flux_float,interior,boundary,lo
             'interior_edges':interior,'boundary_edges':boundary,'sqrt_denominator':SQRT_DEN}
 
 def solve_rt0_l2(vertices,triangles,cost,epsilon,adam_steps=400,lbfgs_steps=80,seed=0):
+    # Only candidate optimization needs PyTorch. Replay uses the helpers above.
+    import torch
+
     torch.set_num_threads(1);torch.manual_seed(seed);started=perf_counter()
     vertices=np.asarray(vertices,float);triangles=np.asarray(triangles,np.int64);cost=np.asarray(cost,float)
     T=len(triangles);K=cost.shape[1];interior,boundary,local_flux=mesh_edge_structure(triangles);E=len(interior)

@@ -1,33 +1,32 @@
-# CFEM R28: Near-Final Abstract Revision
+# CFEM reference manuscript
 
-The manuscript source is fully integrated and contains no active `\input` or
-`\include` commands. R28 revises only the Abstract while preserving the title,
-Introduction, theory, system, evaluation, appendices, and retained numerical
-evidence.
+This directory contains the integrated R28 LaTeX source associated with the
+[CFEM evidence](../artifact/README.md). It provides a reference for the
+experiments and does not identify a final proceedings version. The manuscript
+uses the PDFs in `figures/` and includes the table text inline. The files in
+`tables/` are retained for comparison with outputs from the artifact scripts.
 
-The revised Abstract defines P1 on first use, adopts the paper's exact
-occupation-measure terminology, separates unconditional optimum convergence
-from conditional finite-resolution rates, preserves all `-port` evidence
-qualifiers, states the declared prior-weighted repair contract, and ends with
-the exact-versus-statistical defect result.
+## Build the PDF
 
-The main body remains within 13 pages; references and appendices follow.
+Use GNU Make, Python 3, and a TeX Live installation with pdfLaTeX, BibTeX8
+and the packages listed in the manuscript preamble. Run from the repository
+root.
 
-## Draft build
-
-```bash
-make clean && make draft
+```sh
+make -C source submission
 ```
 
-## Submission-guard tests
+The build runs the link tests, checks that the Open Science appendix uses
+the public CFEM repository address, and compiles the reference PDF. This
+check is local and does not test website availability or archival status.
 
-```bash
-make submission-check-test
-```
+The PDF is written to `../cfem-paper-build/CFEM_USENIX27_R28.pdf` relative
+to the repository root. Keep output outside the checkout so that repository
+checksum verification continues to pass. To change the destination, pass
+an absolute directory with `OUT=/path/to/build` to both build and clean.
 
-## Submission build
-
-The integrated source deliberately contains an unset artifact-URL block. Edit
-the active block in `CFEM_USENIX27_R28.tex`, replace
-`\artifacturlsetfalse` with `\artifacturlsettrue`, insert the final anonymous
-nontracking HTTPS URL, and run `make submission`.
+| Command from repository root | Effect |
+| --- | --- |
+| `make -C source submission-check` | Run the link tests and check the manuscript without compiling. |
+| `make -C source draft` | Compile without the link check. |
+| `make -C source clean` | Remove the PDF and its LaTeX build files from the output directory. |

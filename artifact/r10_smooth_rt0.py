@@ -14,7 +14,6 @@ from fractions import Fraction
 from time import perf_counter
 
 import numpy as np
-import torch
 
 from export_signed_release import exact_vertices
 from run_city_intrinsic_adaptive import triangle_areas
@@ -79,6 +78,9 @@ def solve_rt0_dual_smooth(vertices: np.ndarray, triangles: np.ndarray,
                           *, adam_steps: int = 600, lbfgs_steps: int = 120,
                           tau_schedule=(0.1, 0.03, 0.01), seed: int = 0,
                           initial_flux: np.ndarray | None = None):
+    # Only candidate optimization needs PyTorch. Replay uses the helpers above.
+    import torch
+
     torch.set_num_threads(1)
     torch.manual_seed(seed)
     started = perf_counter()

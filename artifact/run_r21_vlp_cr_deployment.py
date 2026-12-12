@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Paper-derived VLP-CR deployment baseline.
 
-Uses the exact finite-node LP optimum on the reduced adjacent-edge constraint graph
+Uses the archived numerical node-LP solution on the reduced adjacent-edge graph
 (the constraint-reduction principle in Qiu et al., IEEE TMC 2022), then evaluates
 nearest-cell, direct P1, uniform repair, and prior-weighted minimum-change P1 repair.
 This is a same-host paper-derived port, not the authors' Dantzig-Wolfe implementation.
@@ -60,7 +60,7 @@ def run_one(name):
       'tv_projection_prior_weighted_l1':proj_tv,'cfem_refine_utility':cfem,
       'cfem_reduction_vs_tv_projection_pct':100*(1-cfem/proj_u),
       'source_node_file':str(source.relative_to(ROOT)),'uniform_repair_file':mixed_name,'tv_projection_file':proj_name,
-      'port_scope':'paper-derived constraint-reduced finite-node VLP objective; exact node optimum used on the small matched graph; not native Dantzig-Wolfe code',
+      'port_scope':'paper-derived constraint-reduced finite-node VLP objective; archived numerical node-LP table on the small matched graph; not native Dantzig-Wolfe code',
       **jump,**meta,
     }
     (MECH/proj_name.replace('.npz','.json')).write_text(json.dumps(row,indent=2,sort_keys=True,allow_nan=True)+'\n')

@@ -1,25 +1,30 @@
-PAPER=CFEM_USENIX27_R28
+PAPER := CFEM_USENIX27_R28
+PYTHON ?= python
+OUT ?= ../../cfem-paper-build
+LATEX = pdflatex -halt-on-error -interaction=nonstopmode -output-directory="$(OUT)" $(PAPER).tex
 
 .PHONY: all draft submission submission-check submission-check-test clean
 
-all: draft
-
-draft: $(PAPER).pdf
+all: submission
 
 submission-check-test:
-	python -m unittest -q test_submission_ready.py
+	$(PYTHON) -B -m unittest -q test_submission_ready.py
 
 submission-check: submission-check-test
-	python check_submission_ready.py $(PAPER).tex
+	$(PYTHON) -B check_submission_ready.py $(PAPER).tex
 
-submission: submission-check clean $(PAPER).pdf
+submission: submission-check
+	$(MAKE) draft
 
-$(PAPER).pdf: $(PAPER).tex $(PAPER).bib usenix-2020-09.sty figures/*.pdf
-	pdflatex -halt-on-error $(PAPER).tex
-	bibtex8 $(PAPER)
-	pdflatex -halt-on-error $(PAPER).tex
-	pdflatex -halt-on-error $(PAPER).tex
-	pdflatex -halt-on-error $(PAPER).tex
+# Keep generated files outside the tree checked by SHA256SUMS.txt.
+draft:
+	mkdir -p "$(OUT)"
+	$(LATEX)
+	cd "$(OUT)" && BIBINPUTS="$(CURDIR):$${BIBINPUTS}:" bibtex8 -8 $(PAPER)
+	$(LATEX)
+	$(LATEX)
+	$(LATEX)
 
 clean:
-	rm -f $(PAPER).aux $(PAPER).bbl $(PAPER).blg $(PAPER).log $(PAPER).out $(PAPER).toc $(PAPER).pdf
+	test -n "$(OUT)"
+	rm -f $(foreach ext,aux bbl blg log out toc pdf,"$(OUT)/$(PAPER).$(ext)")

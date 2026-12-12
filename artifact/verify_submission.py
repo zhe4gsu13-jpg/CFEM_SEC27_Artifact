@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Authoritative, optimizer-free, read-only verification gate for CFEM R21.
+"""Read-only replay of the 25 retained CFEM verification components.
 
 The original authenticated bundle is checked, copied to an isolated temporary
-folder, and every retained checker is executed there.  The original tree is
+folder, and the selected checks run there.  The original tree is
 then re-hashed and its manifests are re-verified.  Candidate generators and
 optimizers are never invoked.
 """

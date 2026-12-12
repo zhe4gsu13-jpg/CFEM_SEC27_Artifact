@@ -1,6 +1,6 @@
 PYTHON ?= python
 
-.PHONY: verify verify-quick verify-retained verify-source-geometry manifests r21-assets r17-assets r16-assets r15-assets r14-assets r11-assets r10-assets r9-assets paper clean-pyc
+.PHONY: verify verify-quick verify-retained verify-controls verify-source-geometry manifests r21-assets r17-assets r16-assets r15-assets r14-assets r11-assets r10-assets r9-assets paper clean-pyc
 
 verify:
 	$(PYTHON) verify_submission.py
@@ -10,6 +10,9 @@ verify-quick:
 
 # Compatibility alias for the authoritative comprehensive gate.
 verify-retained: verify
+
+verify-controls:
+	$(PYTHON) verify_control_p1.py
 
 verify-source-geometry:
 	$(PYTHON) verify_city_boundary_source.py

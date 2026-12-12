@@ -13,23 +13,13 @@ Results are separated by guarantee and access model:
 No published plot or table was digitized into a locally measured result.
 
 
-## R21 expanded measured track
+## Finite-node comparisons
 
-The main same-guarantee ranking excludes every internal CFEM variant.  It adds:
+The LP-Grid port (CCS 2014) uses numerical solutions of an all-pairs LP on a 7-by-7 representative grid. Its nearest-cell extension has jumps on 146–156 neighboring edges per case. The VLP-CR port (IEEE TMC 2022) reuses the numerical node-LP tables for the reduced constraint graph. No native Dantzig–Wolfe runs or exact optimum proofs are supplied. VLP-CR and LP+BD have 302–312 nonconstant edges per case.
 
-- **LP-Grid-port, based on CCS 2014:** canonical all-pair finite-grid LP,
-  nearest/direct deployment audit, and exact prior-weighted P1 repair on all
-  nine matched workload--budget rows.
-- **VLP-CR-port, based on IEEE TMC 2022:** exact solution of the reduced
-  finite-node problem on the small matched graphs, followed by the same exact
-  P1 repair.  This does not reproduce the native large-scale Dantzig--Wolfe
-  runtime.
+The nine LP-Grid, three VLP-CR and three LP+BD minimum-change repairs pass the numerical semantic verifier. CFEM has 1.21–20.34% lower loss than LP-Grid repairs and 4.17–4.97% lower loss than VLP-CR repairs. The separate `make verify-controls` check verifies the P1 inequalities before and after exact row normalization.
 
-All twelve new repairs pass the semantic verifier.  CFEM has 1.2--20.3% lower
-loss than LP-Grid repairs and 4.2--5.0% lower loss than VLP-CR repairs.  With
-the three retained LP+BD repairs, the expanded deployment comparison contains
-15 exact continuously private repaired fields.  Native AIPO, PAnDA, and
-LR-Geo remain source-pinned and outside the measured ranking.
+Some archived metadata and plots use the original labels “exact P1” and “exact repair”. For these controls, the privacy cone inequalities can be checked exactly, while the stored binary64 row sums satisfy a tolerance. The exact normalized fields are constructed in memory. The archived numerical losses are preserved. The updated table generator uses “checked P1” and “repaired P1” to distinguish these fields from integer-count releases.
 
 ## Executed matched pure-mDP track
 
@@ -51,7 +41,7 @@ Across the nine rows, refined CFEM has 3.91% median and 12.56% maximum excess ov
 
 ### Other executed mechanisms
 
-- **AIPO, USENIX Security 2026:** independent paper-faithful normalized-projective implementation, with exact deployed-objective and continuous-slope replay. The official MATLAB package is not represented as executed.
+- **AIPO, USENIX Security 2026:** independent paper-faithful normalized-projective implementation, with numerical deployed-objective and continuous-slope replay. The official MATLAB package is not represented as executed.
 - **LP+BD-port, based on IJCAI 2024:** deterministic 2-by-2 partition, retained master/subproblem cuts, repaired feasible upper and lower bounds, and exact node privacy replay.
 - **ConstOPT-port, based on UAI 2022:** independent Algorithm-1 construction under the matched expected-loss objective. All 36 fixed candidates and nine selected tables are retained.
 - **Full node LP:** finite-node lower benchmark on all 169 secrets.
@@ -71,7 +61,7 @@ Projection to the bounded domain is post-processing. CFEM uses a finite-report p
 
 ## Recent black-box auditor specializations
 
-`run_r16_audit_baselines.py` compares exact serialized-field replay with finite-alphabet specializations of:
+`run_r16_audit_baselines.py` compares a deterministic numerical scan of each serialized field with finite-alphabet specializations of:
 
 - **Eureka**, IEEE Symposium on Security and Privacy 2024: Bayes-risk-to-delta reduction using a categorical histogram classifier and held-out Clopper–Pearson bound.
 - **General-Purpose f-DP Estimation and Auditing**, USENIX Security 2025: the official critical-point decision rule and Hoeffding radius, with a categorical likelihood-ratio classifier. Source pin: `stoneboat/fdp-estimation@8da5d501f2504c692c682f0c21f56808b2aa2ff1`.
@@ -118,7 +108,7 @@ Washington, DC at epsilon 1.6; the timeout and successful fallback are retained.
 AIPO uses a fixed 1e-6 positivity floor and the surrogate, midpoint, and uniform
 starts.  The minimum retained deployed objective is reported, without claiming
 global nonlinear optimality or official MATLAB execution.  Exact quantized
-CFEM has lower loss than the selected candidate from the retained three-start independent AIPO-port run in all nine rows by 0.1--25.6% (median 14.7%).
+CFEM has lower loss than the selected candidate from the retained three-start independent AIPO-port run in all nine rows by 0.08–25.56% (median 14.65%).
 
 `verify_r17_claims.py` is optimizer-free and recomputes all deployment and city
 claims, exact count cones, and source/paper asset identity.

@@ -1,83 +1,48 @@
 #!/usr/bin/env python3
-"""Fail closed unless the active preamble enables an anonymous HTTPS artifact URL."""
+"""Check the public CFEM link in the integrated reference manuscript."""
 from __future__ import annotations
 
 from pathlib import Path
 import re
 import sys
-from urllib.parse import urlsplit
 
-STATE_RE = re.compile(
-    r"(?m)^[ \t]*\\artifacturlset(true|false)[ \t]*(?:%.*)?$"
-)
-URL_RE = re.compile(
-    r"(?m)^[ \t]*\\(?:newcommand|renewcommand)"
-    r"\{\\ArtifactURL\}\{([^{}]*)\}[ \t]*(?:%.*)?$"
-)
-SENTINELS = ("example.org", "to-be-inserted", "unset", "placeholder", "localhost")
+REPOSITORY = "https://github.com/zhe4gsu13-jpg/CFEM_SEC27_Artifact"
+DEFINITION = rf"\newcommand{{\ArtifactURL}}{{\url{{{REPOSITORY}}}}}"
+MACRO = re.compile(r"\\ArtifactURL\b")
+OPEN_SCIENCE = re.compile(r"(?m)^[ \t]*\\section\{Open Science Appendix[^}]*\}")
 
 
 def check_text(text: str) -> list[str]:
-    """Return blocking errors after parsing only active preamble assignments."""
-    if r"\begin{document}" not in text:
-        return [r"source does not contain \begin{document}"]
-    preamble = text.split(r"\begin{document}", 1)[0]
-    errors: list[str] = []
+    """Check the layout used here, without trying to expand arbitrary TeX."""
+    text = re.sub(r"(?<!\\)%[^\n]*", "", text)
+    text = re.sub(r"\\begin\{verbatim\}.*?\\end\{verbatim\}", "", text, flags=re.S)
+    text = re.sub(r"\\verb\*?([^a-zA-Z\s]).*?\1", "", text)
+    text = re.sub(r"\\iffalse\b.*?\\fi\b", "", text, flags=re.S)
+    preamble, start, body = text.partition(r"\begin{document}")
+    body, end, _ = body.partition(r"\end{document}")
+    if not start or not end:
+        return ["Missing document boundaries."]
 
-    states = STATE_RE.findall(preamble)
-    if len(states) != 1:
-        errors.append(
-            "preamble must contain exactly one active "
-            r"\artifacturlsettrue or \artifacturlsetfalse assignment"
-        )
-    elif states[0] != "true":
-        errors.append("artifact URL flag is not explicitly enabled")
-
-    urls = URL_RE.findall(preamble)
-    if len(urls) != 1:
-        errors.append(
-            "preamble must contain exactly one active ArtifactURL command"
-        )
-        return errors
-
-    url = urls[0].strip()
-    try:
-        parsed = urlsplit(url)
-    except ValueError:
-        parsed = None
-    if (
-        not url
-        or parsed is None
-        or parsed.scheme.lower() != "https"
-        or not parsed.netloc
-        or parsed.username is not None
-        or parsed.password is not None
-    ):
-        errors.append("ArtifactURL is not a nonempty anonymous HTTPS URL")
+    errors = []
+    if len(MACRO.findall(preamble)) != 1 or DEFINITION not in preamble.splitlines():
+        errors.append(f"Expected this single preamble definition: {DEFINITION}")
+    section = OPEN_SCIENCE.search(body)
+    if not section:
+        errors.append("Missing Open Science appendix.")
     else:
-        if parsed.query or parsed.fragment:
-            errors.append("ArtifactURL must not contain a query string or fragment")
-        lower = url.lower()
-        for marker in SENTINELS:
-            if marker in lower:
-                errors.append(f"ArtifactURL still contains sentinel text: {marker}")
+        appendix = body[section.end():].split(r"\section{", 1)[0]
+        if len(MACRO.findall(body)) != 1 or not MACRO.search(appendix):
+            errors.append(r"Use \ArtifactURL once in the Open Science appendix.")
     return errors
 
 
 def main(argv: list[str]) -> int:
     path = Path(argv[1] if len(argv) > 1 else "CFEM_USENIX27_R28.tex")
-    text = path.read_text(encoding="utf-8")
-    errors = check_text(text)
+    errors = check_text(path.read_text(encoding="utf-8"))
     if errors:
-        print("SUBMISSION BUILD BLOCKED:")
-        for error in errors:
-            print(f" - {error}")
-        print(
-            "Edit the active artifact-URL assignments in the integrated "
-            "LaTeX preamble, use an anonymous tracking-free HTTPS URL, and rebuild."
-        )
+        print("\n".join(errors), file=sys.stderr)
         return 2
-    print("PASS: active preamble explicitly enables one anonymous HTTPS artifact URL")
+    print(f"PASS: Open Science appendix references {REPOSITORY}")
     return 0
 
 

@@ -42,11 +42,11 @@ def verify_rows(filename: str, expected_rows: int) -> pd.DataFrame:
             close(float(report.utility_audit), float(util))
             close(float(report.epsilon_audit), float(eps))
             if float(report.epsilon_audit) > float(row.epsilon) + 1e-9:
-                raise AssertionError(f"privacy budget exceeded after exact repair: {field}")
+                raise AssertionError(f"privacy budget exceeded after P1 repair: {field}")
         gain = 100.0 * (1.0 - float(row.cfem_refine_utility) / float(row.tv_projection_utility))
         close(gain, float(row.cfem_reduction_vs_tv_projection_pct), 5e-8)
         if not float(row.cfem_refine_utility) < float(row.tv_projection_utility):
-            raise AssertionError(f"CFEM does not improve the retained exact repair: {filename} {row.benchmark}")
+            raise AssertionError(f"CFEM does not improve the retained P1 repair: {filename} {row.benchmark}")
     return rows
 
 
@@ -103,11 +103,11 @@ def main() -> None:
             raise AssertionError(f"missing R21 paper asset: {rel}")
 
     payload = {
-        "schema": "cfem-r22-baseline-label-verification-v1",
+        "schema": "cfem-r22-baseline-label-verification-v2",
         "lpgrid_rows": len(lpgrid),
         "vlp_rows": len(vlp),
         "external_summary_rows": len(summary),
-        "all_exact_repairs_passed": True,
+        "all_numerical_repair_checks_passed": True,
         "status": "PASS",
     }
     print(json.dumps(payload, indent=2, sort_keys=True))

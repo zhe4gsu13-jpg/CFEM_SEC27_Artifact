@@ -22,13 +22,14 @@ GENERATORS = (
     "generate_r14_assets.py",
     "generate_r15_assets.py",
     "generate_r16_assets.py",
+    "generate_r17_assets.py",
     "generate_r21_external_assets.py",
 )
 
 
 def claim_assets() -> list[Path]:
     files: list[Path] = []
-    for pattern in ("tables/r9_*.tex", "tables/r10_*.tex", "tables/r11_*.tex", "tables/r14_*.tex", "tables/r15_*.tex", "tables/r16_*.tex", "tables/r21_*.tex"):
+    for pattern in ("tables/r9_*.tex", "tables/r10_*.tex", "tables/r11_*.tex", "tables/r14_*.tex", "tables/r15_*.tex", "tables/r16_*.tex", "tables/r17_*.tex", "tables/r21_*.tex"):
         files.extend(SOURCE.glob(pattern))
     for pattern in ("figures/r9_*.png", "figures/r10_*.png", "figures/r11_*.png", "figures/r14_*.png", "figures/r15_*.png", "figures/r16_*.png", "figures/r21_*.png"):
         files.extend(SOURCE.glob(pattern))

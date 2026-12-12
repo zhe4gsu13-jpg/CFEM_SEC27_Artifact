@@ -80,7 +80,7 @@ vlp["total_seconds"] = (
 # Summary rows.  W/T/L is from CFEM's perspective: lower/equal/higher loss.
 summary_rows: list[dict[str, object]] = []
 for method, label, status in (
-    ("CFEM-Refine", "CFEM", "exact P1"),
+    ("CFEM-Refine", "CFEM", "checked P1"),
     ("AIPO", "AIPO-port (USENIX'26)", "projective audit"),
     ("ConstOPT-port", "ConstOPT-port (UAI'22)", "direct P1 audit"),
     ("EM", "EM (FOCS'07)", "analytic"),
@@ -107,9 +107,9 @@ for method, label, status in (
     )
 
 for d, label, status in (
-    (lp_grid, "LP-Grid-port+P1 (CCS'14)", "exact repaired P1"),
-    (lpbd, "LP+BD-port+P1 (IJCAI'24)", "exact repaired P1"),
-    (vlp, "VLP-CR-port+P1 (TMC'22)", "exact repaired P1"),
+    (lp_grid, "LP-Grid-port+P1 (CCS'14)", "repaired P1"),
+    (lpbd, "LP+BD-port+P1 (IJCAI'24)", "repaired P1"),
+    (vlp, "VLP-CR-port+P1 (TMC'22)", "repaired P1"),
 ):
     summary_rows.append(
         dict(
@@ -168,7 +168,7 @@ contract_lines = [
     "AIPO-port (USENIX'26) & pure continuous mDP & selected field replay & main " + BR,
     "PAnDA-e/p/l (CCS'25) & probabilistic mDP & source pinned; no MATLAB & separate " + BR,
     "LR-Geo-F (PoPETs'25) & high-prob. Geo-I & source pinned; no MATLAB & separate " + BR,
-    "VLP-CR-port+P1 (TMC'22) & finite-node Geo-I & exact optimum + P1 repair & main " + BR,
+    "VLP-CR-port+P1 (TMC'22) & finite-node Geo-I & node LP + P1 repair & main " + BR,
     "LP+BD-port+P1 (IJCAI'24) & finite-node mDP & port + P1 repair & main " + BR,
     "ConstOPT-port (UAI'22) & finite-node mDP & direct P1 replay & main " + BR,
     "LP-Grid-port+P1 (CCS'14) & finite-node Geo-I & port + P1 repair & main " + BR,

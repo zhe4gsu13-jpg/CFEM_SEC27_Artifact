@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate deterministic SHA-256 manifests for the CFEM anonymous artifact bundle."""
+"""Generate deterministic SHA-256 manifests for the CFEM research artifact."""
 from __future__ import annotations
 
 import argparse
@@ -37,7 +37,7 @@ def write_manifest(root: Path, destination: Path, excludes: set[str]) -> int:
     for path in included_files(root, excludes):
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         lines.append(f"{digest}  {path.relative_to(root).as_posix()}")
-    destination.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    destination.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
     return len(lines)
 
 

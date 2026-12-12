@@ -1,0 +1,3 @@
+# Only the optional smooth RT0 and Euclidean RT0 candidate solvers need PyTorch.
+-r requirements.txt
+torch==2.8.0

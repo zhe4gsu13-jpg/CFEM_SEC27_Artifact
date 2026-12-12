@@ -8,13 +8,7 @@
 \usepackage{xspace}
 \usepackage[capitalise,noabbrev]{cleveref}
 \usepackage{aliascnt}
-% BEGIN INLINED FILE: artifact-url.tex
-% Working-copy default.  The submission target refuses to build until this is
-% replaced by an anonymous, tracking-free HTTPS artifact URL.
-\newif\ifartifacturlset
-\artifacturlsetfalse
-\newcommand{\ArtifactURL}{}
-% END INLINED FILE: artifact-url.tex
+\newcommand{\ArtifactURL}{\url{https://github.com/zhe4gsu13-jpg/CFEM_SEC27_Artifact}}
 
 \hypersetup{hidelinks,pdftitle={CFEM: Quantitative Finite-Element Certificates for Metric Differential Privacy on Intrinsic Domains},pdfauthor={Anonymous Authors}}
 \graphicspath{{figures/}}
@@ -1155,15 +1149,16 @@ Internal choices appear only in the final ablation paragraph.
 The Grid, Corridor, Bridges, and city workloads, priors, reports, costs,
 $\varepsilon\in\{0.2,0.8,1.6\}$, candidate-selection rules, and hardware are
 frozen for the expanded campaign.  Every displayed continuous field is
-reloaded after serialization.  P1 fields pass exact normalization and global
-cone replay; mixed lower fields pass exact normal-trace, residual, repair, and
-objective checks.  The expanded-evaluation verifier invokes no optimizer: it
-reconstructs every LP-Grid-port and VLP-CR-port repair, recomputes utility,
-privacy ratios, and relative gains, and regenerates the retained assets.
+reloaded after serialization.  The $20\times20$ CFEM city fields use exact
+integer-count normalization and cone checks.  Refined controls and repairs
+use floating-point tolerances.  We also check their cones exactly before and
+after rational row normalization (\cref{app:open-science}).  Replay checks
+mixed lower certificates, utilities, privacy ratios, and relative gains
+without running an optimizer.
 Floating solver status is never a certificate premise.  Lower loss is better.
 
 External labels use ``Method (Venue'YY).''  ``-port'' denotes our independent
-paper-derived implementation and ``+P1'' denotes the declared exact
+paper-derived implementation and ``+P1'' denotes the declared
 minimum-change P1 repair.  Source-only and different-definition systems do not
 contribute utility numbers to the same-guarantee ranking; the complete contract
 appears in \cref{tab:r21-contract}.
@@ -1182,8 +1177,8 @@ objective.  EM (FOCS'07) and Bayesian remapping (PoPETs'17) are analytic.
 LP-Grid-port (CCS'14) solves the canonical all-pair LP on the frozen $7\times7$
 representative grid \cite{bordenabe2014optimal}.  LP+BD-port (IJCAI'24)
 follows \cite{qiu2024benders}.  VLP-CR-port (TMC'22) instantiates the cited
-constraint-reduced node formulation; on these small graphs we solve that
-reduced LP exactly rather than reproduce the native Dantzig--Wolfe runtime
+constraint-reduced formulation using the archived numerical node-LP solution
+on each small graph
 \cite{qiu2022vlp}.
 
 AIPO-port, ConstOPT-port, EM, EM+BR, and LP-Grid-port cover all nine
@@ -1195,7 +1190,7 @@ ranking only after RQ2's declared repair.
 \begin{table*}[!t]
 \centering\scriptsize
 \caption{Same-guarantee external summary; lower excess is better.  ``-port''
-marks an independent implementation and ``+P1'' the declared exact
+marks an independent implementation and ``+P1'' the declared
 minimum-change repair.  CFEM W/T/L counts CFEM wins, ties, and losses; row
 counts expose the three-row $\varepsilon=0.8$ cross-sections.}
 \label{tab:r21-external-summary}
@@ -1204,7 +1199,7 @@ counts expose the three-row $\varepsilon=0.8$ cross-sections.}
 \toprule
 Method (venue/year) & rows & med. excess & max excess & CFEM W/T/L & med. s & released field \\
 \midrule
-CFEM & 9 & 3.9\% & 12.6\% & 0/9/0 & 4.662 & exact P1 \\
+CFEM & 9 & 3.9\% & 12.6\% & 0/9/0 & 4.662 & checked P1 \\
 AIPO-port (USENIX'26) & 9 & 17.7\% & 37.7\% & 9/0/0 & 0.041 & projective audit \\
 ConstOPT-port (UAI'22) & 9 & 17.6\% & 38.7\% & 9/0/0 & 1.022 & direct P1 audit \\
 EM (FOCS'07) & 9 & 40.3\% & 48.6\% & 9/0/0 & $<.001$ & analytic \\
@@ -1268,8 +1263,8 @@ than $0.999$ times its declared budget.  Complete rows are in
 \caption{The declared prior-weighted minimum-change P1 repair reverses the
 retained finite-node utility leads at $\varepsilon=0.8$.  The node/nearest
 stage is invalid as a continuous mechanism; annotations give direct-P1
-privacy-budget ratios.  The figure does not claim optimality over all possible
-continuous extensions or repair objectives.}
+privacy-budget ratios.  The exact check on repairs applies to the cones after
+rational row normalization.  Other extensions may yield different losses.}
 \label{fig:r21-deployment}
 \end{figure*}
 
@@ -2369,7 +2364,7 @@ EM (FOCS'07) & pure mDP & analytic field & main \\
 EM+BR (FOCS'07/PoPETs'17) & pure mDP postprocess & analytic field & main \\
 LP-Grid-port+P1 (CCS'14) & finite-node Geo-I & port + declared repair & main \\
 LP+BD-port+P1 (IJCAI'24) & finite-node mDP & port + declared repair & main \\
-VLP-CR-port+P1 (TMC'22) & finite-node Geo-I & exact node port + declared repair & main \\
+VLP-CR-port+P1 (TMC'22) & finite-node Geo-I & node LP + declared repair & main \\
 PAnDA-e/p/l (CCS'25) & probabilistic mDP & source pinned; no MATLAB & separate \\
 LR-Geo-F (PoPETs'25) & high-prob. Geo-I & source pinned; no MATLAB & separate \\
 CGP-Gaussian (CCS'23) & concentrated Geo-P & local specialization & context \\
@@ -2390,15 +2385,15 @@ microbenchmark.  Lower and left are better.}
 This appendix records the exact evidence boundary for every external method.
 A port means an independent implementation from the cited algorithm and does
 not imply native package reproduction.  A finite-node method enters the main
-ranking only through a serialized field that passes the same exact P1 verifier
-as CFEM.  Internal CFEM variants are reported in \cref{sec:ablation} and are
+ranking only after P1 repair.  We audit the serialized fields with the same
+tolerances as the refined controls and check the normalized fields exactly.  Internal CFEM variants are reported in \cref{sec:ablation} and are
 absent from all tables below.
 
 
 
 \begin{table*}[t]
 \centering\small
-\caption{Complete external same-guarantee losses at $p=1$, $\varepsilon=0.8$; lower is better.  Headers include venue/year; ``+P1'' denotes exact continuous repair.}
+\caption{Complete external same-guarantee losses at $p=1$, $\varepsilon=0.8$; lower is better.  Headers include venue/year; ``+P1'' denotes the declared P1 repair.}
 \label{tab:r21-eps08}
 \resizebox{.92\textwidth}{!}{% BEGIN INLINED FILE: tables/r21_external_eps08_table.tex
 \begin{tabular}{@{}lrrrrrrr@{}}
@@ -2462,12 +2457,12 @@ set; only the deployed representation changes.
 LP-Grid-port solves the all-pair finite-grid geo-indistinguishability LP of
 \cite{bordenabe2014optimal} on a 7-by-7 representative grid.  Its native
 nearest-cell extension preserves the coarse objective but has a fixed jump on
-146--312 neighboring cells and therefore no finite continuous privacy
+146--156 edges between neighboring cells and therefore no finite continuous privacy
 parameter.  Direct P1 interpolation consumes 1.350--12.193 times the budget or
 contains an infinite zero-to-positive transition.  The retained
 prior-weighted $\ell_1$ projection has 3,488 variables, 19,232 cone
-inequalities, and 49 normalization equalities; the exact verifier reconstructs
-all nine repaired fields.  CFEM has \RTwentyOneLPGridGainRange{} lower loss.
+inequalities, and 49 normalization equalities.  The verifier checks
+all nine stored repairs.  CFEM has \RTwentyOneLPGridGainRange{} lower loss.
 
 \begin{table*}[t]
 \centering\small
@@ -2496,12 +2491,11 @@ Grid & 1.6 & 0.926 & 12.193$\times$ & 1.406 & 1.120 & 20.3\% \\
 \subsection{VLP-CR-port (TMC'22) and LP+BD-port (IJCAI'24)}
 
 VLP-CR-port follows the finite-node objective and constraint-reduction setup of
-the TMC'22 vehicle-location-privacy work \cite{qiu2022vlp}.  Because the
-matched graphs contain only 169 secrets, we solve the reduced finite-node LP
-exactly instead of reproducing the paper's large-scale Dantzig--Wolfe runtime.
-This choice gives VLP-CR-port the strongest node utility available for these rows,
-but it remains a node object until repaired.  The three direct P1 fields audit
-at $1.834\times$, $1.834\times$, or infinity; the exact repairs audit at 0.7992,
+the TMC'22 vehicle-location-privacy work \cite{qiu2022vlp}.  On each
+169-secret graph, the port reuses the stored finite-node LP table.  We do
+not certify the numerical solver's optimality or reproduce the original
+Dantzig--Wolfe implementation.  The three direct P1 fields audit
+at $1.834\times$, $1.834\times$, or infinity; the repairs audit at 0.7992,
 and CFEM has \RTwentyOneVLPRange{} lower loss.
 
 LP+BD-port uses a deterministic 2-by-2 partition with four subproblems and a
@@ -2509,7 +2503,7 @@ boundary master following \cite{qiu2024benders}.  Feasibility and optimality
 cuts use retained HiGHS marginals.  The stored Benders difference is a solver
 diagnostic rather than an exact proof of every cut, and none of CFEM's privacy
 or repaired-field comparisons depends on it.  Its direct P1 fields audit at
-\RSeventeenLPBDAuditRatio{} the budget; after the same exact repair, CFEM has
+\RSeventeenLPBDAuditRatio{} the budget; after the same repair, CFEM has
 \RSeventeenLPBDRepairReductionRange{} lower loss.
 
 
@@ -2942,17 +2936,7 @@ shrinks; exact P1 interpolation remains continuous and below budget.}
 \section{Open Science Appendix: Reproduction and Artifact Inventory}
 \label{app:open-science}
 
-\ifartifacturlset
-The anonymous artifact is available at \ArtifactURL.
-\else
-\textbf{Submission-build guard.}  This working revision intentionally contains
-no fabricated artifact address.  The submission target fails unless the active
-preamble assignment is \verb|\artifacturlsettrue| and the active
-\verb|\ArtifactURL| is a nonempty anonymous HTTPS URL; occurrences in comments,
-prose, or \verb|\verb| do not count.  The guard's unit tests cover false/nonempty,
-true/empty, true/HTTPS, and decoy-text cases.  The draft build remains available
-for local review.
-\fi
+The CFEM source repository and retained evidence are available at \ArtifactURL.
 One authoritative, optimizer-free, read-only command replays the retained
 evidence in a temporary copy and verifies that the authenticated source tree is
 unchanged:
@@ -2975,10 +2959,21 @@ host; successful output ends with JSON containing
 \texttt{"overall\_status":"PASS"}.  Candidate generation remains separate and is indexed by claim family in
 \path{ARTIFACT_COMMANDS.md}: hierarchy and population certificates; AIPO,
 ConstOPT, and expanded external baselines; continuous-deployment, auditor, and
-CGP studies; and signed-runtime/transparency benchmarks.  The authoritative
-verifier neither imports nor invokes those generators.  With the optional
+CGP studies; and signed-runtime/transparency benchmarks.  Replay imports
+shared helpers without running the candidate solvers.  With the optional
 geospatial dependencies, \path{verify_city_boundary_source.py} reconstructs the
 largest-component county exteriors and checks them against the archived JSON.
+
+A separate \texttt{make verify-controls} check treats the stored binary64
+entries of nine refined CFEM controls and 15 ranked repairs as rationals.
+Of 5,625 control rows, 5,261 have nonzero unit-sum error (at most
+$8.30\times10^{-13}$).  All 1,455 repair rows have nonzero error (at most
+$3.15\times10^{-16}$).  For each field, the P1 cones hold both before and
+after dividing every row by its exact sum.  Only the latter construction
+guarantees unit sums.  For maximum row error $\delta$, each nonnegative
+loss contribution scales by a factor between $1/(1+\delta)$ and
+$1/(1-\delta)$.  Applied to the archived losses, these bounds preserve all
+15 comparisons.  This check leaves the original fields unchanged.
 
 The bundle includes exact P1 counts; RT0, BDM1, and RT1 flux records; repaired
 P0/P1 multipliers and Bernstein coefficients; finite-prior and transfer duals;

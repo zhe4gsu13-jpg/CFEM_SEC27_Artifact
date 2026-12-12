@@ -1,71 +1,44 @@
-# CFEM anonymous review artifact — SEC27 / paper R28
+# CFEM
 
-This self-contained anonymous bundle supports:
+**Quantitative Finite-Element Certificates for Metric Differential Privacy on Intrinsic Domains**
 
-**CFEM: Quantitative Finite-Element Certificates for Metric Differential Privacy on Intrinsic Domains**
+Research artifact for USENIX Security 2027, paper 3085. The project contact is **Zaobo He, Jinan University**.
 
-The retained experimental records, certificates, mechanism files, independent
-verifiers, and signed-runtime tests are unchanged from the fully verified R26
-artifact.  The bundled manuscript and integrated source are synchronized to
-R28, which contains the final Introduction and Abstract revisions.
+CFEM represents a randomized mechanism as a continuous piecewise-linear probability field. The artifact lets you check privacy over the mesh, compare expected losses, and inspect upper and lower certificates for the best attainable loss.
 
-## Contents
+## Run the checks
 
-- `CFEM_USENIX27_R28.pdf` — current 30-page manuscript; the self-contained main
-  body ends on page 13, followed by references and appendices.
-- `source/` — integrated LaTeX source, bibliography, figures, generated
-  claim-bearing assets, and fail-closed artifact-URL guard.
-- `artifact/` — retained mechanisms, exact certificates, external-baseline
-  records, optimizer-independent verifiers, signed-runtime tests, and complete
-  reproduction instructions.
-- `REVISION_NOTES_R28.md` — final Abstract revision and claim boundary.
-- `SOURCE_BUILD_VERIFICATION_R28.log` — clean paper build and layout checks.
-- `SHA256SUMS.txt` and `artifact/MANIFEST.sha256` — complete SHA-256 manifests.
+Use a clean checkout, Python 3.13 and GNU Make. The commands below use a POSIX shell. Keep the virtual environment and any output logs outside the repository because the checks cover the entire file list.
 
-## Authoritative artifact verification
-
-```bash
-cd artifact
-make verify
+```sh
+git clone https://github.com/zhe4gsu13-jpg/CFEM_SEC27_Artifact.git
+cd CFEM_SEC27_Artifact
+python3.13 -m venv ../cfem-venv
+. ../cfem-venv/bin/activate
+python -m pip install -r artifact/requirements.txt
+make -C artifact verify
+make -C artifact verify-controls
 ```
 
-The comprehensive gate runs 25 optimizer-free components in an isolated copy,
-checks both manifests, regenerates claim-bearing assets, and confirms that the
-authenticated source tree remains unchanged.  A shorter development check is:
+The first check verifies both SHA-256 manifests, runs 25 components in a temporary copy and checks the original files again. Look for `"overall_status": "PASS"`. This includes byte-for-byte regeneration of 58 selected TeX and PNG assets. For a shorter run, `make -C artifact verify-quick` skips three slow components.
 
-```bash
-make verify-quick
-```
+The second check tests all nine refined CFEM fields and 15 minimum-change repairs using rational arithmetic. It reports the stored row-sum errors and checks every P1 cone before and after exact row normalization. It leaves the original fields intact. The 20-by-20 city fields use integer counts and are checked separately in the first command.
 
-Optional source-level reconstruction of the public city geometries is separate:
+Both checks use the archived evidence. They do not rerun the optimization studies. PyTorch is only needed for optional candidate solvers. Run generation scripts in a separate copy. If verification fails, check for local edits or extra files before regenerating any checksums.
 
-```bash
-make verify-source-geometry
-```
+## Find the evidence
 
-Candidate-generation commands are indexed in `artifact/ARTIFACT_COMMANDS.md`
-and are deliberately excluded from the verification gate.
+| Resource | Contents |
+| --- | --- |
+| [Verification guide](artifact/README.md) | Environment, Docker, optional city geometry check and evidence by study |
+| [Results](artifact/RESULTS_SUMMARY.md) | Matched comparisons, bounds and limits of the evidence |
+| [Generation commands](artifact/ARTIFACT_COMMANDS.md) | Dependencies, cached results and fresh solves |
+| [Provenance](artifact/PROVENANCE.md) | Data sources and baseline implementations |
+| [Certificates](artifact/certificates/), [mechanisms](artifact/mechanisms/) and [results](artifact/results/) | Stored inputs and outputs for replay |
+| [Reference manuscript](source/README.md) | Integrated R28 LaTeX source with the public repository link and updated verification notes |
 
-## Rebuild the paper
+To build the reference PDF, run `make -C source submission` with TeX Live installed. It writes the PDF to `../cfem-paper-build/` outside the checkout. The bundled source retains the original review byline and is a reference for these experiments. It does not identify the final proceedings version.
 
-```bash
-cd source
-make clean && make draft
-```
+## License and test fixtures
 
-A successful draft build prints `CFEM-MAIN-BODY-END-PAGE: 13`.
-
-## After uploading to anonymous.4open.science
-
-Copy the anonymous, nontracking HTTPS project URL into the active artifact-URL
-block near the beginning of `source/CFEM_USENIX27_R28.tex`, change
-`\artifacturlsetfalse` to `\artifacturlsettrue`, and run:
-
-```bash
-cd source
-make submission
-```
-
-The submission target fails closed while the URL remains unset.  Deterministic
-private keys included under `artifact/test_keys/` exist only for reproduction
-and are explicitly unsafe for deployment.
+See the [BSD 3-Clause license](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md). The [deterministic signing keys](artifact/test_keys/README.md) are public test fixtures. Never use them for deployment.

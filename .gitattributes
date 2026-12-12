@@ -1,2 +1,2 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Keep the exact bytes in both SHA-256 manifests on every checkout.
+* -text

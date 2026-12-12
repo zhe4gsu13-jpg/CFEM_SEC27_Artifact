@@ -210,7 +210,7 @@ def run_one(name: str, epsilon: float) -> dict:
         "tv_projection_file": projection_name,
         "port_scope": (
             "paper-derived all-pair finite-grid LP on 7x7 representatives; "
-            "not native authors' code; only the exact repaired P1 field enters "
+            "not native authors' code; only the minimum-change P1 repair enters "
             "the continuous-mechanism ranking"
         ),
         **jump,
