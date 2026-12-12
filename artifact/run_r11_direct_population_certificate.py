@@ -4,8 +4,7 @@
 When the deployment prior has explicit finite support, solving the node
 relaxation for that prior directly is always at least as informative as
 transferring a certificate from a coreset prior.  This script archives the
-repaired exact LP dual that was previously used only as an unverified sanity
-number.
+repaired exact LP dual for the deployment prior.
 """
 from __future__ import annotations
 

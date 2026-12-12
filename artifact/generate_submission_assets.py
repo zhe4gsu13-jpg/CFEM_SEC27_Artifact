@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate publication figures and compact LaTeX tables for the SEC'27 revision.
+"""Generate CFEM figures and compact LaTeX tables from the recorded results.
 
 All figures embed TrueType fonts in PDF (Matplotlib pdf.fonttype=42).
 The script reads only raw CSV files under artifact/results and, when the
@@ -423,7 +423,7 @@ rt = reported_runtime.groupby(["benchmark", "method"])["total_seconds"].agg(
     median="median", q1=lambda values: values.quantile(0.25), q3=lambda values: values.quantile(0.75), count="count"
 ).reset_index()
 if set(rt["count"].astype(int)) != {5}:
-    raise RuntimeError("revised timing table requires five repetitions per reported condition")
+    raise RuntimeError("Timing table requires five repetitions per reported condition")
 mem = peak_memory.groupby(["network", "method"])["peak_rss_mib"].agg(["mean", "std"]).reset_index()
 header = r"""\begin{tabular}{@{}lrrrr@{}}\toprule
 Network & CFEM time & AIPO time & CFEM MiB & AIPO MiB\\\midrule"""

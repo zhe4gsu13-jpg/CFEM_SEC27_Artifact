@@ -1,4 +1,4 @@
-CFEM exact Euclidean-cone numerical bracket report (R4 revised)
+CFEM exact Euclidean-cone numerical bracket report
 Generated from results/revision_exact_cone_primary.csv.
 All values are archived measured or independently recomputed floating-point diagnostics.
 The lower/upper intervals are a posteriori numerical brackets under the stated residual tolerances; they are not exact-arithmetic formal certificates.

@@ -1,6 +1,6 @@
 # Official AIPO metropolitan evaluation protocol
 
-This document specifies what must be done before making a Rome, London, or New York comparison against the official AIPO implementation. It is a protocol, not a reported result.
+This protocol describes how to compare CFEM with the official AIPO implementation on Rome, London and New York. The archived experiments use an independent implementation of AIPO.
 
 ## Official source artifact
 
@@ -25,8 +25,8 @@ The archive is not redistributed in this bundle. `prepare_city_evaluation.py` ma
 
 ## Minimum report
 
-For each city and budget, report deployed expected loss, continuous-field privacy audit, construction and solve time, peak memory, formulation size, serialized size, online evaluation latency, solver residuals/certificates, and raw mechanism records. A cross-system superiority statement is permitted only after both pipelines pass the same preprocessing and loss-reproduction checks.
+For each city and budget, report deployed expected loss, continuous-field privacy audit, construction and solve time, peak memory, formulation size, serialized size, online evaluation latency, solver residuals/certificates, and raw mechanism records. Apply the same preprocessing and loss-reproduction checks to both pipelines before comparing their results.
 
-## Relationship to R9
+## Scope of the archived experiments
 
-R9 retains the globally solved small projective benchmark and adds a realistic matched Berlin comparison using an independent paper-faithful implementation of the published AIPO construction. The matched archives fix the same grid, report set, OD prior, task matrix, metric, and privacy budget for both methods and expose the actually deployed normalized-projective objective. This is materially stronger than R8's tiny comparison, but it is still not labeled as an execution of the official Rome/London/New York MATLAB artifact. A metropolitan superiority claim remains conditional on the controls above.
+The archive includes a small projective benchmark solved to global optimality and a matched Berlin comparison using an independent implementation of the published AIPO construction. In Berlin, both methods use the same grid, reports, origin–destination prior, task matrix, metric and privacy budget. The records include the deployed normalized-projective objective. The official MATLAB experiments for Rome, London and New York were not run.

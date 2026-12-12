@@ -186,7 +186,7 @@ def verify_semantic_suite(
     if max_utility_error > 2e-12:
         fail(f"semantic utility reconstruction error {max_utility_error:.3e}")
 
-    # Retain the two review counterexamples and exact-zero controls as executable tests.
+    # Test both counterexamples and the exact-zero controls.
     outcomes = test_semantic_verifier.run_tests(verbose=False)
     if len(outcomes) != 18:
         fail("semantic verifier regression suite changed")

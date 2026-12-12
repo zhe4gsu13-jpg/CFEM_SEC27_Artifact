@@ -19,7 +19,7 @@ The LP-Grid port (CCS 2014) uses numerical solutions of an all-pairs LP on a 7-b
 
 The nine LP-Grid, three VLP-CR and three LP+BD minimum-change repairs pass the numerical semantic verifier. CFEM has 1.21–20.34% lower loss than LP-Grid repairs and 4.17–4.97% lower loss than VLP-CR repairs. The separate `make verify-controls` check verifies the P1 inequalities before and after exact row normalization.
 
-Some archived metadata and plots use the original labels “exact P1” and “exact repair”. For these controls, the privacy cone inequalities can be checked exactly, while the stored binary64 row sums satisfy a tolerance. The exact normalized fields are constructed in memory. The archived numerical losses are preserved. The updated table generator uses “checked P1” and “repaired P1” to distinguish these fields from integer-count releases.
+Some archived metadata and plots use the labels “exact P1” and “exact repair”. For these controls, the privacy cone inequalities can be checked exactly, while the stored binary64 row sums satisfy a tolerance. The exact normalized fields are constructed in memory. The archived numerical losses are preserved. The table generator uses “checked P1” and “repaired P1” to distinguish these fields from integer-count releases.
 
 ## Executed matched pure-mDP track
 
@@ -71,15 +71,15 @@ These are controlled paper-derived categorical stress tests, not native-package 
 
 ## Official/source-pinned boundary
 
-The following source identities are authenticated but their native MATLAB executions are not claimed:
+The archive records the following source versions. The native MATLAB packages were not run.
 
 - **AIPO, USENIX Security 2026:** official DOI and entry-point protocol in `OFFICIAL_AIPO_REPRODUCTION.md`.
 - **PAnDA-e/p/l, ACM CCS 2025:** `paopao128/CCS-2025-PAnDA@a3dbf85686153550249e75af486038654c763af3`.
 - **LR-Geo/LR-Geo-F, PoPETs 2025:** `chenxiunt/LocalRelevant_Geo-Obfuscation@d0a1f295db85889f91b6b6b08955c3bc2be8bf96`.
 
-These artifacts require MATLAB and proprietary toolboxes unavailable in the build environment. PAnDA's probabilistic mDP and LR-Geo's high-probability cross-user protection must be reported with their failure/violation parameters in a separate guarantee-labeled table after native execution.
+These artifacts require MATLAB and proprietary toolboxes unavailable in the build environment. PAnDA provides probabilistic mDP and LR-Geo provides high-probability cross-user protection. For native runs, record their respective failure and violation parameters in a separate table labeled by privacy guarantee.
 
-An official reproduction may be added only after the source archive is hashed, its native entry point runs without semantic modification, original checks reproduce within a declared tolerance, the complete mechanism is exported, and the independent checker recomputes utility and privacy from that export.
+To reproduce a native result, hash the source archive and run its native entry point without changing the algorithm. Reproduce the original checks within a declared tolerance, export the complete mechanism and use the independent checker to recompute utility and privacy from that export.
 
 
 ## R17 continuous-deployment comparison

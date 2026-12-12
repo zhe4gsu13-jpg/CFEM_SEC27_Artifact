@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Export v2 CFEM mechanisms as signed exact-rational v3 releases.
 
-The archived signatures use a deterministic TEST-ONLY Ed25519 seed so artifact
-reviewers can reproduce them. Real deployments must supply an independently
+A deterministic TEST-ONLY Ed25519 seed makes the archived signatures
+reproducible. Real deployments must supply an independently
 protected 32-byte private key with ``--private-key`` and provision the matching
 public key out of band.
 """
@@ -375,7 +375,7 @@ def main() -> None:
     readme.write_text(
         "# Test-only signing material\n\n"
         "The archived release signatures are generated from a deterministic test seed embedded in "
-        "`export_signed_release.py` solely so reviewers can reproduce the bytes. This seed is public and "
+        "`export_signed_release.py` to make the signature bytes reproducible. This seed is public and "
         "must never be used in production. A deployment supplies an external 32-byte Ed25519 private key, "
         "keeps it outside the artifact, and provisions the corresponding public-key fingerprint as its trust anchor.\n"
     )

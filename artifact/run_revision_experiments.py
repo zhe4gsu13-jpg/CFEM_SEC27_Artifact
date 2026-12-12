@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Additional measured experiments for the USENIX Security '27 CFEM revision.
+"""Run CFEM ablations, sensitivity analyses and validation experiments.
 
 The script extends the controlled artifact without changing its stored primary
 results. It produces only deterministic, directly measured or analytically

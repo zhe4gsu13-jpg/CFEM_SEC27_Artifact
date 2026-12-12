@@ -1,10 +1,9 @@
 # CFEM reference manuscript
 
-This directory contains the integrated R28 LaTeX source associated with the
-[CFEM evidence](../artifact/README.md). It provides a reference for the
-experiments and does not identify a final proceedings version. The manuscript
-uses the PDFs in `figures/` and includes the table text inline. The files in
-`tables/` are retained for comparison with outputs from the artifact scripts.
+The [reference manuscript](CFEM_USENIX27_R28.tex) describes the
+[experiments and certificates](../artifact/README.md) in this repository.
+The LaTeX source uses the PDFs in `figures/` and includes the table text inline.
+The verification scripts compare generated tables with the files in `tables/`.
 
 ## Build the PDF
 

@@ -1119,8 +1119,8 @@ def run_runtime_repeats(force=False, target_repetitions: int = 5):
             "benchmark", "method", "repetition", "assembly_seconds",
             "solve_seconds", "total_seconds",
         ])
-    # Grid-LP rows from earlier bundles may remain in the CSV, but the revised
-    # runtime summary reports only CFEM and AIPO-Cert with five repetitions.
+    # The CSV may also contain Grid-LP rows. The runtime summary uses five
+    # repetitions each for CFEM and AIPO-Cert.
     rows = old.to_dict("records")
     done = {
         (str(r["benchmark"]), str(r["method"]), int(r["repetition"]))

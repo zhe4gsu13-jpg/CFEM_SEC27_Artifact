@@ -50,7 +50,7 @@ def build_matched() -> tuple[pd.DataFrame, pd.DataFrame]:
     ref["cfem_utility"] = ref.utility
     ref["comparison_vs_cfem"] = "T"
 
-    # Make every row compare against the refined CFEM field, not the superseded R15 mesh.
+    # Compare each row with the refined CFEM field.
     cfem = ref[["benchmark", "epsilon", "utility"]].rename(columns={"utility": "r16_cfem_utility"})
     matched = matched.merge(cfem, on=["benchmark", "epsilon"], how="left")
     matched["cfem_utility"] = matched.r16_cfem_utility

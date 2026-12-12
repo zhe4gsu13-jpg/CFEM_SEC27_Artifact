@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Aggregate non-optimizer verification for the R9 substantive revision.
+"""Verify the R9 certificates and cross-file results without running an optimizer.
 
 The checker reruns the independent exact certificate checkers and then verifies
 headline cross-file claims: exact local-gap decomposition, adaptive-vs-uniform

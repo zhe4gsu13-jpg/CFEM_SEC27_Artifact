@@ -135,8 +135,7 @@ def main():
         exact_a=np.concatenate(exact); fast_a=np.concatenate(fast); sample_a=np.concatenate(sample)
         # The direct shared-barycentric denominator must encode every exact
         # Fraction probability.  This per-output equality check avoids
-        # constructing the legacy output-wise LCM, whose integer growth is the
-        # denial-of-service surface removed by the revised sampler.
+        # computing an output-wise LCM that can grow to very large integers.
         for x,y in points[:4]:
             nums,total=r.exact_sampling_counts(float(x),float(y))
             probs=r.probabilities(float(x),float(y))

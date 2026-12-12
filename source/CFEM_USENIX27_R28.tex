@@ -1064,9 +1064,9 @@ interpolation corrections, report-net or population residuals, stopping
 tolerance, or certificate-verifier profile.  Accordingly, the runtime theorem
 below authenticates the upper P1 privacy statement and exact sampler only.
 Continuous, report-alphabet, and population certificates remain separately
-replayable proof objects.  This version does not claim that the release
-envelope binds their joint optimality statement; a production deployment that
-advertises it must distribute and verify a typed manifest.
+replayable proof objects.  The release envelope does not bind their
+joint optimality statement.  A deployment that advertises such a statement
+must distribute and verify a typed manifest.
 
 Quantization utility is bounded by the barycentric stability result in
 \cref{prop:utility-stability}; privacy still requires exact replay of the final
@@ -1228,13 +1228,12 @@ year, port, and repair status; internal CFEM variants are excluded.}
 \label{fig:r21-paired}
 \end{figure*}
 
-The utility result does not imply speed superiority: analytic and lightweight
-ports construct candidates faster on these small controls, while LP+BD-port's
-repair path is slower.  Because the original summary mixed nine-row and
-three-row medians, the revised descriptive runtime plot uses only the common
-$\varepsilon=0.8$ cross-section and appears in \cref{fig:r21-frontier}.  Each
-input contributes one candidate-generation measurement rather than a repeated
-microbenchmark.
+Analytic and lightweight ports construct candidates faster than CFEM on
+these small controls, while LP+BD-port's repair path is slower.  To compare
+runtime medians over the same three workloads, \cref{fig:r21-frontier}
+uses the common $\varepsilon=0.8$ cross-section.  Each input contributes
+one candidate-generation measurement, so the plot does not show
+variation across repeated runs.
 
 \subsection{RQ2: declared continuous deployment of finite-node methods}
 
@@ -1278,14 +1277,14 @@ privacy domain in this comparison.  AIPO selection uses archived summaries
 from three starts; the complete selected field alone is independently replayed
 for normalization, deployed objective, and continuous slope.  CFEM has lower
 loss in \RSeventeenCityWins{} rows by \RSeventeenCityReductionRange{}
-(\cref{tab:r17-city-full}).  The official MATLAB package remains unexecuted,
-so this is an independent-port result rather than a native-artifact claim.
+(\cref{tab:r17-city-full}).  These results use the independent AIPO
+port.  We did not run the official MATLAB package.
 
 PAnDA-e/p/l (CCS'25) target probabilistic mDP \cite{liu2025panda}, while
 LR-Geo/LR-Geo-F (PoPETs'25) provide high-probability cross-user protection
-\cite{qiu2025lrgeo}.  Their repositories and commits are pinned, but their
-MATLAB environments were unavailable.  We neither copy published values nor
-fabricate native rows.  CGP-Gaussian (CCS'23) likewise remains outside the pure
+\cite{qiu2025lrgeo}.  The archive identifies the source commits for
+both systems.  Their MATLAB environments were unavailable, so we report
+no native measurements.  CGP-Gaussian (CCS'23) falls outside the pure
 mDP ranking because its divergence and output semantics differ.
 
 \subsection{RQ4: exact replay and black-box stress tests}
@@ -2318,16 +2317,16 @@ Both representations use identical 4-by-4 and 8-by-8 cells, zone reports,
 prior, task matrix, $p=1$, and budgets.  A complete ordered-pair node LP with a
 repaired rational dual supplies a common relaxation lower bound.
 
-For Manhattan, San Francisco, and Washington, DC, the retained 8-by-8 campaign
-uses 81 anchors and remains as resolution sensitivity.  The main R17 comparison
-defines both fields on the same 20-by-20 grid over each point set's axis-aligned
-enclosing orthotope: 441 anchors, 800 triangles for CFEM, eight reports, and the
-same budget.  The polygon-derived workload supplies the deterministic prior,
-intrinsic task matrix, and 59, 25, or 44 objective locations; the full
-orthotope is the privacy domain in this experiment.  Every R17 CFEM row is
-quantized to shared-denominator integer counts and passes the exact P1 cones;
-every AIPO row has an independently recomputed deployed slope no larger than
-0.9999 of budget.  The complete values appear in
+For Manhattan, San Francisco, and Washington, DC, the resolution study
+uses an 8-by-8 grid with 81 anchors.  The main comparison uses a 20-by-20
+grid on the axis-aligned enclosing orthotope of each point set.  The two
+methods share 441 anchors, eight reports, and the same privacy budget.
+CFEM uses 800 triangles.  The polygon-derived workload supplies the deterministic prior,
+intrinsic task matrix, and 59, 25, or 44 objective locations.  The full
+orthotope is the privacy domain.  Every 20-by-20 CFEM field uses integer
+counts with a shared denominator and passes the exact P1 cones.  The
+independently recomputed deployed slope for each AIPO field is at most
+0.9999 of the budget.  The complete values appear in
 \cref{tab:r17-city-full}.
 
 \subsection{Official-artifact reproduction protocol}
@@ -2335,12 +2334,11 @@ every AIPO row has an independently recomputed deployed slope no larger than
 The published AIPO paper identifies the official artifact by DOI
 \texttt{10.5281/zenodo.17851733}.  The bundle records that identifier, the
 required MATLAB entry points, original Rome/London/New York result checks,
-export schema, and independent post-checks.  The build environment used for
-this paper had neither MATLAB nor a compatible official execution path, so the
-package was not executed and no official output or runtime is claimed.  An
-official-code claim is permitted only after the downloaded archive is hashed,
-the named original results reproduce within declared tolerance, and exported
-mechanisms pass the independent deployed-objective and privacy checker.
+export schema, and independent post-checks.  MATLAB was unavailable, so the archive contains
+no measurements from the official package.  The reproduction protocol
+requires hashing the downloaded archive, reproducing the specified results
+within the declared tolerance, and checking the deployed objective and
+privacy of each exported mechanism independently.
 
 \FloatBarrier
 \section{Expanded External Baseline Protocols and Complete Results}
@@ -2349,7 +2347,7 @@ mechanisms pass the independent deployed-objective and privacy checker.
 \begin{table*}[!t]
 \centering\scriptsize
 \caption{External-baseline contract.  ``Main'' means a measured same-guarantee
-row; finite-node methods enter only through the declared exact minimum-change
+row.  Finite-node methods enter only through the declared minimum-change
 P1 repair.  Source-only and different-definition systems contribute no utility
 number to that ranking.}
 \label{tab:r21-contract}
@@ -2591,9 +2589,8 @@ PAnDA and LR-Geo are pinned respectively to commits
 \texttt{a3dbf85686153550249e75af486038654c763af3} and
 \texttt{d0a1f295db85889f91b6b6b08955c3bc2be8bf96}.  Their native entry points,
 datasets, MATLAB/toolbox requirements, export schema, and independent audit
-requirements are recorded in \texttt{RECENT\_BASELINES.md}.  Since native
-execution was unavailable, no published table was digitized and neither method
-contributes a measured utility row.
+requirements are recorded in \texttt{RECENT\_BASELINES.md}.  Neither method contributes a
+measured utility row because we could not run the native implementations.
 
 Eureka-Cat (S\&P'24), BayBox-Cat (USENIX'25), and BitsTrans-MR
 (USENIX'25) are finite-alphabet specializations of
@@ -2601,16 +2598,15 @@ Eureka, General-Purpose $f$-DP Estimation and Auditing, and Privacy Audit as
 Bits Transmission.  Each receives samples from one declared ordered input pair;
 a separate discovery phase samples random cells.  The archive retains all
 seeds, 13,500 pair-oracle outcomes, 8,100 discovery outcomes, confidence
-calculations, and the exact defective fields.  These are controlled
-paper-derived stress tests, not claims that the native systems accept
-continuous P1 mechanisms.
+calculations, and the exact defective fields.  These tests evaluate categorical
+implementations derived from the published methods.  They do not establish
+whether the native systems accept continuous P1 mechanisms.
 
 \paragraph{Reproduction boundary.}
-A native claim is permitted only after the named source executes and its
-exported mechanism passes the same serialized-objective and privacy checker
-used for CFEM.  Source-only methods, generator summaries, and different privacy
-definitions remain outside the same-guarantee ranking.
-
+Native reproduction requires running the specified source and checking
+the exported mechanism with the same serialized-objective and privacy
+checker used for CFEM.  The same-guarantee ranking excludes source-only
+methods, generator summaries, and methods with different privacy definitions.
 
 \section{Stateful Signed Runtime Contract and Robustness}
 \label{app:runtime}
@@ -2978,11 +2974,11 @@ $1/(1-\delta)$.  Applied to the archived losses, these bounds preserve all
 The bundle includes exact P1 counts; RT0, BDM1, and RT1 flux records; repaired
 P0/P1 multipliers and Bernstein coefficients; finite-prior and transfer duals;
 authenticated scalar summaries for all 108 AIPO floor/start runs, complete
-selected anchor tables for 12 sensitivity rows and nine R17 city rows, all 48
+selected anchor tables for 12 sensitivity rows and nine 20-by-20 city rows, all 48
 support-policy tables, 36 ConstOPT candidates, nine selected ConstOPT
 mechanisms, three LP+BD-port mechanisms and diagnostic cut histories; nine LP-Grid-port
-repairs, three VLP-CR-port repairs, the expanded external-summary records and four R21
-figures; nine refined CFEM fields; five
+repairs, three VLP-CR-port repairs, the external comparison summaries and four figures
+covering comparisons and ablations; nine refined CFEM fields; five
 valid/defective auditor fields; 13,500 pair-oracle and 8,100 discovery trial
 records; three pure-$p=2$ identity fields and CGP context records; signed releases;
 old/new quorum policies; rotations; checkpoints; recovery fixtures; canonical

@@ -35,9 +35,9 @@ Both checks use the archived evidence. They do not rerun the optimization studie
 | [Generation commands](artifact/ARTIFACT_COMMANDS.md) | Dependencies, cached results and fresh solves |
 | [Provenance](artifact/PROVENANCE.md) | Data sources and baseline implementations |
 | [Certificates](artifact/certificates/), [mechanisms](artifact/mechanisms/) and [results](artifact/results/) | Stored inputs and outputs for replay |
-| [Reference manuscript](source/README.md) | Integrated R28 LaTeX source with the public repository link and updated verification notes |
+| [Reference manuscript](source/README.md) | LaTeX source, figures and build instructions for the experiments in this repository |
 
-To build the reference PDF, run `make -C source submission` with TeX Live installed. It writes the PDF to `../cfem-paper-build/` outside the checkout. The bundled source retains the original review byline and is a reference for these experiments. It does not identify the final proceedings version.
+To build the reference PDF, run `make -C source submission` with TeX Live installed. It writes the PDF to `../cfem-paper-build/` outside the checkout.
 
 ## License and test fixtures
 
